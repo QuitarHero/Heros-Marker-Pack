@@ -361,9 +361,47 @@
   
 <!-- ======================================== SILENT SURF ================================================================================================================================================================= -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="F_SS_opti" DisplayName="Optimizations" defaultToggle="0" minimapVisibility="0" mapVisibility="0">
+      <MarkerCategory name="sc1" DisplayName="Boss Hitbox" defaultToggle="0"/>
+      <MarkerCategory name="sc2" DisplayName="Max Ranges"  tip-description="If placed before Kanaxai is active, they will not proc. Take care at start of fight.">
+        <MarkerCategory name="asc1" DisplayName="Mines"    fadeFar="350" fadeNear="300"/>
+        <MarkerCategory name="asc2" DisplayName="Traps"    fadeFar="290" fadeNear="240"/>
+      </MarkerCategory>
+      <MarkerCategory name="sc3" DisplayName="Aspect Positions"  cull="CounterClockwise" fadeFar="2000" fadeNear="1850" heightOffset="-0.05" rotate-x="180" minimapVisibility="0" mapVisibility="0">
+        <MarkerCategory name="asc1" DisplayName="Spawn Position"                                   iconSize="0.35"/>
+        <MarkerCategory name="asc2" DisplayName="Hitbox"         iconFile="Assets/Shapes/Orb5.png" iconSize="1.9049989713" color="b03333"/>
+      </MarkerCategory>
+    </MarkerCategory>
     <MarkerCategory name="F_SS_sy" DisplayName="Slaying" cull="CounterClockwise" fadeFar="1500" fadeNear="1250" iconSize="2" rotate="135,0,135" mapVisibility="0" minimapVisibility="0" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
   </MarkerCategory>
   <POIs>
+    <!-- ========== Optimizations ========== -->
+    <!-- Boss Hitbox -->
+    <Trail trailData="Assets/Fracs/SS_BossHitbox.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_SS_opti.sc1"/>
+    <!-- Max Ranges -->
+    <Trail trailData="Assets/Fracs/SS_Mines.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_SS_opti.sc2.asc1"/>
+    <Trail trailData="Assets/Fracs/SS_Traps.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_SS_opti.sc2.asc2"/>
+    <!-- Aspect Positions -->
+    <!-- North -->
+    <POI MapID="1500" xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="DwSfRSigjkKe6zEt7xzmZg==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot.png"/>
+    <POI MapID="1500" xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="IZXyOYxz6Uab/xQeXsGxvA==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="1500" xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="xSGKAWvAnUKOegMLngXSOg==" type="HMP.F_SS_opti.sc3.asc2"/>
+    <!-- South-East -->
+    <POI MapID="1500" xpos="-29.489"  ypos="105.655" zpos="15.265"  GUID="cyXfAUM08k6P4wG7w+G3iA==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot.png"/>
+    <POI MapID="1500" xpos="-29.489"  ypos="105.655" zpos="15.265"  GUID="HevRU94GGky3BtGrEG700Q==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="1500" xpos="-29.489"  ypos="105.655" zpos="15.265"  GUID="FDYK5KWEiEeTCW+X/qjOig==" type="HMP.F_SS_opti.sc3.asc2"/>
+    <!-- South-West -->
+    <POI MapID="1500" xpos="-107.95"  ypos="104.281" zpos="0.179"   GUID="V5Ws+SmQBESqWRtzKDWghA==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
+    <POI MapID="1500" xpos="-107.95"  ypos="104.281" zpos="0.179"   GUID="QAD+iUQTdUO58O4yx2KzkQ==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="1500" xpos="-107.95"  ypos="104.281" zpos="0.179"   GUID="Uzz67S0wVEumkeVNn4YwsQ==" type="HMP.F_SS_opti.sc3.asc2" fadeFar="2250" fadeNear="2100"/>
+    <!-- West -->
+    <POI MapID="1500" xpos="-148.59"  ypos="108.397" zpos="61.646"  GUID="NE4wNWJ+t0ey+LztZbImag==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
+    <POI MapID="1500" xpos="-148.59"  ypos="108.397" zpos="61.646"  GUID="zvMfpMkvFkG5eb3nUwAxHA==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="1500" xpos="-148.59"  ypos="108.397" zpos="61.646"  GUID="L0Q9MLk/YUarjgX5hVkotA==" type="HMP.F_SS_opti.sc3.asc2" fadeFar="2250" fadeNear="2100"/>
+    <!-- North-West -->
+    <POI MapID="1500" xpos="-135.382" ypos="106.259" zpos="112.878" GUID="pTiXHgHaXEiMTXRTcsE2lg==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
+    <POI MapID="1500" xpos="-135.382" ypos="106.259" zpos="112.878" GUID="vuM8KjVCXU2P1PowUGEE8w==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="1500" xpos="-135.382" ypos="106.259" zpos="112.878" GUID="PespW2aLNEyv0+9FTYiNDw==" type="HMP.F_SS_opti.sc3.asc2" fadeFar="2250" fadeNear="2100"/>
     <!-- ========== Slaying ========== -->
     <POI MapID="1500" xpos="195.427" ypos="624.193" zpos="168.306" GUID="xgq6FzMP8U+FU58Zhv9T/w==" type="HMP.F_SS_sy" iconFile="Assets/Fracs/Slaying/SS1.png"/>
     <POI MapID="1500" xpos="195.427" ypos="610.193" zpos="168.306" GUID="iwhXOxwZQkuM0RcMWi9ScQ==" type="HMP.F_SS_sy" iconFile="Assets/Fracs/Slaying/fBG.png" heightOffset="15.5"/>
