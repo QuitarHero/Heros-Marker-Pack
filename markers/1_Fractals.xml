@@ -141,40 +141,41 @@
   
 <!-- ======================================== KINFALL ========================================================================================================================================================= -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="F_KF_c1" DisplayName="Boundary"   fadeFar="900"  fadeNear="800"                                   script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start" mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory name="F_KF_c2" DisplayName="Max Ranges" fadeFar="300"  fadeNear="275">
-      <MarkerCategory name="sc1"   DisplayName="Max Melee"/>
-      <MarkerCategory name="sc2"   DisplayName="Mines"      defaultToggle="0"/>
-      <MarkerCategory name="sc3"   DisplayName="Traps"      defaultToggle="0"/>
-    </MarkerCategory>
-    <MarkerCategory name="F_KF_c3" DisplayName="Optimizations" defaultToggle="0">
-      <MarkerCategory name="sc1"   DisplayName="Initial Updraft Positions" fadeFar="1800" fadeNear="1650" heightOffset="-0.1" iconFile="Assets/General/dot.png" iconSize="0.5" rotate-x="180" tip-description="At the start of the Whispering Shadow fight, the person with the highest toughness within the Shadow's FoV can aim her PoV at the Mistlock to roughly, statically set the 1st updraft positions.">
-        <MarkerCategory name="n" DisplayName="North"/>
-        <MarkerCategory name="w" DisplayName="West"/>
-        <MarkerCategory name="s" DisplayName="South"/>
-        <MarkerCategory name="e" DisplayName="East"/>
+    <MarkerCategory name="F_KF_c1" DisplayName="Boundary"  fadeFar="900"  fadeNear="800"                                   script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start" mapVisibility="0" minimapVisibility="0"/>
+    <MarkerCategory name="F_KF_c2" DisplayName="Max Melee" fadeFar="300"  fadeNear="275"/>
+    <MarkerCategory name="F_KF_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+      <MarkerCategory name="sc1"    DisplayName="Max Ranges"     alpha="1" animSpeed="0" fadeFar="300" fadeNear="275" texture="Assets/Boundary/RedLine.png" tip-description="This is for the Whispering Shadow">
+        <MarkerCategory name="asc1" DisplayName="Mines"/>
+        <MarkerCategory name="asc2" DisplayName="Traps"/>
+      </MarkerCategory>
+      <MarkerCategory name="sc2"   DisplayName="Initial Updraft Positions" fadeFar="1800" fadeNear="1650" heightOffset="-0.1" iconFile="Assets/General/dot.png" iconSize="0.5" rotate-x="180" tip-description="At the start of the Whispering Shadow fight, the person with the highest toughness within the Shadow's FoV can aim her PoV at the Mistlock to roughly, statically set the 1st updraft positions.">
+        <MarkerCategory name="n"   DisplayName="North" defaultToggle="0"/>
+        <MarkerCategory name="w"   DisplayName="West"  defaultToggle="0"/>
+        <MarkerCategory name="s"   DisplayName="South" defaultToggle="0"/>
+        <MarkerCategory name="e"   DisplayName="East"/>
       </MarkerCategory>
     </MarkerCategory>
     <MarkerCategory name="F_KF_sy" DisplayName="Slaying"    fadeFar="1900" fadeNear="1750" cull="CounterClockwise" iconSize="2.5"  rotate="93,0,171"   tip-description="• Ice Brood&#xA;• Force&#xA;• Icebrood" mapVisibility="0" minimapVisibility="0"/>
   </MarkerCategory>
+  
   <POIs>
     <!-- Whispering Shadow Boundary -->
     <Trail trailData="Assets/Boundary/FracKF1-Bound.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_KF_c1"/>
-    <!-- Max Ranges (Melee / Mines / Traps) -->
-    <Trail trailData="Assets/Fracs/F_KF_MaxMelee.trl"  texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_KF_c2.sc1"/>
-    <Trail trailData="Assets/Fracs/F_KF_MineRange.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_KF_c2.sc2"/>
-    <Trail trailData="Assets/Fracs/F_KF_TrapRange.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_KF_c2.sc3"/>
-    
+    <!-- Max Melee -->
+    <Trail trailData="Assets/Fracs/M1584_MaxMelee.trl"  texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_KF_c2.sc1"/>
     <!-- ========== Optimizations ========== -->
+    <!-- Max Ranges (Mines / Traps) -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1584_Mines1.trl" type="HMP.F_KF_opti.sc1.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1584_Traps1.trl" type="HMP.F_KF_opti.sc1.asc2"/>
     <!-- Initial Updraft Positions -->
-    <POI MapID="1584" xpos="78.69628" ypos="87.55494" zpos="-185.0508" GUID="rqGcJIUqKUmOslBlHYKS6A==" type="HMP.F_KF_c3.sc1.n"/>
-    <POI MapID="1584" xpos="78.69628" ypos="87.55494" zpos="-185.0508" GUID="5c7OpnR8SUeNL9XZtOyaQg==" type="HMP.F_KF_c3.sc1.n" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1584" xpos="67.50311" ypos="87.71483" zpos="-200.6143" GUID="11KpiikhvUGY0T7CekAaQA==" type="HMP.F_KF_c3.sc1.w"/>
-    <POI MapID="1584" xpos="67.50311" ypos="87.71483" zpos="-200.6143" GUID="BZJp88In2EqHS/tUDJ+c/g==" type="HMP.F_KF_c3.sc1.w" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1584" xpos="83.94003" ypos="87.67616" zpos="-211.8821" GUID="e+DeIvLyaUKXMquoEsNEUQ==" type="HMP.F_KF_c3.sc1.s"/>
-    <POI MapID="1584" xpos="83.94003" ypos="87.67616" zpos="-211.8821" GUID="zvB5o1W8kUC/gS25yy8YHA==" type="HMP.F_KF_c3.sc1.s" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1584" xpos="94.8036"  ypos="87.342"   zpos="-195.9801" GUID="z6XAxQlkLUa1ddefIuvtLQ==" type="HMP.F_KF_c3.sc1.e"/>
-    <POI MapID="1584" xpos="94.8036"  ypos="87.342"   zpos="-195.9801" GUID="ytK5j9K0cE6Gj7cGZnaPEA==" type="HMP.F_KF_c3.sc1.e" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="1584" xpos="78.69628" ypos="87.55494" zpos="-185.0508" GUID="rqGcJIUqKUmOslBlHYKS6A==" type="HMP.F_KF_opti.sc2.n"/>
+    <POI MapID="1584" xpos="78.69628" ypos="87.55494" zpos="-185.0508" GUID="5c7OpnR8SUeNL9XZtOyaQg==" type="HMP.F_KF_opti.sc2.n" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="1584" xpos="67.50311" ypos="87.71483" zpos="-200.6143" GUID="11KpiikhvUGY0T7CekAaQA==" type="HMP.F_KF_opti.sc2.w"/>
+    <POI MapID="1584" xpos="67.50311" ypos="87.71483" zpos="-200.6143" GUID="BZJp88In2EqHS/tUDJ+c/g==" type="HMP.F_KF_opti.sc2.w" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="1584" xpos="83.94003" ypos="87.67616" zpos="-211.8821" GUID="e+DeIvLyaUKXMquoEsNEUQ==" type="HMP.F_KF_opti.sc2.s"/>
+    <POI MapID="1584" xpos="83.94003" ypos="87.67616" zpos="-211.8821" GUID="zvB5o1W8kUC/gS25yy8YHA==" type="HMP.F_KF_opti.sc2.s" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="1584" xpos="94.8036"  ypos="87.342"   zpos="-195.9801" GUID="z6XAxQlkLUa1ddefIuvtLQ==" type="HMP.F_KF_opti.sc2.e"/>
+    <POI MapID="1584" xpos="94.8036"  ypos="87.342"   zpos="-195.9801" GUID="ytK5j9K0cE6Gj7cGZnaPEA==" type="HMP.F_KF_opti.sc2.e" iconFile="Assets/General/dot-border.png"/>
     
     <!-- ========== Slaying ========== -->
     <POI MapID="1584" xpos="-47.3506" ypos="6.9057"  zpos="-167.371" GUID="1XG3QvASjEaxOlfqOS3u3Q==" type="HMP.F_KF_sy" heightOffset="15.5" iconFile="Assets/Fracs/Slaying/fBG.png"/>
@@ -247,32 +248,43 @@
   
   
 <!-- ======================================== NIGHTMARE ==================================================================================================================================================================== -->
-  <MarkerCategory     name="HMP"       DisplayName="Hero's Pack">
-    <MarkerCategory   name="F_NM_c1"   DisplayName="Knight Spawns"   alpha="0.75" color="faedd9" cull="CounterClockwise" fadeFar="3500" fadeNear="3000"                                   iconSize="0.75"  rotate-x="180"    mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory   name="F_NM_c1_2" DisplayName="MAMA Invisible Gadget" defaultToggle="0"     cull="CounterClockwise"                                texture="Assets/Boundary/RedLine.png"                                mapVisibility="0" minimapVisibility="0" tip-description="These are radii around an invisible gadget in MAMA's arena that affects combat state and autotriggers for traps/mines/marks/etc.">
-      <MarkerCategory name="sc1"       DisplayName="Hitbox"                                                              fadeFar="350"  fadeNear="325"                                                                                                               tip-description="This is the base hitbox of the gadget for reference.&#xA;This is the area to avoid having skills touch to prevent entering combat."/>
-      <MarkerCategory name="sc2"       DisplayName="Trap Range"                                                          fadeFar="375"  fadeNear="350"                                                                                                               tip-description="This is the area that if you were to place a trap within, would automatically trigger it."/>
-      <MarkerCategory name="sc3"       DisplayName="Autoattack Range"                                                    fadeFar="400"  fadeNear="375"                                                                                                               tip-description="This is the area that if you were to autoattack within, would put you in combat."/>
-    </MarkerCategory>
-    <MarkerCategory   name="F_NM_c2"   DisplayName="Siax Directions"              color="9aad79" cull="CounterClockwise" fadeFar="2250" fadeNear="2000"                                   iconSize="1"     rotate-x="90"/>
-    <MarkerCategory   name="F_NM_c3"   DisplayName="Ensolyss' Orbs"  alpha="0.6"                 cull="CounterClockwise" fadeFar="2500" fadeNear="2000" iconFile="Assets/Fracs/ball.png"  iconSize="0.5"   rotate="180,0,0"  mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory   name="F_NM_c4"   DisplayName="North"                        color="669468" cull="CounterClockwise" fadeFar="2500" fadeNear="2000" iconFile="Assets/General/n.png"   iconSize="1"     rotate="90,0,180"/>
-    <MarkerCategory   name="F_NM_sy"   DisplayName="Slaying"                                     cull="CounterClockwise"                                                                  iconSize="1.6"                     mapVisibility="0" minimapVisibility="0">
+  <MarkerCategory name="HMP"       DisplayName="Hero's Pack">
+    <MarkerCategory name="F_NM_c1"   DisplayName="Knight Spawns"   alpha="0.75" color="faedd9" cull="CounterClockwise" fadeFar="3500" fadeNear="3000"                                   iconSize="0.75"  rotate-x="180"    mapVisibility="0" minimapVisibility="0"/>
+    <MarkerCategory name="F_NM_c2"   DisplayName="Siax Directions"              color="9aad79" cull="CounterClockwise" fadeFar="2250" fadeNear="2000"                                   iconSize="1"     rotate-x="90"/>
+    <MarkerCategory name="F_NM_c3"   DisplayName="Ensolyss' Orbs"  alpha="0.6"                 cull="CounterClockwise" fadeFar="2500" fadeNear="2000" iconFile="Assets/Fracs/ball.png"  iconSize="0.5"   rotate="180,0,0"  mapVisibility="0" minimapVisibility="0"/>
+    <MarkerCategory name="F_NM_c4"   DisplayName="North"                        color="669468" cull="CounterClockwise" fadeFar="2500" fadeNear="2000" iconFile="Assets/General/n.png"   iconSize="1"     rotate="90,0,180"/>
+    <MarkerCategory name="F_NM_sy"   DisplayName="Slaying"                                     cull="CounterClockwise"                                                                  iconSize="1.6"                     mapVisibility="0" minimapVisibility="0">
       <MarkerCategory name="s1"        DisplayName="MAMA"                                                                fadeFar="1300" fadeNear="1050"                                                    rotate="90,0,25"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Impact"/>
       <MarkerCategory name="s2"        DisplayName="Capture Points"                                                      fadeFar="1500" fadeNear="1250"                                                    rotate="90,-8,25" tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Serpent"/>
       <MarkerCategory name="s3"        DisplayName="Siax"                                                                fadeFar="1250" fadeNear="1000"                                                    rotate="80,0,260" tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Serpent"/>
       <MarkerCategory name="s4"        DisplayName="Ensolyss"                                                            fadeFar="900"  fadeNear="650"                                                     rotate="95,0,90"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Serpent"/>
     </MarkerCategory>
+    <MarkerCategory name="F_NM_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+      <MarkerCategory name="sc1"  DisplayName="Max Ranges"                alpha="1"     animSpeed="0"  texture="Assets/Boundary/RedLine.png" tip-description="The Orb-specific ranges disappear on combat start.">
+        <MarkerCategory name="b2" DisplayName="Siax">
+          <MarkerCategory name="asc1"    DisplayName="Mines"              fadeFar="350" fadeNear="300">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
+          <MarkerCategory name="asc2"    DisplayName="Traps"              fadeFar="290" fadeNear="240">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
+        </MarkerCategory>
+      </MarkerCategory>
+      <MarkerCategory name="sc2"    DisplayName="MAMA's Invisible Gadget" alpha="1"      animSpeed="0"  cull="CounterClockwise" texture="Assets/Boundary/RedLine.png" tip-description="These are radii around an invisible gadget in MAMA's arena that affects combat state and autotriggers for traps/mines/marks/etc.">
+        <MarkerCategory name="asc1" DisplayName="Hitbox"                  fadeFar="350"  fadeNear="325"                                                               tip-description="This is the base hitbox of the gadget for reference.&#xA;This is the area to avoid having skills touch to prevent entering combat."/>
+        <MarkerCategory name="asc2" DisplayName="Trap Range"              fadeFar="375"  fadeNear="350"                                                               tip-description="This is the area that if you were to place a trap within, would automatically trigger it."/>
+        <MarkerCategory name="asc3" DisplayName="Autoattack Range"        fadeFar="400"  fadeNear="375"                                                               tip-description="This is the area that if you were to autoattack within, would put you in combat."/>
+      </MarkerCategory>
+    </MarkerCategory>
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Knights ========== -->
     <POI MapID="1177" xpos="115.401" ypos="12.456" zpos="153.006"  GUID="D3TdNEjLFECd1ntKnkDcaA==" type="HMP.F_NM_c1"    iconFile="Assets/General/1.png" rotate-z="90"/>
     <POI MapID="1177" xpos="92.618"  ypos="12.069" zpos="168.462"  GUID="ZeSgHnJTfECytz2/yyLeXw==" type="HMP.F_NM_c1"    iconFile="Assets/General/2.png" rotate-z="205"/>
     <POI MapID="1177" xpos="90.366"  ypos="11.947" zpos="139.640"  GUID="Z+mzkaYKOECG+yc90OclmA==" type="HMP.F_NM_c1"    iconFile="Assets/General/3.png" rotate-z="-35"/>
-    <!-- ========== MAMA Invisible Gadget ========== -->
-    <Trail trailData="Assets/Fracs/NM_MAMA-Hitbox.trl"             alpha="1" animSpeed="0"         type="HMP.F_NM_c1_2.sc1"/>
-    <Trail trailData="Assets/Fracs/NM_MAMA-Traps.trl"              alpha="1" animSpeed="0"         type="HMP.F_NM_c1_2.sc2"/>
-    <Trail trailData="Assets/Fracs/NM_MAMA-AutoRange.trl"          alpha="1" animSpeed="0"         type="HMP.F_NM_c1_2.sc3"/>
     <!-- ========== Siax Directions ========== -->
     <POI MapID="1177" xpos="39.624"  ypos="44.601" zpos="-46.315"  GUID="BanG0e6C0EepzwjZ8642gg==" type="HMP.F_NM_c2"    iconFile="Assets/General/n.png" rotate-z="180" tip-name="North"/>
     <POI MapID="1177" xpos="43.504"  ypos="44.928" zpos="-104.055" GUID="/4jQnjR4qU+d3yZktZDSiw==" type="HMP.F_NM_c2"    iconFile="Assets/General/s.png"                tip-name="South"/>
@@ -286,6 +298,19 @@
     <POI MapID="1177" xpos="48.134"  ypos="43.036" zpos="26.115"   GUID="Pqw5Mz74F0Gy9EVFTQZX/Q==" type="HMP.F_NM_c3"/>
     <!-- ========== North ========== -->
     <POI MapID="1177" xpos="41.746"  ypos="44.797" zpos="64.036"   GUID="P0VtrunYg0O7c+g/POoDVw==" type="HMP.F_NM_c4"/>
+    
+    <!-- ==================== OPTIMIZATIONS ==================== -->
+    <!-- ========== Max Ranges (Traps / Mines) ========== -->
+    <!-- ===== Siax ===== -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Mines1.trl" type="HMP.F_NM_opti.b2.sc1.asc1.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Mines2.trl" type="HMP.F_NM_opti.b2.sc1.asc1.yasc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Traps1.trl" type="HMP.F_NM_opti.b2.sc1.asc2.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Traps2.trl" type="HMP.F_NM_opti.b2.sc1.asc2.yasc2"/>
+    <!-- ========== MAMA Invisible Gadget ========== -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B1_Hitbox.trl"    type="HMP.F_NM_opti.sc2.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B1_Traps1.trl"    type="HMP.F_NM_opti.sc2.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B1_AutoRange.trl" type="HMP.F_NM_opti.sc2.asc3"/>
+    
     <!-- ========== Slaying ========== -->
     <POI MapID="1177" xpos="48.387"  ypos="25.277" zpos="153.057"  GUID="8meljvOM5kaSbhcbbfmumA==" type="HMP.F_NM_sy.s1" iconFile="Assets/Fracs/Slaying/NM1.png"/>
     <POI MapID="1177" xpos="48.387"  ypos="11.277" zpos="153.057"  GUID="9meljvOM5kaSbhcbbfmumA==" type="HMP.F_NM_sy.s1" iconFile="Assets/Fracs/Slaying/fBG.png" heightOffset="15.5"/>
@@ -305,21 +330,54 @@
       <MarkerCategory name="sc2"        DisplayName="Rift Borders"                                                   fadeFar="850"  fadeNear="750"  texture="Assets/Boundary/RedLine.png"                                     tip-description="Do a quick turn-around after entering to get immediately thrown to the next island."/>
     </MarkerCategory>
     <MarkerCategory   name="F_ShO_c1"   DisplayName="Viirastra Skip"                                                                                                                      iconSize="0.5"                      mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory   name="F_ShO_c1_2" DisplayName="Artsariiv 600r Areas" defaultToggle="0" cull="CounterClockwise" fadeFar="3000" fadeNear="2750" texture="Assets/Boundary/RedLine.png"                                     mapVisibility="0" minimapVisibility="0" tip-description="Standing in any of these areas allows any 600r skill to hit all surrounding Artsariiv's.">
-      <MarkerCategory name="sc1"        DisplayName="North West"/>
-      <MarkerCategory name="sc2"        DisplayName="North East"/>
-      <MarkerCategory name="sc3"        DisplayName="South West"/>
-      <MarkerCategory name="sc4"        DisplayName="South East"/>
-    </MarkerCategory>
     <MarkerCategory   name="F_ShO_c2"   DisplayName="Arkk Directions"      color="c4ac54"    cull="CounterClockwise" fadeFar="3000" fadeNear="2750"                                                       rotate-x="90"/>
-    <MarkerCategory   name="F_ShO_sy"   DisplayName="Slaying"                                cull="CounterClockwise"                                                                                                          mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="s1"         DisplayName="Skorvald"                                                       fadeFar="1000" fadeNear="750"                                        iconSize="1.25" rotate="165,15,290" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
-      <MarkerCategory name="s2"         DisplayName="Artsariiv"                                                      fadeFar="1750" fadeNear="1500"                                       iconSize="1.75" rotate="115,0,290"  tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
-      <MarkerCategory name="s3"         DisplayName="Arkk"                                                           fadeFar="1250" fadeNear="1000"                                       iconSize="1.75" rotate="115,0,180"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Impact"/>
+    <MarkerCategory name="F_ShO_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+      <MarkerCategory name="sc1" DisplayName="Max Ranges"                 alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="The Orb-specific ranges disappear on combat start.">
+        <MarkerCategory name="b1"   DisplayName="Skorvald">
+          <MarkerCategory name="asc1"    DisplayName="Mines"              fadeFar="350" fadeNear="300"          tip-description="Is slightly larger to the north. If accuracy is needed for that let me know @ QuitarHero.1645">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
+          <MarkerCategory name="asc2"    DisplayName="Traps"              fadeFar="290" fadeNear="240">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
+        </MarkerCategory>
+        <MarkerCategory name="b2"   DisplayName="Artsariiv">
+          <MarkerCategory name="asc1"    DisplayName="Mines"              fadeFar="350" fadeNear="300">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
+          <MarkerCategory name="asc2"    DisplayName="Traps"              fadeFar="290" fadeNear="240">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
+        </MarkerCategory>
+        <MarkerCategory name="b3"   DisplayName="Arkk">
+          <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="350" fadeNear="300"/>
+          <MarkerCategory name="asc2" DisplayName="Traps" fadeFar="290" fadeNear="240"/>
+        </MarkerCategory>
+      </MarkerCategory>
+      <MarkerCategory name="sc2"   DisplayName="Artsariiv 600r Areas" alpha="1" animSpeed="0" cull="CounterClockwise" fadeFar="3000" fadeNear="2750" texture="Assets/Boundary/RedLine.png" tip-description="Standing in any of these areas allows any 600r skill to hit all surrounding Artsariiv's.">
+        <MarkerCategory name="asc1" DisplayName="North West"/>
+        <MarkerCategory name="asc2" DisplayName="North East"/>
+        <MarkerCategory name="asc3" DisplayName="South West"/>
+        <MarkerCategory name="asc4" DisplayName="South East"/>
+      </MarkerCategory>
+      <MarkerCategory name="sc3"    DisplayName="Flux Anomalies">
+        <MarkerCategory name="asc1" DisplayName="Spawn Position"/>
+        <MarkerCategory name="asc2" DisplayName="Hitbox"/>
+      </MarkerCategory>
+    </MarkerCategory>
+    <MarkerCategory name="F_ShO_sy" DisplayName="Slaying"   cull="CounterClockwise"                                                                                                          mapVisibility="0" minimapVisibility="0">
+      <MarkerCategory name="s1"     DisplayName="Skorvald"                          fadeFar="1000" fadeNear="750"                                        iconSize="1.25" rotate="165,15,290" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
+      <MarkerCategory name="s2"     DisplayName="Artsariiv"                         fadeFar="1750" fadeNear="1500"                                       iconSize="1.75" rotate="115,0,290"  tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
+      <MarkerCategory name="s3"     DisplayName="Arkk"                              fadeFar="1250" fadeNear="1000"                                       iconSize="1.75" rotate="115,0,180"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Impact"/>
     </MarkerCategory>
   </MarkerCategory>
   <POIs>
     <!-- ========== Skorvald Launches ========== -->
+    <!-- Arrows -->
     <POI MapID="1205" xpos="-511.784" ypos="79.3191" zpos="428.161"  GUID="1Xat6OPQV0uXUk65wVUUKw==" type="HMP.F_ShO_c0.sc1"                        fadeFar="750"  fadeNear="500"                                      rotate="180,0,135"/>
     <POI MapID="1205" xpos="-519.533" ypos="79.3154" zpos="435.175"  GUID="XLvdiwR3cUSv33BwnP+7kA==" type="HMP.F_ShO_c0.sc1"                        fadeFar="750"  fadeNear="500"                                      rotate="180,0,135"/>
     <POI MapID="1205" xpos="-532.289" ypos="78.8292" zpos="397.643"  GUID="dc5sbB9be0WGPOgE5TNhXg==" type="HMP.F_ShO_c0.sc1"                        fadeFar="1350" fadeNear="1100"                                     rotate="180,0,230"/>
@@ -339,16 +397,28 @@
     <POI MapID="1205" xpos="342.781"  ypos="108.648" zpos="96.860"   GUID="fbTuKujAs0iRKamV7PwQyA==" type="HMP.F_ShO_c1"    cull="CounterClockwise" fadeFar="1000" fadeNear="500"  iconFile="Assets/Fracs/Jump-1.png"  rotate="190,0,310"/>
     <POI MapID="1205" xpos="331.750"  ypos="111.834" zpos="90.772"   GUID="qtKVAC3yhU2uaEFf4bWp+g==" type="HMP.F_ShO_c1"                            fadeFar="1000" fadeNear="750"  iconFile="Assets/Fracs/Jump-1.png"  rotate="90,0,-65"/>
     <POI MapID="1205" xpos="291.389"  ypos="119.614" zpos="72.273"   GUID="pyoT/vbxZkSvCIcsA8Bpyw==" type="HMP.F_ShO_c1"    cull="CounterClockwise" fadeFar="3000" fadeNear="2250" iconFile="Assets/Fracs/Jump-1y.png" rotate="90,0,-65"/>
-    <!-- ========== Artsariiv 600r Areas ========== -->
-    <Trail trailData="Assets/Fracs/ShO_NW-Area.trl"  animSpeed="0"   alpha="1"                       type="HMP.F_ShO_c1_2.sc1"/>
-    <Trail trailData="Assets/Fracs/ShO_NE-Area.trl"  animSpeed="0"   alpha="1"                       type="HMP.F_ShO_c1_2.sc2"/>
-    <Trail trailData="Assets/Fracs/ShO_SW-Area.trl"  animSpeed="0"   alpha="1"                       type="HMP.F_ShO_c1_2.sc3"/>
-    <Trail trailData="Assets/Fracs/ShO_SE-Area.trl"  animSpeed="0"   alpha="1"                       type="HMP.F_ShO_c1_2.sc4"/>
     <!-- ========== Arkk Directions ========== -->
     <POI MapID="1205" xpos="-455.315" ypos="72.456"  zpos="-395.400" GUID="Ze7TDtDe4kyefOJdnSMpZQ==" type="HMP.F_ShO_c2"                                                           iconFile="Assets/General/n.png"     rotate-z="180"     tip-name="North"/>
     <POI MapID="1205" xpos="-421.715" ypos="72.477"  zpos="-429.567" GUID="KyDTNWNN9kGRYKUbq9HUjw==" type="HMP.F_ShO_c2"                                                           iconFile="Assets/General/e.png"     rotate-z="90"      tip-name="East"/>
     <POI MapID="1205" xpos="-455.382" ypos="72.477"  zpos="-463.386" GUID="XFRHjzwReEK2vd2B3wF75A==" type="HMP.F_ShO_c2"                                                           iconFile="Assets/General/s.png"                        tip-name="South"/>
     <POI MapID="1205" xpos="-489.319" ypos="72.477"  zpos="-429.455" GUID="rs/YBaonHEGS4Ce9VgFv5A==" type="HMP.F_ShO_c2"                                                           iconFile="Assets/General/w.png"     rotate-z="270"     tip-name="West"/>
+    
+    <!-- ========== Optimizations ========== -->
+    <!-- ===== Max Ranges (Mines / Traps) ===== -->
+    <!-- Skorvald -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Mines1.trl" type="HMP.F_ShO_opti.b1.sc2.asc1.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Mines2.trl" type="HMP.F_ShO_opti.b1.sc2.asc1.yasc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Traps1.trl" type="HMP.F_ShO_opti.b1.sc2.asc2.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Traps2.trl" type="HMP.F_ShO_opti.b1.sc2.asc2.yasc2"/>
+    <!-- Artsariiv -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_Mines1.trl" type="HMP.F_ShO_opti.b2.sc2.asc1.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_Traps1.trl" type="HMP.F_ShO_opti.b2.sc2.asc2.yasc1"/>
+    <!-- ========== Artsariiv 600r Areas ========== -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_NW-Area.trl" type="HMP.F_ShO_opti.sc2.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_NE-Area.trl" type="HMP.F_ShO_opti.sc2.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_SW-Area.trl" type="HMP.F_ShO_opti.sc2.asc3"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_SE-Area.trl" type="HMP.F_ShO_opti.sc2.asc4"/>
+    
     <!-- ========== Slaying ========== -->
     <POI MapID="1205" xpos="-532.079" ypos="100.090" zpos="435.470"  GUID="gbkIwOdqaUOod5cKtQbaug==" type="HMP.F_ShO_sy.s1"                                                        iconFile="Assets/Fracs/Slaying/ShO1.png"/>
     <POI MapID="1205" xpos="-532.079" ypos="86.090"  zpos="435.470"  GUID="hbkIwOdqaUOod5cKtQbaug==" type="HMP.F_ShO_sy.s1"  fadeFar="1250" fadeNear="1000"    heightOffset="15.5" iconFile="Assets/Fracs/Slaying/fBG.png"/>
@@ -362,12 +432,12 @@
 <!-- ======================================== SILENT SURF ================================================================================================================================================================= -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
     <MarkerCategory name="F_SS_opti" DisplayName="Optimizations" defaultToggle="0" minimapVisibility="0" mapVisibility="0">
-      <MarkerCategory name="sc1" DisplayName="Boss Hitbox" defaultToggle="0"/>
-      <MarkerCategory name="sc2" DisplayName="Max Ranges"  tip-description="If placed before Kanaxai is active, they will not proc. Take care at start of fight.">
+      <MarkerCategory name="sc1" DisplayName="Boss Hitbox"/>
+      <MarkerCategory name="sc2" DisplayName="Max Ranges"  alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="If placed before Kanaxai is active, they will not proc. Take care at start of fight.">
         <MarkerCategory name="asc1" DisplayName="Mines"    fadeFar="350" fadeNear="300"/>
         <MarkerCategory name="asc2" DisplayName="Traps"    fadeFar="290" fadeNear="240"/>
       </MarkerCategory>
-      <MarkerCategory name="sc3" DisplayName="Aspect Positions"  cull="CounterClockwise" fadeFar="2000" fadeNear="1850" heightOffset="-0.05" rotate-x="180" minimapVisibility="0" mapVisibility="0">
+      <MarkerCategory name="sc3" DisplayName="Aspect Positions"  cull="CounterClockwise" fadeFar="2000" fadeNear="1850" heightOffset="-0.05" rotate-x="180">
         <MarkerCategory name="asc1" DisplayName="Spawn Position"                                   iconSize="0.35"/>
         <MarkerCategory name="asc2" DisplayName="Hitbox"         iconFile="Assets/Shapes/Orb5.png" iconSize="1.9049989713" color="b03333"/>
       </MarkerCategory>
@@ -377,11 +447,11 @@
   <POIs>
     <!-- ========== Optimizations ========== -->
     <!-- Boss Hitbox -->
-    <Trail trailData="Assets/Fracs/SS_BossHitbox.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_SS_opti.sc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1500_Hitbox.trl" type="HMP.F_SS_opti.sc1"/>
     <!-- Max Ranges -->
-    <Trail trailData="Assets/Fracs/SS_Mines.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_SS_opti.sc2.asc1"/>
-    <Trail trailData="Assets/Fracs/SS_Traps.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_SS_opti.sc2.asc2"/>
-    <!-- Aspect Positions -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1500_Mines1.trl" type="HMP.F_SS_opti.sc2.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1500_Traps1.trl" type="HMP.F_SS_opti.sc2.asc2"/>
+    <!-- ===== Aspect Positions ===== -->
     <!-- North -->
     <POI MapID="1500" xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="DwSfRSigjkKe6zEt7xzmZg==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot.png"/>
     <POI MapID="1500" xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="IZXyOYxz6Uab/xQeXsGxvA==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot-border.png"/>
@@ -402,6 +472,7 @@
     <POI MapID="1500" xpos="-135.382" ypos="106.259" zpos="112.878" GUID="pTiXHgHaXEiMTXRTcsE2lg==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
     <POI MapID="1500" xpos="-135.382" ypos="106.259" zpos="112.878" GUID="vuM8KjVCXU2P1PowUGEE8w==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
     <POI MapID="1500" xpos="-135.382" ypos="106.259" zpos="112.878" GUID="PespW2aLNEyv0+9FTYiNDw==" type="HMP.F_SS_opti.sc3.asc2" fadeFar="2250" fadeNear="2100"/>
+    
     <!-- ========== Slaying ========== -->
     <POI MapID="1500" xpos="195.427" ypos="624.193" zpos="168.306" GUID="xgq6FzMP8U+FU58Zhv9T/w==" type="HMP.F_SS_sy" iconFile="Assets/Fracs/Slaying/SS1.png"/>
     <POI MapID="1500" xpos="195.427" ypos="610.193" zpos="168.306" GUID="iwhXOxwZQkuM0RcMWi9ScQ==" type="HMP.F_SS_sy" iconFile="Assets/Fracs/Slaying/fBG.png" heightOffset="15.5"/>
@@ -514,6 +585,12 @@
 <!-- ======================================== SOLITARY THRONE ================================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
     <MarkerCategory name="F_ST_c1" DisplayName="Arena Boundary"     cull="CounterClockwise" fadeFar="1500" fadeNear="1250"                                    minimapVisibility="0" mapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+    <MarkerCategory name="F_ST_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+      <MarkerCategory name="sc1"     DisplayName="Max Ranges" alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="This is for The Eternal Tyrnat">
+        <MarkerCategory name="asc1"  DisplayName="Mines"      fadeFar="350" fadeNear="300"/>
+        <MarkerCategory name="asc2"  DisplayName="Traps"      fadeFar="290" fadeNear="240"/>
+      </MarkerCategory>
+    </MarkerCategory>
     <MarkerCategory name="F_ST_sy" DisplayName="Slaying"                                                                                                      minimapVisibility="0" mapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start">
       <MarkerCategory name="s1"    DisplayName="Platform 1"                                 fadeFar="2000" fadeNear="1750" iconSize="2.5"  rotate="90,0,180"/>
       <MarkerCategory name="s2"    DisplayName="Platforms 2-4"                              fadeFar="2000" fadeNear="1750" iconSize="2.25" rotate="90,0,13.5"/>
@@ -524,6 +601,12 @@
   <POIs>
     <!-- ========== Boundary ========== -->
     <Trail trailData="Assets/Boundary/FracST1-Bound.trl" animSpeed="0" alpha="1" type="HMP.F_ST_c1" texture="Assets/Boundary/RedLine.png"/>
+    
+    <!-- ========== Optimizations ========== -->
+    <!-- ===== Max Ranges (Mines / Traps) ===== -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1636_Mines1.trl" type="HMP.F_ST_opti.sc1.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1636_Traps1.trl" type="HMP.F_ST_opti.sc1.asc2"/>
+    
     <!-- ========== Slaying ========== -->
     <POI MapID="1636" xpos="32.358"  ypos="-56.621" zpos="-130.336" GUID="k3CERLo/00G2lz+OZoHD7g==" type="HMP.F_ST_sy.s1" iconFile="Assets/Fracs/Slaying/fBG.png" cull="CounterClockwise" heightOffset="10.5"/>
     <POI MapID="1636" xpos="32.358"  ypos="-47.621" zpos="-130.336" GUID="qdEcg4XIgkOnTikdIR5bYA==" type="HMP.F_ST_sy.s1" iconFile="Assets/Fracs/Slaying/ST1.png" cull="CounterClockwise"/>
@@ -546,11 +629,11 @@
     </MarkerCategory>
     <MarkerCategory   name="F_SP_c5" DisplayName="FotM Skip"            cull="CounterClockwise"                                                                 mapVisibility="0" minimapVisibility="0"/>
     <MarkerCategory   name="F_SP_c6" DisplayName="Dialogue Door Skip"                                                                                           mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory   name="F_SP_opti" DisplayName="Boss Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="sc1" DisplayName="Ai's Hitbox" defaultToggle="0" fadeFar="320" fadeNear="270"/>
-      <MarkerCategory name="sc2" DisplayName="Max Ranges">
-        <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="320" fadeNear="270"/>
-        <MarkerCategory name="asc2" DisplayName="Traps" fadeFar="265" fadeNear="215"/>
+    <MarkerCategory   name="F_SP_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+      <MarkerCategory name="sc1" DisplayName="Ai's Hitbox" alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" fadeFar="320" fadeNear="270"/>
+      <MarkerCategory name="sc2" DisplayName="Max Ranges"  alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="This is for Ai (Light and Dark)">
+        <MarkerCategory name="asc1" DisplayName="Mines"    fadeFar="320" fadeNear="270"/>
+        <MarkerCategory name="asc2" DisplayName="Traps"    fadeFar="265" fadeNear="215"/>
       </MarkerCategory>
     </MarkerCategory>
     <MarkerCategory   name="F_SP_sy" DisplayName="Slaying"              cull="CounterClockwise"                                                                 mapVisibility="0" minimapVisibility="0">
@@ -615,12 +698,14 @@
     <POI MapID="1384" xpos="69.837"   ypos="244.425" zpos="209.42"   GUID="gqv0EM4QfUCFU5w9uzSXnw==" type="HMP.F_SP_c6"     cull="CounterClockwise" fadeFar="750"  fadeNear="550"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.3"                        rotate="90,0,0"/>
     <POI MapID="1384" xpos="75.599"   ypos="247.166" zpos="189.42"   GUID="x4aIKJojSECbsW2+FQEm2A==" type="HMP.F_SP_c6"     cull="CounterClockwise" fadeFar="500"  fadeNear="300"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.5"                        rotate="90,0,105"/>
     <POI MapID="1384" xpos="131.267"  ypos="231.789" zpos="167.652"  GUID="bZT/L00Dt0OaMPmvWynFHg==" type="HMP.F_SP_c6"                             fadeFar="750"  fadeNear="500"  iconFile="Assets/Fracs/C-Choya-1.png"           iconSize="0.65"/>
+    
     <!-- ========== Optimizations ========== -->
-    <!-- Boss Hitbox -->
-    <Trail trailData="Assets/Fracs/SP_BossHitbox.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_SP_opti.sc1"/>
-    <!-- Max Ranges -->
-    <Trail trailData="Assets/Fracs/SP_Mines.trl"      texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_SP_opti.sc2.asc1"/>
-    <Trail trailData="Assets/Fracs/SP_Traps.trl"      texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_SP_opti.sc2.asc2"/>
+    <!-- Ai's Hitbox -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1384_Hitbox.trl" type="HMP.F_SP_opti.sc1"/>
+    <!-- Max Ranges (Mines / Traps) -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1384_Mines1.trl" type="HMP.F_SP_opti.sc2.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1384_Traps1.trl" type="HMP.F_SP_opti.sc2.asc2"/>
+    
     <!-- ========== Slaying ========== -->
     <POI MapID="1384" xpos="181.581"  ypos="25.648"  zpos="-148.331" GUID="ojMTy8Jl4kOLg6PAroWJwQ==" type="HMP.F_SP_sy.s1"                                                         iconFile="Assets/Fracs/Slaying/SP1.png"/>
     <POI MapID="1384" xpos="181.581"  ypos="11.648"  zpos="-148.331" GUID="pjMTy8Jl4kOLg6PAroWJwQ==" type="HMP.F_SP_sy.s1"                                     heightOffset="15.5" iconFile="Assets/Fracs/Slaying/fBG.png"/>
@@ -757,11 +842,11 @@
 <!-- ======================================== THE LONELY TOWER =============================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
     <MarkerCategory name="F_TLT_c1" DisplayName="Avatar Tether Radius"            fadeFar="1750" fadeNear="1500" iconSize="19.5" rotate="180,0,55" minimapVisibility="0" mapVisibility="0"/>
-    <MarkerCategory name="F_TLT_opti" DisplayName="Optimizations">
-      <MarkerCategory name="sc1" DisplayName="Boss Hitbox"/>
-      <MarkerCategory name="sc2" DisplayName="Max Ranges">
-        <MarkerCategory name="asc1" DisplayName="Mines"    fadeFar="350" fadeNear="300"/>
-        <MarkerCategory name="asc2" DisplayName="Traps"    fadeFar="290" fadeNear="240"/>
+    <MarkerCategory name="F_TLT_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+      <MarkerCategory name="sc1"    DisplayName="Eparch's Hitbox"/>
+      <MarkerCategory name="sc2"    DisplayName="Max Ranges" alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="This is for Eparch">
+        <MarkerCategory name="asc1" DisplayName="Mines"   fadeFar="350" fadeNear="300"/>
+        <MarkerCategory name="asc2" DisplayName="Traps"   fadeFar="290" fadeNear="240"/>
       </MarkerCategory>
     </MarkerCategory>
     <MarkerCategory name="F_TLT_sy" DisplayName="Slaying" cull="CounterClockwise" iconSize="2.5"                                                   minimapVisibility="0" mapVisibility="0">
@@ -773,13 +858,14 @@
   <POIs>
     <!-- Avatar Tether Radius (480r) -->
     <POI MapID="1538" xpos="48.363"   ypos="896.015" zpos="59.4"    GUID="qNHOe/2/JUyq7srB4shIRw==" type="HMP.F_TLT_c1"    iconFile="Assets/Shapes/Hitbox1.png"    heightOffset="-0.05" alpha="0.5"/>
+    
     <!-- ========== Optimizations ========== -->
-    <POI MapID="1538" xpos="28.369" ypos="896.03" zpos="71.206" type="HMP.F_TLT_opti.sc1" iconFile="Assets/General/dot.png" iconSize="0.5" heightOffset="-0.05" rotate-x="180"/>
-    <!-- Boss Hitbox -->
-    <Trail trailData="Assets/Fracs/LT_BossHitbox.trl" alpha="1" animSpeed="0" type="HMP.F_TLT_opti.sc1"      texture="Assets/Boundary/RedLine.png"/>
+    <!-- Eparch's Hitbox -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1538_Hitbox.trl" type="HMP.F_TLT_opti.sc1"/>
     <!-- Max Ranges -->
-    <Trail trailData="Assets/Fracs/LT_Mines.trl"      alpha="1" animSpeed="0" type="HMP.F_TLT_opti.sc2.asc1" texture="Assets/Boundary/RedLine.png"/>
-    <Trail trailData="Assets/Fracs/LT_Traps.trl"      alpha="1" animSpeed="0" type="HMP.F_TLT_opti.sc2.asc2" texture="Assets/Boundary/RedLine.png"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1538_Mines1.trl" type="HMP.F_TLT_opti.sc2.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1538_Traps1.trl" type="HMP.F_TLT_opti.sc2.asc2"/>
+    
     <!-- Slaying -->
     <POI MapID="1538" xpos="-101.231" ypos="865.05"  zpos="99.3706" GUID="Qr/3u0XLpk6aV49bBoJxLw==" type="HMP.F_TLT_sy.s1" iconFile="Assets/Fracs/Slaying/TLT1.png"/>
     <POI MapID="1538" xpos="-101.231" ypos="851.05"  zpos="99.3706" GUID="Pr/3u0XLpk6aV49bBoJxLw==" type="HMP.F_TLT_sy.s1" iconFile="Assets/Fracs/Slaying/fBG.png" heightOffset="15.5"/>
