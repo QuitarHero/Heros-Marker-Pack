@@ -1,55 +1,45 @@
 HMP.PathingVersionCheck = {
-  {1, 9, 0}, --Stable
-  {1, 10, 5} --Daily Fractal Script Requirement
+  VersionTables = {
+    --Fractal Daily Script Requirement
+    {1, 10, 5},
+    --Stable
+    {1, 9, 0}
+  },
+  VersionStrings = {
+    "1.10.5", "1.9.0"
+  }
 }
 
 local moduleCheck = HMP.PathingVersionCheck
 
-function HMP_GetPathingVersion(checkRef)
-  local version = tostring(PathingVersion)
-  local userVersion, value = {}, 0
-  --We get the 1st number of the version
-  for i = value, 50 do
-    if( string.sub(version, i, i) == "." ) then
-      table.insert(userVersion, tonumber(string.sub(version, value, i-1)))
-      value = i+1
-      break
-    end
+local function getVersionTable(version)
+  local table = {}
+  for a, number in string.gmatch(version, "%d+") do
+    table[a] = number
   end
-  --We get the 2nd number of the version
-  for i = value, 50 do
-    if( string.sub(version, i, i) == "." ) then
-      table.insert(userVersion, tonumber(string.sub(version, value, i-1)))
-      value = i+1
-      break
-    end
-  end
-  --We get the 3rd number of the version
-  for i = value, 50 do
-    if( string.sub(version, i, i) == "" ) then
-      table.insert(userVersion, tonumber(string.sub(version, value, i-1)))
-      value = i+1
-      break
-    end
-  end
-  
-  --Checking version
-  if( userVersion[1] >= moduleCheck[checkRef][1] ) then
-    if( userVersion[2] > moduleCheck[checkRef][2] ) then
+  return table
+end
+
+function HMP_CheckPathingVersion(checkRef)
+  if( Pathing.IsVersionAtLeast("0.0.0") ~= nil ) then
+    if( Pathing.IsVersionAtLeast(moduleCheck.VersionStrings[checkRef]) ) then
       return true
-    elseif( userVersion[2] == moduleCheck[checkRef][2] ) then
-      if( userVersion[3] >= moduleCheck[checkRef][3] ) then
-        return true
-      else
-        return false
-      end
     else
       return false
     end
   else
-    return false
+    local userVersion = getVersionTable(Pathing.Version)
+    for a, num in ipairs(userVersion) do
+      if( num < moduleCheck.VersionTables[checkRef][a] ) then
+        return false
+      elseif( a == #userVersion and num >= moduleCheck.VersionTables[checkRef][a] ) then
+        return true
+      end
+    end
   end
 end
+
+
 
 function HMP_NotifyUser(version)
   local ver = "v" .. moduleCheck[version][1] .. "." .. moduleCheck[version][2] .. "." .. moduleCheck[version][3]

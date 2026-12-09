@@ -36,14 +36,14 @@ Pack:Require(Dir[1] .. "MenuInfo")
 
 if(not Mumble.IsAvailable) then Debug:Error("Hero's Pack: Mumble API unavailable, script load aborted.")
 elseif( not GetBool("PackScriptToggle") ) then Debug:Error("Hero's Pack: Main Script loading aborted on user preference.")
-elseif( HMP_GetPathingVersion(1) == false ) then Debug:Error("Hero's Pack: Pathing Module version is not the Stable nor a Pre-Release version. Please update the Pathing Module.")
+elseif( HMP_CheckPathingVersion(1) == false ) then Debug:Error("Hero's Pack: Pathing Module version: " .. Pathing.Version .. " is not a Stable nor Pre-Release version. Please update the Pathing Module.")
 else
   local map, check = Mumble.CurrentMap.Id, false
   
   --Temporary check for the Fractal Daily Script (Future me needs to make this better)
   for a, FractalMaps in ipairs(HMP.FractalDailyMaps) do
     if( map == FractalMaps[1] and HMP_GetPathingVersion(2) ) then Pack:Require("scripts/Fractals/Fractal_Dailies.lua")
-    elseif( map == FractalMaps[1] and HMP_GetPathingVersion(2) == false ) then Debug:Error("Hero's Pack: Pathing Module version is not v1.10.5 or above. Fractal Daily script aborted.") HMP_NotifyUser(2)
+    elseif( map == FractalMaps[1] and HMP_GetPathingVersion(2) == false ) then Debug:Error("Hero's Pack: Pathing Module version: " .. Pathing.Version .. " is not v1.10.5 or above. Fractal Daily script aborted.") HMP_NotifyUser(2)
     end
   end
   
