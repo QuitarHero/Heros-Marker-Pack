@@ -42,8 +42,8 @@ else
   
   --Temporary check for the Fractal Daily Script (Future me needs to make this better)
   for a, FractalMaps in ipairs(HMP.FractalDailyMaps) do
-    if( map == FractalMaps[1] and HMP_GetPathingVersion(2) ) then Pack:Require("scripts/Fractals/Fractal_Dailies.lua")
-    elseif( map == FractalMaps[1] and HMP_GetPathingVersion(2) == false ) then Debug:Error("Hero's Pack: Pathing Module version: " .. Pathing.Version .. " is not v1.10.5 or above. Fractal Daily script aborted.") HMP_NotifyUser(2)
+    if( map == FractalMaps[1] and HMP_CheckPathingVersion(2) ) then Pack:Require("scripts/Fractals/Fractal_Dailies.lua")
+    elseif( map == FractalMaps[1] and HMP_CheckPathingVersion(2) == false ) then Debug:Error("Hero's Pack: Pathing Module version: " .. Pathing.Version .. " is not v1.10.5 or above. Fractal Daily script aborted.") HMP_NotifyUser(2)
     end
   end
   
