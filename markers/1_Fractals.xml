@@ -143,26 +143,31 @@
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
     <MarkerCategory name="F_KF_c1" DisplayName="Boundary"  fadeFar="900"  fadeNear="800"                                   script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start" mapVisibility="0" minimapVisibility="0"/>
     <MarkerCategory name="F_KF_c2" DisplayName="Max Melee" fadeFar="300"  fadeNear="275"/>
+    
     <MarkerCategory name="F_KF_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="sc1"    DisplayName="Max Ranges"     alpha="1" animSpeed="0" fadeFar="300" fadeNear="275" texture="Assets/Boundary/RedLine.png" tip-description="This is for the Whispering Shadow">
+      
+      <MarkerCategory name="sc1" DisplayName="Max Ranges" alpha="1" animSpeed="0" fadeFar="300" fadeNear="275" texture="Assets/Boundary/RedLine.png" tip-description="This is for the Whispering Shadow">
         <MarkerCategory name="asc1" DisplayName="Mines"/>
         <MarkerCategory name="asc2" DisplayName="Traps"/>
       </MarkerCategory>
-      <MarkerCategory name="sc2"   DisplayName="Initial Updraft Positions" fadeFar="1800" fadeNear="1650" heightOffset="-0.1" iconFile="Assets/General/dot.png" iconSize="0.5" rotate-x="180" tip-description="At the start of the Whispering Shadow fight, the person with the highest toughness within the Shadow's FoV can aim her PoV at the Mistlock to roughly, statically set the 1st updraft positions.">
-        <MarkerCategory name="n"   DisplayName="North" defaultToggle="0"/>
-        <MarkerCategory name="w"   DisplayName="West"  defaultToggle="0"/>
-        <MarkerCategory name="s"   DisplayName="South" defaultToggle="0"/>
-        <MarkerCategory name="e"   DisplayName="East"/>
+      
+      <MarkerCategory name="sc2" DisplayName="Initial Updraft Positions" fadeFar="1800" fadeNear="1650" heightOffset="-0.1" iconFile="Assets/General/dot.png" iconSize="0.5" rotate-x="180" tip-description="At the start of the Whispering Shadow fight, the person with the highest toughness within the Shadow's FoV can aim her PoV at the Mistlock to roughly, statically set the 1st updraft positions.">
+        <MarkerCategory name="n" DisplayName="North" defaultToggle="0"/>
+        <MarkerCategory name="w" DisplayName="West"  defaultToggle="0"/>
+        <MarkerCategory name="s" DisplayName="South" defaultToggle="0"/>
+        <MarkerCategory name="e" DisplayName="East"/>
       </MarkerCategory>
+      
     </MarkerCategory>
-    <MarkerCategory name="F_KF_sy" DisplayName="Slaying"    fadeFar="1900" fadeNear="1750" cull="CounterClockwise" iconSize="2.5"  rotate="93,0,171"   tip-description="• Ice Brood&#xA;• Force&#xA;• Icebrood" mapVisibility="0" minimapVisibility="0"/>
+    
+    <MarkerCategory name="F_KF_sy" DisplayName="Slaying" fadeFar="1900" fadeNear="1750" cull="CounterClockwise" iconSize="2.5"  rotate="93,0,171"   tip-description="• Ice Brood&#xA;• Force&#xA;• Icebrood" mapVisibility="0" minimapVisibility="0"/>
   </MarkerCategory>
   
   <POIs>
     <!-- Whispering Shadow Boundary -->
     <Trail trailData="Assets/Boundary/FracKF1-Bound.trl" texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_KF_c1"/>
     <!-- Max Melee -->
-    <Trail trailData="Assets/Fracs/M1584_MaxMelee.trl"  texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_KF_c2.sc1"/>
+    <Trail trailData="Assets/Fracs/M1584_MaxMelee.trl"   texture="Assets/Boundary/RedLine.png" alpha="1" animSpeed="0" type="HMP.F_KF_c2.sc1"/>
     <!-- ========== Optimizations ========== -->
     <!-- Max Ranges (Mines / Traps) -->
     <Trail trailData="Assets/Fracs/Optimizations/M1584_Mines1.trl" type="HMP.F_KF_opti.sc1.asc1"/>
