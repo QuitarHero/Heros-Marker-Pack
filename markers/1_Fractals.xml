@@ -754,28 +754,35 @@
   
 <!-- ======================================== SUNQUA PEAK ================================================================================================================================================================== -->
   <MarkerCategory     name="HMP"     DisplayName="Hero's Pack">
-    <MarkerCategory   name="F_SP_c1" DisplayName="Platform Jumps"       cull="CounterClockwise"                                                                 mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory   name="F_SP_c2" DisplayName="VotM Skip"            cull="CounterClockwise"                              iconSize="0.75"                    mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory   name="F_SP_c3" DisplayName="Waterfall Skip"       cull="CounterClockwise"                                                                 mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory   name="F_SP_c4" DisplayName="Ele Skip"                                                                                                     mapVisibility="0" minimapVisibility="0">
+    <MarkerCategory   name="F_SP_c1" DisplayName="Platform Jumps"     cull="CounterClockwise"                 mapVisibility="0" minimapVisibility="0"/>
+    <MarkerCategory   name="F_SP_c2" DisplayName="VotM Skip"          cull="CounterClockwise" iconSize="0.75" mapVisibility="0" minimapVisibility="0"/>
+    <MarkerCategory   name="F_SP_c3" DisplayName="Waterfall Skip"     cull="CounterClockwise"                 mapVisibility="0" minimapVisibility="0"/>
+    <MarkerCategory   name="F_SP_c4" DisplayName="Ele Skip"                                                   mapVisibility="0" minimapVisibility="0">
       <MarkerCategory name="sc1"     DisplayName="Barrier #1 Skip"/>
       <MarkerCategory name="sc2"     DisplayName="Barrier #2 Skip"/>
       <MarkerCategory name="sc3"     DisplayName="Barrier #3 Skip"/>
     </MarkerCategory>
-    <MarkerCategory   name="F_SP_c5" DisplayName="FotM Skip"            cull="CounterClockwise"                                                                 mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory   name="F_SP_c6" DisplayName="Dialogue Door Skip"                                                                                           mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory   name="F_SP_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+    <MarkerCategory   name="F_SP_c5" DisplayName="FotM Skip"          cull="CounterClockwise"                 mapVisibility="0" minimapVisibility="0"/>
+    <MarkerCategory   name="F_SP_c6" DisplayName="Dialogue Door Skip"                                         mapVisibility="0" minimapVisibility="0"/>
+    
+    <MarkerCategory name="F_SP_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+      
       <MarkerCategory name="sc1" DisplayName="Ai's Hitbox" alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" fadeFar="320" fadeNear="270"/>
-      <MarkerCategory name="sc2" DisplayName="Max Ranges"  alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="This is for Ai (Light and Dark)">
-        <MarkerCategory name="asc1" DisplayName="Mines"    fadeFar="320" fadeNear="270"/>
-        <MarkerCategory name="asc2" DisplayName="Traps"    fadeFar="265" fadeNear="215"/>
+      
+      <MarkerCategory name="sc2" DisplayName="Max Ranges" alpha="1"     animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="This is for Ai (Light and Dark)">
+        <MarkerCategory name="asc1" DisplayName="Mines"   fadeFar="320" fadeNear="270"/>
+        <MarkerCategory name="asc2" DisplayName="Traps"   fadeFar="265" fadeNear="215"/>
+      
       </MarkerCategory>
     </MarkerCategory>
-    <MarkerCategory   name="F_SP_sy" DisplayName="Slaying"              cull="CounterClockwise"                                                                 mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="s1"      DisplayName="Normal"                                       fadeFar="750" fadeNear="500" iconSize="1.75" rotate="105,0,192" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
-      <MarkerCategory name="s2"      DisplayName="Challenge"                                    fadeFar="900" fadeNear="750" iconSize="1.9"  rotate="94,0,-90"  tip-description="• Sharp Stone&#xA;• Force&#xA;• Night"/>
+    
+    <MarkerCategory   name="F_SP_sy" DisplayName="Slaying"   cull="CounterClockwise"                                                                 mapVisibility="0" minimapVisibility="0">
+      <MarkerCategory name="s1"      DisplayName="Normal"                            fadeFar="750" fadeNear="500" iconSize="1.75" rotate="105,0,192" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
+      <MarkerCategory name="s2"      DisplayName="Challenge"                         fadeFar="900" fadeNear="750" iconSize="1.9"  rotate="94,0,-90"  tip-description="• Sharp Stone&#xA;• Force&#xA;• Night"/>
     </MarkerCategory>
+    
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Platform Jumps ========== -->
     <POI MapID="1384" xpos="39.547"   ypos="49.534"  zpos="-207.583" GUID="x64tbihnJ0OncSFXe0nrdA==" type="HMP.F_SP_c1"                             fadeFar="1500" fadeNear="1250" iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.3"                        rotate="120,0,250"/>
@@ -788,7 +795,7 @@
     <!-- ========== VotM Skip ========== --> 
     <POI MapID="1384" xpos="-22.096"  ypos="90.069"  zpos="-196.209" GUID="vbPlafo2SkyRdc7oeFbeWQ==" type="HMP.F_SP_c2"                             fadeFar="800"  fadeNear="550"  iconFile="Assets/Fracs/C-B1Skip-1.png"/>
     <POI MapID="1384" xpos="-30.922"  ypos="89.151"  zpos="-138.118" GUID="IY1p0OKsekWtXrYpwcrE2w==" type="HMP.F_SP_c2"                             fadeFar="2500" fadeNear="2400" iconFile="Assets/Fracs/C-Choya-1y.png"                                                rotate="90,0,200"/>
-    <!-- ========== Little Skip ========== -->
+    <!-- ========== Waterfall Skip ========== -->
     <POI MapID="1384" xpos="-167.057" ypos="113.459" zpos="-140.946" GUID="HO1boE2HGkmQMAF9YYYqWA==" type="HMP.F_SP_c3"                             fadeFar="1000" fadeNear="750"  iconFile="Assets/Class/Canthan/C-EngRif5-1.png" iconSize="0.75" profession="engineer" rotate="185,0,190"/>
     <POI MapID="1384" xpos="-171.096" ypos="111.539" zpos="-125.542" GUID="0ujK3YnqX0OfOGBE0szu0w==" type="HMP.F_SP_c3"                             fadeFar="1000" fadeNear="750"  iconFile="Assets/Class/Canthan/C-Eng-1y.png"    iconSize="0.65" profession="engineer" rotate="150,0,186"/>
     <POI MapID="1384" xpos="-163.743" ypos="113.369" zpos="-139.84"  GUID="SRQ8tZX8FEuUnEKcRHXOYQ==" type="HMP.F_SP_c3"                             fadeFar="1000" fadeNear="750"  iconFile="Assets/Class/Canthan/C-GrdGS3-1.png"  iconSize="0.70" profession="guardian" rotate="195,-2,210"/>
@@ -828,9 +835,9 @@
     <POI MapID="1384" xpos="-28.403"  ypos="210.533" zpos="110.664"  GUID="tNgv9IuhfE6fi9r87jgyog==" type="HMP.F_SP_c5"                             fadeFar="550"  fadeNear="300"  iconFile="Assets/Class/Canthan/C-RevH3-1.png"   iconSize="0.75" profession="revenant" rotate="180,0,190"/>
     <POI MapID="1384" xpos="-30.467"  ypos="213.159" zpos="129.218"  GUID="4GYFVVHHfEaj1sQVqV17Dg==" type="HMP.F_SP_c5"                             fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Canthan/C-Rev-1.png"     iconSize="0.75" profession="revenant" rotate="90,0,220"/>
     <POI MapID="1384" xpos="-25.010"  ypos="209.151" zpos="133.512"  GUID="mW7I+MNWi0OKAbpWzhmJyg==" type="HMP.F_SP_c5"                             fadeFar="600"  fadeNear="450"  iconFile="Assets/Class/Canthan/C-Rev-1y.png"    iconSize="0.5"  profession="revenant" rotate="130,0,186"/>
-    <!-- ========== Dialouge Door Skip ========== -->z
+    <!-- ========== Dialouge Door Skip ========== -->
     <POI MapID="1384" xpos="57.156"   ypos="233.528" zpos="208.409"  GUID="k7cDcIOp40akRpBOG/1HXA==" type="HMP.F_SP_c6"                             fadeFar="500"  fadeNear="300"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.5"                        rotate="90,0,180"/>
-    <POI MapID="1384" xpos="69.837"   ypos="244.425" pos="209.42"   GUID="gqv0EM4QfUCFU5w9uzSXnw==" type="HMP.F_SP_c6"     cull="CounterClockwise" fadeFar="750"  fadeNear="550"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.3"                        rotate="90,0,0"/>
+    <POI MapID="1384" xpos="69.837"   ypos="244.425" zpos="209.42"   GUID="gqv0EM4QfUCFU5w9uzSXnw==" type="HMP.F_SP_c6"     cull="CounterClockwise" fadeFar="750"  fadeNear="550"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.3"                        rotate="90,0,0"/>
     <POI MapID="1384" xpos="75.599"   ypos="247.166" zpos="189.42"   GUID="x4aIKJojSECbsW2+FQEm2A==" type="HMP.F_SP_c6"     cull="CounterClockwise" fadeFar="500"  fadeNear="300"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.5"                        rotate="90,0,105"/>
     <POI MapID="1384" xpos="131.267"  ypos="231.789" zpos="167.652"  GUID="bZT/L00Dt0OaMPmvWynFHg==" type="HMP.F_SP_c6"                             fadeFar="750"  fadeNear="500"  iconFile="Assets/Fracs/C-Choya-1.png"           iconSize="0.65"/>
     
