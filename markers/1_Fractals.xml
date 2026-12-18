@@ -372,19 +372,21 @@
     </MarkerCategory>
     <MarkerCategory   name="F_ShO_c1"   DisplayName="Viirastra Skip"                                                                                                                      iconSize="0.5"                      mapVisibility="0" minimapVisibility="0"/>
     <MarkerCategory   name="F_ShO_c2"   DisplayName="Arkk Directions"      color="c4ac54"    cull="CounterClockwise" fadeFar="3000" fadeNear="2750"                                                       rotate-x="90"/>
+    
     <MarkerCategory name="F_ShO_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+      
       <MarkerCategory name="sc1" DisplayName="Max Ranges"                 alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="The Orb-specific ranges disappear on combat start.">
-        <MarkerCategory name="b1"   DisplayName="Skorvald">
-          <MarkerCategory name="asc1"    DisplayName="Mines"              fadeFar="350" fadeNear="300"          tip-description="Is slightly larger to the north. If accuracy is needed for that let me know @ QuitarHero.1645">
+        <MarkerCategory name="b1" DisplayName="Skorvald">
+          <MarkerCategory name="asc1" DisplayName="Mines"                 fadeFar="350" fadeNear="300"                                  tip-description="Is slightly larger to the north. If accuracy is needed for that let me know @ QuitarHero.1645">
             <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
             <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
           </MarkerCategory>
-          <MarkerCategory name="asc2"    DisplayName="Traps"              fadeFar="290" fadeNear="240">
+          <MarkerCategory name="asc2" DisplayName="Traps"                 fadeFar="290" fadeNear="240">
             <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
             <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
           </MarkerCategory>
         </MarkerCategory>
-        <MarkerCategory name="b2"   DisplayName="Artsariiv" cull="CounterClockwise">
+        <MarkerCategory name="b2" DisplayName="Artsariiv" cull="CounterClockwise">
           <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="350" fadeNear="300"/>
           <MarkerCategory name="asc2" DisplayName="Traps" fadeFar="290" fadeNear="240"/>
         </MarkerCategory>
@@ -435,7 +437,7 @@
             <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
           </MarkerCategory>
         </MarkerCategory>
-        <MarkerCategory name="b3"   DisplayName="Arkk">
+        <MarkerCategory name="b3" DisplayName="Arkk">
           <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="350" fadeNear="300">
             <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
             <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
@@ -446,22 +448,26 @@
           </MarkerCategory>
         </MarkerCategory>
       </MarkerCategory>
-      <MarkerCategory name="sc2"   DisplayName="Artsariiv 600r Areas" alpha="1" animSpeed="0" cull="CounterClockwise" fadeFar="3000" fadeNear="2750" texture="Assets/Boundary/RedLine.png" tip-description="Standing in any of these areas allows any 600r skill to hit all surrounding Artsariiv's.">
+      
+      <MarkerCategory name="sc2" DisplayName="Artsariiv 600r Areas" alpha="1" animSpeed="0" cull="CounterClockwise" fadeFar="3000" fadeNear="2750" texture="Assets/Boundary/RedLine.png" tip-description="Standing in any of these areas allows any 600r skill to hit all surrounding Artsariiv's.">
         <MarkerCategory name="asc1" DisplayName="North West"/>
         <MarkerCategory name="asc2" DisplayName="North East"/>
         <MarkerCategory name="asc3" DisplayName="South West"/>
         <MarkerCategory name="asc4" DisplayName="South East"/>
       </MarkerCategory>
+      
       <MarkerCategory name="sc3"    DisplayName="Flux Anomalies">
         <MarkerCategory name="asc1" DisplayName="Spawn Position"/>
         <MarkerCategory name="asc2" DisplayName="Hitbox"/>
       </MarkerCategory>
     </MarkerCategory>
+    
     <MarkerCategory name="F_ShO_sy" DisplayName="Slaying"   cull="CounterClockwise"                                                                                                          mapVisibility="0" minimapVisibility="0">
       <MarkerCategory name="s1"     DisplayName="Skorvald"                          fadeFar="1000" fadeNear="750"                                        iconSize="1.25" rotate="165,15,290" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
       <MarkerCategory name="s2"     DisplayName="Artsariiv"                         fadeFar="1750" fadeNear="1500"                                       iconSize="1.75" rotate="115,0,290"  tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
       <MarkerCategory name="s3"     DisplayName="Arkk"                              fadeFar="1250" fadeNear="1000"                                       iconSize="1.75" rotate="115,0,180"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Impact"/>
     </MarkerCategory>
+    
   </MarkerCategory>
   <POIs>
     <!-- ========== Skorvald Launches ========== -->
@@ -532,7 +538,6 @@
     <!-- Arkk -->
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Mines2.trl" type="HMP.F_ShO_opti.sc1.b3.asc1.yasc1"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Traps2.trl" type="HMP.F_ShO_opti.sc1.b3.asc2.yasc1"/>
-    
     <!-- ========== Artsariiv 600r Areas ========== -->
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_NW-Area.trl" type="HMP.F_ShO_opti.sc2.asc1"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_NE-Area.trl" type="HMP.F_ShO_opti.sc2.asc2"/>
