@@ -343,19 +343,66 @@
             <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
           </MarkerCategory>
         </MarkerCategory>
-        <MarkerCategory name="b2"   DisplayName="Artsariiv">
-          <MarkerCategory name="asc1"    DisplayName="Mines"              fadeFar="350" fadeNear="300">
-            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
-            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+        <MarkerCategory name="b2"   DisplayName="Artsariiv" cull="CounterClockwise">
+          <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="350" fadeNear="300"/>
+          <MarkerCategory name="asc2" DisplayName="Traps" fadeFar="290" fadeNear="240"/>
+        </MarkerCategory>
+        <MarkerCategory name="b2_1" DisplayName="Artsariiv Clones" cull="CounterClockwise" iconFile="Assets/General/dot.png" iconSize="0.75" heightOffset="-0.05" rotate-x="180">
+          <MarkerCategory name="nw" DisplayName="North-West">
+            <MarkerCategory name="asc1" DisplayName="Spawn" fadeFar="3000" fadeNear="2750" defaultToggle="0"/>
+            <MarkerCategory name="asc2" DisplayName="Mines" fadeFar="350"  fadeNear="300"/>
+            <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
           </MarkerCategory>
-          <MarkerCategory name="asc2"    DisplayName="Traps"              fadeFar="290" fadeNear="240">
-            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
-            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          <MarkerCategory name="n" DisplayName="North">
+            <MarkerCategory name="asc1" DisplayName="Spawn" fadeFar="3000" fadeNear="2750" defaultToggle="0"/>
+            <MarkerCategory name="asc2" DisplayName="Mines" fadeFar="350"  fadeNear="300"/>
+            <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
+          </MarkerCategory>
+          <MarkerCategory name="ne" DisplayName="North-East">
+            <MarkerCategory name="asc1" DisplayName="Spawn" fadeFar="3000" fadeNear="2750" defaultToggle="0"/>
+            <MarkerCategory name="asc2" DisplayName="Mines" fadeFar="350"  fadeNear="300"/>
+            <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
+          </MarkerCategory>
+          <MarkerCategory name="w" DisplayName="West">
+            <MarkerCategory name="asc1" DisplayName="Spawn" fadeFar="3000" fadeNear="2750" defaultToggle="0"/>
+            <MarkerCategory name="asc2" DisplayName="Mines" fadeFar="350"  fadeNear="300"/>
+            <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
+          </MarkerCategory>
+          <MarkerCategory name="m" DisplayName="Middle">
+            <MarkerCategory name="asc1" DisplayName="Spawn" fadeFar="3000" fadeNear="2750" defaultToggle="0"/>
+            <MarkerCategory name="asc2" DisplayName="Mines" fadeFar="350"  fadeNear="300"/>
+            <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
+          </MarkerCategory>
+          <MarkerCategory name="e" DisplayName="East">
+            <MarkerCategory name="asc1" DisplayName="Spawn" fadeFar="3000" fadeNear="2750" defaultToggle="0"/>
+            <MarkerCategory name="asc2" DisplayName="Mines" fadeFar="350"  fadeNear="300"/>
+            <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
+          </MarkerCategory>
+          <MarkerCategory name="sw" DisplayName="South-West">
+            <MarkerCategory name="asc1" DisplayName="Spawn" fadeFar="3000" fadeNear="2750" defaultToggle="0"/>
+            <MarkerCategory name="asc2" DisplayName="Mines" fadeFar="350"  fadeNear="300"/>
+            <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
+          </MarkerCategory>
+          <MarkerCategory name="s" DisplayName="South">
+            <MarkerCategory name="asc1" DisplayName="Spawn" fadeFar="3000" fadeNear="2750" defaultToggle="0"/>
+            <MarkerCategory name="asc2" DisplayName="Mines" fadeFar="350"  fadeNear="300"/>
+            <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
+          </MarkerCategory>
+          <MarkerCategory name="se" DisplayName="South-East">
+            <MarkerCategory name="asc1" DisplayName="Spawn" fadeFar="3000" fadeNear="2750" defaultToggle="0"/>
+            <MarkerCategory name="asc2" DisplayName="Mines" fadeFar="350"  fadeNear="300"/>
+            <MarkerCategory name="asc3" DisplayName="Traps" fadeFar="290"  fadeNear="240"/>
           </MarkerCategory>
         </MarkerCategory>
         <MarkerCategory name="b3"   DisplayName="Arkk">
-          <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="350" fadeNear="300"/>
-          <MarkerCategory name="asc2" DisplayName="Traps" fadeFar="290" fadeNear="240"/>
+          <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="350" fadeNear="300">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
+          <MarkerCategory name="asc2" DisplayName="Traps" fadeFar="290" fadeNear="240">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
         </MarkerCategory>
       </MarkerCategory>
       <MarkerCategory name="sc2"   DisplayName="Artsariiv 600r Areas" alpha="1" animSpeed="0" cull="CounterClockwise" fadeFar="3000" fadeNear="2750" texture="Assets/Boundary/RedLine.png" tip-description="Standing in any of these areas allows any 600r skill to hit all surrounding Artsariiv's.">
@@ -406,13 +453,45 @@
     <!-- ========== Optimizations ========== -->
     <!-- ===== Max Ranges (Mines / Traps) ===== -->
     <!-- Skorvald -->
-    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Mines1.trl" type="HMP.F_ShO_opti.b1.sc2.asc1.yasc1"/>
-    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Mines2.trl" type="HMP.F_ShO_opti.b1.sc2.asc1.yasc2"/>
-    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Traps1.trl" type="HMP.F_ShO_opti.b1.sc2.asc2.yasc1"/>
-    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Traps2.trl" type="HMP.F_ShO_opti.b1.sc2.asc2.yasc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Mines1.trl" type="HMP.F_ShO_opti.sc1.b1.asc1.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Mines2.trl" type="HMP.F_ShO_opti.sc1.b1.asc1.yasc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Traps1.trl" type="HMP.F_ShO_opti.sc1.b1.asc2.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B1_Traps2.trl" type="HMP.F_ShO_opti.sc1.b1.asc2.yasc2"/>
     <!-- Artsariiv -->
-    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_Mines1.trl" type="HMP.F_ShO_opti.b2.sc2.asc1.yasc1"/>
-    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_Traps1.trl" type="HMP.F_ShO_opti.b2.sc2.asc2.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_Mines1.trl" type="HMP.F_ShO_opti.sc1.b2.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_Traps1.trl" type="HMP.F_ShO_opti.sc1.b2.asc2"/>
+    <!-- Artsariive Clones -->
+    <POI MapID="1205" xpos="235.887" ypos="124.106" zpos="63.816" GUID="9o3qJc1atESsqxWpjFJJsA==" type="HMP.F_ShO_opti.sc1.b2_1.nw.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-NW_Mines1.trl"                    type="HMP.F_ShO_opti.sc1.b2_1.nw.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-NW_Traps1.trl"                    type="HMP.F_ShO_opti.sc1.b2_1.nw.asc3"/>
+    <POI MapID="1205" xpos="263.385" ypos="124.106" zpos="64.237" GUID="Qwagc8Bk5UueL+kqoIsG8w==" type="HMP.F_ShO_opti.sc1.b2_1.n.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-N_Mines1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.n.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-N_Traps1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.n.asc3"/>
+    <POI MapID="1205" xpos="290.373" ypos="124.106" zpos="64.256" GUID="NcdOgjS6mEq2k2mPuac08A==" type="HMP.F_ShO_opti.sc1.b2_1.ne.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-NE_Mines1.trl"                    type="HMP.F_ShO_opti.sc1.b2_1.ne.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-NE_Traps1.trl"                    type="HMP.F_ShO_opti.sc1.b2_1.ne.asc3"/>
+    <POI MapID="1205" xpos="236.11" ypos="124.106" zpos="36.832"  GUID="42vgZ4nn3ki5U8ceiL/8IQ==" type="HMP.F_ShO_opti.sc1.b2_1.w.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-W_Mines1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.w.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-W_Traps1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.w.asc3"/>
+    <POI MapID="1205" xpos="263.091" ypos="124.106" zpos="37.251" GUID="cO0y4dh9r0qUbEIjaoQPPg==" type="HMP.F_ShO_opti.sc1.b2_1.m.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-M_Mines1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.m.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-M_Traps1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.m.asc3"/>
+    <POI MapID="1205" xpos="290.388" ypos="124.106" zpos="37.094" GUID="1e45Tn8k1kWtwJ/4hRJZQg==" type="HMP.F_ShO_opti.sc1.b2_1.e.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-E_Mines1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.e.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-E_Traps1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.e.asc3"/>
+    <POI MapID="1205" xpos="235.832" ypos="124.106" zpos="9.98"   GUID="XDgsU9/Xo0m/ewtPogES/A==" type="HMP.F_ShO_opti.sc1.b2_1.sw.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-SW_Mines1.trl"                    type="HMP.F_ShO_opti.sc1.b2_1.sw.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-SW_Traps1.trl"                    type="HMP.F_ShO_opti.sc1.b2_1.sw.asc3"/>
+    <POI MapID="1205" xpos="263.873" ypos="124.106" zpos="9.917"  GUID="ezVGEB6sTES+SuP5DsQU8Q==" type="HMP.F_ShO_opti.sc1.b2_1.s.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-S_Mines1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.s.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-S_Traps1.trl"                     type="HMP.F_ShO_opti.sc1.b2_1.s.asc3"/>
+    <POI MapID="1205" xpos="290.136" ypos="124.106" zpos="10.198" GUID="J7CyrTyQhEKN10xUfzECRA==" type="HMP.F_ShO_opti.sc1.b2_1.se.asc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-SE_Mines1.trl"                    type="HMP.F_ShO_opti.sc1.b2_1.se.asc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-SE_Traps1.trl"                    type="HMP.F_ShO_opti.sc1.b2_1.se.asc3"/>
+    <!-- Arkk -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Mines2.trl" type="HMP.F_ShO_opti.sc1.b3.asc1.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Traps2.trl" type="HMP.F_ShO_opti.sc1.b3.asc2.yasc1"/>
+    
     <!-- ========== Artsariiv 600r Areas ========== -->
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_NW-Area.trl" type="HMP.F_ShO_opti.sc2.asc1"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_NE-Area.trl" type="HMP.F_ShO_opti.sc2.asc2"/>
@@ -693,9 +772,9 @@
     <POI MapID="1384" xpos="-28.403"  ypos="210.533" zpos="110.664"  GUID="tNgv9IuhfE6fi9r87jgyog==" type="HMP.F_SP_c5"                             fadeFar="550"  fadeNear="300"  iconFile="Assets/Class/Canthan/C-RevH3-1.png"   iconSize="0.75" profession="revenant" rotate="180,0,190"/>
     <POI MapID="1384" xpos="-30.467"  ypos="213.159" zpos="129.218"  GUID="4GYFVVHHfEaj1sQVqV17Dg==" type="HMP.F_SP_c5"                             fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Canthan/C-Rev-1.png"     iconSize="0.75" profession="revenant" rotate="90,0,220"/>
     <POI MapID="1384" xpos="-25.010"  ypos="209.151" zpos="133.512"  GUID="mW7I+MNWi0OKAbpWzhmJyg==" type="HMP.F_SP_c5"                             fadeFar="600"  fadeNear="450"  iconFile="Assets/Class/Canthan/C-Rev-1y.png"    iconSize="0.5"  profession="revenant" rotate="130,0,186"/>
-    <!-- ========== Dialouge Door Skip ========== -->
+    <!-- ========== Dialouge Door Skip ========== -->z
     <POI MapID="1384" xpos="57.156"   ypos="233.528" zpos="208.409"  GUID="k7cDcIOp40akRpBOG/1HXA==" type="HMP.F_SP_c6"                             fadeFar="500"  fadeNear="300"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.5"                        rotate="90,0,180"/>
-    <POI MapID="1384" xpos="69.837"   ypos="244.425" zpos="209.42"   GUID="gqv0EM4QfUCFU5w9uzSXnw==" type="HMP.F_SP_c6"     cull="CounterClockwise" fadeFar="750"  fadeNear="550"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.3"                        rotate="90,0,0"/>
+    <POI MapID="1384" xpos="69.837"   ypos="244.425" pos="209.42"   GUID="gqv0EM4QfUCFU5w9uzSXnw==" type="HMP.F_SP_c6"     cull="CounterClockwise" fadeFar="750"  fadeNear="550"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.3"                        rotate="90,0,0"/>
     <POI MapID="1384" xpos="75.599"   ypos="247.166" zpos="189.42"   GUID="x4aIKJojSECbsW2+FQEm2A==" type="HMP.F_SP_c6"     cull="CounterClockwise" fadeFar="500"  fadeNear="300"  iconFile="Assets/Fracs/C-Jump-1.png"            iconSize="0.5"                        rotate="90,0,105"/>
     <POI MapID="1384" xpos="131.267"  ypos="231.789" zpos="167.652"  GUID="bZT/L00Dt0OaMPmvWynFHg==" type="HMP.F_SP_c6"                             fadeFar="750"  fadeNear="500"  iconFile="Assets/Fracs/C-Choya-1.png"           iconSize="0.65"/>
     
