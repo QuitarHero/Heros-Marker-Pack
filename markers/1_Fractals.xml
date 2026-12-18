@@ -188,7 +188,7 @@
   </POIs>
   
   
-<!-- ======================================== THE LONELY TOWER =============================================================================================================================================================== -->
+<!-- ======================================== LONELY TOWER =============================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
     <MarkerCategory name="F_TLT_c1" DisplayName="Avatar Tether Radius" alpha="0.5" fadeFar="1750" fadeNear="1500" iconSize="19.5" heightOffset="-0.05" rotate="180,0,55" minimapVisibility="0" mapVisibility="0"/>
     
@@ -603,18 +603,23 @@
 <!-- ======================================== SILENT SURF ================================================================================================================================================================= -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
     <MarkerCategory name="F_SS_opti" DisplayName="Optimizations" defaultToggle="0" minimapVisibility="0" mapVisibility="0">
+      
       <MarkerCategory name="sc1" DisplayName="Boss Hitbox"/>
-      <MarkerCategory name="sc2" DisplayName="Max Ranges"  alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="If placed before Kanaxai is active, they will not proc. Take care at start of fight.">
-        <MarkerCategory name="asc1" DisplayName="Mines"    fadeFar="350" fadeNear="300"/>
-        <MarkerCategory name="asc2" DisplayName="Traps"    fadeFar="290" fadeNear="240"/>
+      
+      <MarkerCategory name="sc2" DisplayName="Max Ranges" alpha="1"     animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="If placed before Kanaxai is active, they will not proc. Take care at start of fight.">
+        <MarkerCategory name="asc1" DisplayName="Mines"   fadeFar="350" fadeNear="300"/>
+        <MarkerCategory name="asc2" DisplayName="Traps"   fadeFar="290" fadeNear="240"/>
       </MarkerCategory>
+      
       <MarkerCategory name="sc3" DisplayName="Aspect Positions"  cull="CounterClockwise" fadeFar="2000" fadeNear="1850" heightOffset="-0.05" rotate-x="180">
-        <MarkerCategory name="asc1" DisplayName="Spawn Position"                                   iconSize="0.35"/>
-        <MarkerCategory name="asc2" DisplayName="Hitbox"         iconFile="Assets/Shapes/Orb5.png" iconSize="1.9049989713" color="b03333"/>
+        <MarkerCategory name="asc1" DisplayName="Spawn Position"                                                        iconSize="0.35"/>
+        <MarkerCategory name="asc2" DisplayName="Hitbox"         color="b03333"                                         iconSize="1.9049989713" iconFile="Assets/Shapes/Orb5.png"/>
       </MarkerCategory>
+      
     </MarkerCategory>
     <MarkerCategory name="F_SS_sy" DisplayName="Slaying" cull="CounterClockwise" fadeFar="1500" fadeNear="1250" iconSize="2" rotate="135,0,135" mapVisibility="0" minimapVisibility="0" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Optimizations ========== -->
     <!-- Boss Hitbox -->
