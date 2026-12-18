@@ -253,13 +253,9 @@
     <MarkerCategory name="F_NM_c2"   DisplayName="Siax Directions"              color="9aad79" cull="CounterClockwise" fadeFar="2250" fadeNear="2000"                                   iconSize="1"     rotate-x="90"/>
     <MarkerCategory name="F_NM_c3"   DisplayName="Ensolyss' Orbs"  alpha="0.6"                 cull="CounterClockwise" fadeFar="2500" fadeNear="2000" iconFile="Assets/Fracs/ball.png"  iconSize="0.5"   rotate="180,0,0"  mapVisibility="0" minimapVisibility="0"/>
     <MarkerCategory name="F_NM_c4"   DisplayName="North"                        color="669468" cull="CounterClockwise" fadeFar="2500" fadeNear="2000" iconFile="Assets/General/n.png"   iconSize="1"     rotate="90,0,180"/>
-    <MarkerCategory name="F_NM_sy"   DisplayName="Slaying"                                     cull="CounterClockwise"                                                                  iconSize="1.6"                     mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="s1"        DisplayName="MAMA"                                                                fadeFar="1300" fadeNear="1050"                                                    rotate="90,0,25"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Impact"/>
-      <MarkerCategory name="s2"        DisplayName="Capture Points"                                                      fadeFar="1500" fadeNear="1250"                                                    rotate="90,-8,25" tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Serpent"/>
-      <MarkerCategory name="s3"        DisplayName="Siax"                                                                fadeFar="1250" fadeNear="1000"                                                    rotate="80,0,260" tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Serpent"/>
-      <MarkerCategory name="s4"        DisplayName="Ensolyss"                                                            fadeFar="900"  fadeNear="650"                                                     rotate="95,0,90"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Serpent"/>
-    </MarkerCategory>
+    
     <MarkerCategory name="F_NM_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
+      
       <MarkerCategory name="sc1"  DisplayName="Max Ranges"                alpha="1"     animSpeed="0"  texture="Assets/Boundary/RedLine.png" tip-description="The Orb-specific ranges disappear on combat start.">
         <MarkerCategory name="b2" DisplayName="Siax">
           <MarkerCategory name="asc1"    DisplayName="Mines"              fadeFar="350" fadeNear="300">
@@ -272,10 +268,40 @@
           </MarkerCategory>
         </MarkerCategory>
       </MarkerCategory>
+      
       <MarkerCategory name="sc2"    DisplayName="MAMA's Invisible Gadget" alpha="1"      animSpeed="0"  cull="CounterClockwise" texture="Assets/Boundary/RedLine.png" tip-description="These are radii around an invisible gadget in MAMA's arena that affects combat state and autotriggers for traps/mines/marks/etc.">
         <MarkerCategory name="asc1" DisplayName="Hitbox"                  fadeFar="350"  fadeNear="325"                                                               tip-description="This is the base hitbox of the gadget for reference.&#xA;This is the area to avoid having skills touch to prevent entering combat."/>
         <MarkerCategory name="asc2" DisplayName="Trap Range"              fadeFar="375"  fadeNear="350"                                                               tip-description="This is the area that if you were to place a trap within, would automatically trigger it."/>
         <MarkerCategory name="asc3" DisplayName="Autoattack Range"        fadeFar="400"  fadeNear="375"                                                               tip-description="This is the area that if you were to autoattack within, would put you in combat."/>
+      </MarkerCategory>
+      
+      <MarkerCategory name="sc3" DisplayName="MAMA's Assault Knight Hitboxes" alpha="1" fadeFar="2500" fadeNear="2250" iconFile="Assets/Shapes/Orb1.png" rotate="180,0,0">
+        <MarkerCategory name="asc1" DisplayName="(75%) Red Static Assault Knight"/>
+        <MarkerCategory name="asc2" DisplayName="(50%) Green Synergetic Assault Knight"/>
+        <MarkerCategory name="asc3" DisplayName="(25%) Blue Dynamic Assault Knight"/>
+      </MarkerCategory>
+      
+      <MarkerCategory name="sc4" DisplayName="Siax's Echoes of the Unclean" alpha="1" cull="CounterClockwise" fadeFar="2500" fadeNear="2250" heightOffset="-0.05" iconFile="Assets/Shapes/Orb1.png" iconSize="1.0159994513603" rotate-x="180">
+        <MarkerCategory name="66hp" DisplayName="Split 1 (66%)">
+          <MarkerCategory name="n"  DisplayName="North"/>
+          <MarkerCategory name="e"  DisplayName="East"/>
+          <MarkerCategory name="s"  DisplayName="South"/>
+          <MarkerCategory name="w"  DisplayName="West"/>
+        </MarkerCategory>
+        <MarkerCategory name="33hp" DisplayName="Split 2 (33%)">
+          <MarkerCategory name="ne" DisplayName="North-East"/>
+          <MarkerCategory name="se" DisplayName="South-East"/>
+          <MarkerCategory name="sw" DisplayName="South-West"/>
+          <MarkerCategory name="nw" DisplayName="North-West"/>
+        </MarkerCategory>
+        
+        <MarkerCategory name="F_NM_sy" DisplayName="Slaying"        cull="CounterClockwise"        iconSize="1.6"    mapVisibility="0" minimapVisibility="0">
+          <MarkerCategory name="s1"    DisplayName="MAMA"           fadeFar="1300" fadeNear="1050" rotate="90,0,25"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Impact"/>
+          <MarkerCategory name="s2"    DisplayName="Capture Points" fadeFar="1500" fadeNear="1250" rotate="90,-8,25" tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Serpent"/>
+          <MarkerCategory name="s3"    DisplayName="Siax"           fadeFar="1250" fadeNear="1000" rotate="80,0,260" tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Serpent"/>
+          <MarkerCategory name="s4"    DisplayName="Ensolyss"       fadeFar="900"  fadeNear="650"  rotate="95,0,90"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Serpent"/>
+        </MarkerCategory>
+        
       </MarkerCategory>
     </MarkerCategory>
   </MarkerCategory>
@@ -302,14 +328,29 @@
     <!-- ==================== OPTIMIZATIONS ==================== -->
     <!-- ========== Max Ranges (Traps / Mines) ========== -->
     <!-- ===== Siax ===== -->
-    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Mines1.trl" type="HMP.F_NM_opti.b2.sc1.asc1.yasc1"/>
-    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Mines2.trl" type="HMP.F_NM_opti.b2.sc1.asc1.yasc2"/>
-    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Traps1.trl" type="HMP.F_NM_opti.b2.sc1.asc2.yasc1"/>
-    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Traps2.trl" type="HMP.F_NM_opti.b2.sc1.asc2.yasc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Mines1.trl" type="HMP.F_NM_opti.sc1.b2.asc1.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Mines2.trl" type="HMP.F_NM_opti.sc1.b2.asc1.yasc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Traps1.trl" type="HMP.F_NM_opti.sc1.b2.asc2.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Traps2.trl" type="HMP.F_NM_opti.sc1.b2.asc2.yasc2"/>
     <!-- ========== MAMA Invisible Gadget ========== -->
     <Trail trailData="Assets/Fracs/Optimizations/M1177_B1_Hitbox.trl"    type="HMP.F_NM_opti.sc2.asc1"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1177_B1_Traps1.trl"    type="HMP.F_NM_opti.sc2.asc2"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1177_B1_AutoRange.trl" type="HMP.F_NM_opti.sc2.asc3"/>
+    <!-- ========== MAMA Assault Knight Hitboxes ========== -->
+    <POI MapID="1177" xpos="115.401" ypos="13.956" zpos="153.006" GUID="q4V4uxUMTESQL0sxAoAzgw==" type="HMP.F_NM_opti.sc3.asc1" iconSize="2.53999862840074"/>
+    <POI MapID="1177" xpos="92.618"  ypos="13.569" zpos="168.462" GUID="wNk6edZWOEGXtA/kcBGI+Q==" type="HMP.F_NM_opti.sc3.asc2" iconSize="2.53999862840074"/>
+    <POI MapID="1177" xpos="90.366"  ypos="13.447" zpos="139.640" GUID="11aK6fShwkyq1CJaDqntDA==" type="HMP.F_NM_opti.sc3.asc3" iconSize="2.53999862840074"/>
+    <!-- ========== SIAX Echoes of the Unclean Spawn Positions ========== -->
+    <!-- Split 1 ( N / E / S / W ) -->
+    <POI MapID="1177" xpos="47.514" ypos="44.480" zpos="-56.017"  GUID="nPWznDOWnE+TWbn5CfAMGg==" type="HMP.F_NM_opti.sc4.66hp.n"  rotate="180,0,0"/>
+    <POI MapID="1177" xpos="63.507" ypos="44.443" zpos="-83.522"  GUID="0siZBxrhf0ijyDIGDJCcig==" type="HMP.F_NM_opti.sc4.66hp.e"  rotate="180,3,0"/>
+    <POI MapID="1177" xpos="39.93"  ypos="45.351" zpos="-101.411" GUID="+RZ1FLMqIEqwsRHtvzbDMA==" type="HMP.F_NM_opti.sc4.66hp.s"  rotate="172,11,0"/>
+    <POI MapID="1177" xpos="23.043" ypos="44.624" zpos="-75.612"  GUID="wvBvn5N2AEmCC9LeC3CZEQ==" type="HMP.F_NM_opti.sc4.66hp.w"  rotate="181,15,0"/>
+    <!-- Split 2 ( NE / SE / SW / NW ) -->
+    <POI MapID="1177" xpos="64.934" ypos="46.112" zpos="-66.766"  GUID="hmhcT1lUmUOgnK6952F+TA==" type="HMP.F_NM_opti.sc4.33hp.ne" rotate="186,-11,0"/>
+    <POI MapID="1177" xpos="58.246" ypos="44.656" zpos="-99.378"  GUID="Wq67Sw3KnkShhP4fr6ay9A==" type="HMP.F_NM_opti.sc4.33hp.se" rotate="176,0,0"/>
+    <POI MapID="1177" xpos="22.641" ypos="46.393" zpos="-94.55"   GUID="aB+mbe1AE0e8JEPalFwN5g==" type="HMP.F_NM_opti.sc4.33hp.sw" rotate="180,17,47"/>
+    <POI MapID="1177" xpos="26.339" ypos="44.906" zpos="-56.821"  GUID="ewyYMsIxmEywDf4a76QBwQ==" type="HMP.F_NM_opti.sc4.33hp.nw" rotate="180,23,-38"/>
     
     <!-- ========== Slaying ========== -->
     <POI MapID="1177" xpos="48.387"  ypos="25.277" zpos="153.057"  GUID="8meljvOM5kaSbhcbbfmumA==" type="HMP.F_NM_sy.s1" iconFile="Assets/Fracs/Slaying/NM1.png"/>
