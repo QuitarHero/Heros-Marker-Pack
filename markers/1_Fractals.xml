@@ -714,18 +714,23 @@
   
 <!-- ======================================== SOLITARY THRONE ================================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="F_ST_c1" DisplayName="Arena Boundary"     cull="CounterClockwise" fadeFar="1500" fadeNear="1250"                                    minimapVisibility="0" mapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+    <MarkerCategory name="F_ST_c1" DisplayName="Arena Boundary" cull="CounterClockwise" fadeFar="1500" fadeNear="1250" minimapVisibility="0" mapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+    
     <MarkerCategory name="F_ST_opti" DisplayName="Optimizations" defaultToggle="0" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="sc1"     DisplayName="Max Ranges" alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="This is for The Eternal Tyrnat">
-        <MarkerCategory name="asc1"  DisplayName="Mines"      fadeFar="350" fadeNear="300"/>
-        <MarkerCategory name="asc2"  DisplayName="Traps"      fadeFar="290" fadeNear="240"/>
+      
+      <MarkerCategory name="sc1" DisplayName="Max Ranges" alpha="1"     animSpeed="0"  texture="Assets/Boundary/RedLine.png" tip-description="This is for The Eternal Tyrnat">
+        <MarkerCategory name="asc1"  DisplayName="Mines"  fadeFar="350" fadeNear="300"/>
+        <MarkerCategory name="asc2"  DisplayName="Traps"  fadeFar="290" fadeNear="240"/>
       </MarkerCategory>
+      
     </MarkerCategory>
-    <MarkerCategory name="F_ST_sy" DisplayName="Slaying"                                                                                                      minimapVisibility="0" mapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start">
-      <MarkerCategory name="s1"    DisplayName="Platform 1"                                 fadeFar="2000" fadeNear="1750" iconSize="2.5"  rotate="90,0,180"/>
-      <MarkerCategory name="s2"    DisplayName="Platforms 2-4"                              fadeFar="2000" fadeNear="1750" iconSize="2.25" rotate="90,0,13.5"/>
-      <MarkerCategory name="s3"    DisplayName="The Eternal Tyrant" alpha="0.9"             fadeFar="2000" fadeNear="1750" iconSize="2.5"  rotate="90,0,170"/>
+    
+    <MarkerCategory name="F_ST_sy" DisplayName="Slaying"                                                                                          minimapVisibility="0" mapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start">
+      <MarkerCategory name="s1"    DisplayName="Platform 1"                     fadeFar="2000" fadeNear="1750" iconSize="2.5"  rotate="90,0,180"/>
+      <MarkerCategory name="s2"    DisplayName="Platforms 2-4"                  fadeFar="2000" fadeNear="1750" iconSize="2.25" rotate="90,0,13.5"/>
+      <MarkerCategory name="s3"    DisplayName="The Eternal Tyrant" alpha="0.9" fadeFar="2000" fadeNear="1750" iconSize="2.5"  rotate="90,0,170"/>
     </MarkerCategory>
+    
   </MarkerCategory>
   
   <POIs>
