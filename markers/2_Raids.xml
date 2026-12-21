@@ -12,7 +12,7 @@
     </MarkerCategory>
   </MarkerCategory>
   <POIs>
-    <!-- ========== Wing Labels ========== -->
+    <!-- ============================== Wing Labels ============================== -->
     <!-- Text Titles (in-world only) -->
     <POI xpos="57.4783" ypos="37.6873" zpos="-344.755" GUID="xxDqXTXM+kmC7TdIrADQdQ==" type="HMP.titles.textTitle" iconFile="Assets/Raids/w1-title.png" rotate-z="-38"/>
     <POI xpos="64.6076" ypos="43.3377" zpos="-371.238" GUID="mdhEf+Xf30mxlZOSkqxRSA==" type="HMP.titles.textTitle" iconFile="Assets/Raids/w2-title.png" rotate-z="-68"/>
@@ -111,12 +111,12 @@
   </MarkerCategory>
   
   <POIs>
-    <!-- ========== Vale Guardian ========== -->
+    <!-- ============================== Vale Guardian ============================== -->
     <!-- Boundary -->
     <Trail trailData="Assets/Boundary/W1B1-Bound.trl" type="HMP.W1_B1.c1"/>
     
-    <!-- ========== Spirit Woods ========== -->
-    <!-- ===== Abandoned Outpost Skip ===== -->
+    <!-- ============================== Spirit Woods ============================== -->
+    <!-- ========== Abandoned Outpost Skip ========== -->
     <!-- Mesmer -->
     <POI xpos="-127.456" ypos="67.100" zpos="-420.086" GUID="HHgLEkJk9EGjZJ88sefs3Q==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.25" rotate="90,0,-45"   specialization="59"/>
     <POI xpos="-126.476" ypos="68.026" zpos="-408.575" GUID="3+rbwMnEPkWgnf1Z178l2g==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.4"  rotate="45,0,83"    specialization="59"/>
@@ -149,61 +149,64 @@
     <POI xpos="-126.290" ypos="39.724" zpos="-302.780" GUID="9MaenBOMwkK2SS5Cb/uUwg==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/General/ThfP-2.png"         iconSize="0.5"  rotate="175,0,260"  specialization="7"/>
     <POI xpos="-129.484" ypos="58.183" zpos="-266.982" GUID="W+Jz4L9az0uoa7F9Zgj2Ww==" type="HMP.W1_B2.c1" fadeFar="1750" fadeNear="1500" iconFile="Assets/General/ThfP-1.png"         iconSize="0.5"  rotate="190,-10,50" specialization="7"/>
     <POI xpos="-204.820" ypos="54.392" zpos="-316.286" GUID="2nXhVDxSXUaeq8slB7gAgA==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/General/ThfP-1.png"         iconSize="0.5"  rotate="180,0,-70"  specialization="7"/>
-    <!-- ===== SR's Trigger Lines ===== -->
+    <!-- ========== SR's Trigger Lines ========== -->
     <Trail trailData="Assets/Raids/SR-TriggerLines.trl" type="HMP.W1_B2.c2" />
-    <!-- ===== SW's Pressure Plate Locations ===== -->
+    <!-- ========== SW's Pressure Plate Locations ========== -->
     <POI xpos="-150.962" ypos="58.568" zpos="-64.9394" GUID="CkQiV00feEmEPFmICGLgbQ==" type="HMP.W1_B2.c3" tip-name="Under Stairs"/>
     <POI xpos="-102.302" ypos="72.907" zpos="-79.857"  GUID="syjSv37o/EC7kNQH9y6zlQ==" type="HMP.W1_B2.c3" tip-name="Inside the Pavilion"/>
     <POI xpos="-97.2017" ypos="80.331" zpos="-92.9916" GUID="DZIxkqbGVUaWiiP7WL61tA==" type="HMP.W1_B2.c3" tip-name="Jumping Puzzle"/>
     <POI xpos="-159.864" ypos="70.895" zpos="-142.444" GUID="TvS5MLCT2ESdSImZB0yeQA==" type="HMP.W1_B2.c3" tip-name="Past Tree Branch"/>
     <POI xpos="-106.714" ypos="61.115" zpos="-167.071" GUID="q88mHFFu/EGiG/QA92B6LA==" type="HMP.W1_B2.c3" tip-name="Graveyard"/>
-    <!-- ===== Adrenal Mushrooms ===== -->
+    <!-- ========== Adrenal Mushrooms ========== -->
     <POI xpos="-62.891"  ypos="35.601" zpos="-328.266" GUID="NIW2g7fU3EeVJUnFVGizFg==" type="HMP.W1_B2.c4" script-trigger="hmpCountdown"/>
     <POI xpos="-109.287" ypos="41.561" zpos="-355.871" GUID="FkJB4z9esE25iKSGifif9g==" type="HMP.W1_B2.c4" script-trigger="hmpCountdown"/>
     
-    <!-- ========== Gorseval ========== -->
-    <!-- Boundary -->
+    <!-- ============================== Gorseval ============================== -->
+    <!-- ========== Boundary ========== -->
     <Trail trailData="Assets/Boundary/W1B2-Bound.trl" type="HMP.W1_B3.c1"/>
-    <!-- Spirits (in-game) -->
+    <!-- ========== Spirit Spawn Locations ========== -->
+    <!-- In-Game Only -->
     <POI xpos="21.407" ypos="48.572" zpos="-92.894"  GUID="oEXylxHkdkWsf+eMfVVQIw==" type="HMP.W1_B3.c2.sc1.s1" rotate-z="220"/>
     <POI xpos="64.096" ypos="48.908" zpos="-93.094"  GUID="hGFPtRl7OE6JGHcwC8F18Q==" type="HMP.W1_B3.c2.sc1.s2" rotate-z="135"/>
     <POI xpos="62.752" ypos="48.868" zpos="-131.938" GUID="VVK/FtYXK0COctneNDDPqg==" type="HMP.W1_B3.c2.sc1.s3"/>
     <POI xpos="22.018" ypos="48.618" zpos="-134.791" GUID="0grnFvQGQ0W1GJSM2wXfbA==" type="HMP.W1_B3.c2.sc1.s4"/>
-    <!-- Spirits (minimap) -->
+    <!-- Map & Minimap Only -->
     <POI xpos="21.407" ypos="48.572" zpos="-92.894"  GUID="laPRzd4fDEm62S+dF+oDig==" type="HMP.W1_B3.c2.sc2.s1"/>
     <POI xpos="64.096" ypos="48.908" zpos="-93.094"  GUID="riG7FumyWEqUyf6Xvji4lg==" type="HMP.W1_B3.c2.sc2.s2"/>
     <POI xpos="62.752" ypos="48.868" zpos="-131.938" GUID="kw0IjOs/m0GJDrp8nFXATA==" type="HMP.W1_B3.c2.sc2.s3"/>
     <POI xpos="22.018" ypos="48.618" zpos="-134.791" GUID="GgmtF9j4hkWW/ws/T2La4w==" type="HMP.W1_B3.c2.sc2.s4"/>
     
-    <!-- ========== Sabetha ========== -->
-    <!-- Boundary -->
+    <!-- ============================== Sabetha ============================== -->
+    <!-- ========== Boundary ========== -->
     <Trail trailData="Assets/Boundary/W1B3-Bound.trl" type="HMP.W1_B4.c1"/>
-    <!-- Directions (in-game) -->
+    <!-- ========== Cannon Directions ========== -->
+    <!-- In-Game Only -->
     <POI xpos="-133.137" ypos="62.740" zpos="52.152"  GUID="T08Wbp3oZ0KZ9KzU1Gnfqw==" type="HMP.W1_B4.c2" cull="CounterClockwise" iconFile="Assets/General/s.png" rotate-z="-5"/>
     <POI xpos="-97.847"  ypos="62.884" zpos="80.927"  GUID="7AZv3By300CwPslLkQaEnw==" type="HMP.W1_B4.c2" cull="CounterClockwise" iconFile="Assets/General/e.png" rotate-z="85"/>
     <POI xpos="-126.366" ypos="62.686" zpos="116.039" GUID="xxtnBLbCIEuoxx5nBpDqSA==" type="HMP.W1_B4.c2" cull="CounterClockwise" iconFile="Assets/General/n.png" rotate-z="175"/>
     <POI xpos="-161.633" ypos="62.066" zpos="87.343"  GUID="+oNUkf6Qx0KK4u9MhYitew==" type="HMP.W1_B4.c2" cull="CounterClockwise" iconFile="Assets/General/w.png" rotate-z="265"/>
-    <!-- Directions (minimap) -->
+    <!-- Minimap & Map Only -->
     <POI xpos="-133.137" ypos="62.740" zpos="44.152"  GUID="urlL3qNUp0e4M5lFb2gxyw==" type="HMP.W1_B4.c2"                         iconFile="Assets/General/s.png" tip-name="South" inGameVisibility="0" minimapVisibility="1" mapVisibility="1"/>
     <POI xpos="-89.847"  ypos="62.884" zpos="82.927"  GUID="f6MqlZMqbk2wBTmty3lt1g==" type="HMP.W1_B4.c2"                         iconFile="Assets/General/e.png" tip-name="East"  inGameVisibility="0" minimapVisibility="1" mapVisibility="1"/>
     <POI xpos="-127.366" ypos="62.686" zpos="126.039" GUID="A9Fo/Z7wLE+m1uR5pxlHcw==" type="HMP.W1_B4.c2"                         iconFile="Assets/General/n.png" tip-name="North" inGameVisibility="0" minimapVisibility="1" mapVisibility="1"/>
     <POI xpos="-171.633" ypos="62.066" zpos="88.843"  GUID="X2SbGwYOdUqy5ZTY69jvGA==" type="HMP.W1_B4.c2"                         iconFile="Assets/General/w.png" tip-name="West"  inGameVisibility="0" minimapVisibility="1" mapVisibility="1"/>
-    <!-- Max Melee -->
+    <!-- ========== Max Melee ========== -->
     <Trail trailData="Assets/Raids/sab_maxMelee.trl" type="HMP.W1_B4.c3"/>
-    <!-- ===== Compass ===== -->
-    <!-- ========== Preview Markers (S/W/N/E) ========== -->
+    
+    <!-- ========== Sabetha's Compass ========== -->
+    <!-- ===== Preview Markers (S/W/N/E) ===== -->
     <POI xpos="-66.78357" ypos="71.77616" zpos="127.4491" GUID="GT3VUKr89U+Msx9YfNJNaw==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
     <POI xpos="-69.28357" ypos="71.77616" zpos="129.9491" GUID="0iY1SSvPvkGoFAIg+avQWg==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
     <POI xpos="-66.78357" ypos="71.77616" zpos="132.4491" GUID="tl98DbdmbUWh8llYRFbpmg==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
     <POI xpos="-64.28357" ypos="71.77616" zpos="129.9491" GUID="8mzJEKwipkagFud8qIUB1Q==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
     <POI xpos="-66.78357" ypos="71.77616" zpos="129.9491" GUID="eCsO398JUk+rc9YbJpR6hw==" type="HMP.W1_B4.c4.sc1.asc1" iconFile="Assets/Raids/W1B4_Preview.png" alpha="0.5" fadeFar="1400" fadeNear="1150" iconSize="1.5" InGameVisibility="1" script-filter="combatFade"/>
     <POI xpos="-66.78357" ypos="71.77616" zpos="129.9491" GUID="oqqBdrEeWEyIJ975djVarQ==" type="HMP.W1_B4.c4.sc1.asc1" iconFile="Assets/General/empty.png"      triggerRange="5" script-filter="combatFade" info="Welcome to Sabetha's Cannon Compass!&#xA;&#xA;You're currently looking at a preview version of the compass, which allows you to customize it before the real fight.&#xA;You can do this at the following category: Hero's Pack => Sabetha => Compass. Hover over the categories for more information.&#xA;&#xA;In combat, this compass will follow your character around, only show the relevant direction at a time, and brightens up when it's time to go/throw.&#xA;&#xA;Interact (&quot;F&quot; by default) to hide this message." hide="HMP.W1_B4.c4.sc1.asc1"/>
-    <!-- ========== Main Compass Markers ========== -->
+    <!-- ===== Main Compass Markers ===== -->
     <POI GUID="YwAr9DYU/EmxPvCyW9u2hA==" type="HMP.W1_B4.c4.sc2"/>
     <POI GUID="jOsogTI0oEia68VMWeqb9Q==" type="HMP.W1_B4.c4.sc2"/>
     <POI GUID="lH6MPI5DDEO0AWEE9u2wkA==" type="HMP.W1_B4.c4.sc2"/>
     <POI GUID="j04Yp6UO2Euwtx7LupQ8CQ==" type="HMP.W1_B4.c4.sc2"/>
-    <!-- ========== Category Filler Markers (so the categories show up for the end-user) ========== -->
+    <!-- ===== Category Filler Markers (so the categories show up for the end-user) ===== -->
     <POI GUID="UT3VUKr89U+Msx9YfNJNaw==" type="HMP.W1_B4.c4.sc3.asc1" iconFile="Assets/General/empty.png"/>
     <POI GUID="nq3OOYfC20qrfh25xtwV1A==" type="HMP.W1_B4.c4.sc3.asc2"/>
     <POI GUID="Wlk+NWA8cESoWbfsxbQfFg==" type="HMP.W1_B4.c4.sc3.asc3"/>
@@ -277,19 +280,19 @@
     </MarkerCategory>
     <MarkerCategory name="W2_B2" DisplayName="Trio"     fadeFar="4750" fadeNear="4500" MapID="1149" tip-description="If lua scripts are enabled,&#xA;Bee/Oil markers disappear on Combat Start"/>
     <MarkerCategory name="W2_B3" DisplayName="Matthias" fadeFar="2750" fadeNear="2500" MapID="1149">
-      <MarkerCategory name="c1" DisplayName="Boundary" alpha="0.75" animSpeed="0"                         fadeFar="475" fadeNear="350" texture="Assets/Boundary/RedLine.png" trailScale="1.5"                script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+      <MarkerCategory name="c1" DisplayName="Boundary"  alpha="0.75" animSpeed="0"                        fadeFar="475" fadeNear="350" texture="Assets/Boundary/RedLine.png" trailScale="1.5"                script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
       <MarkerCategory name="c2" DisplayName="Wells"                               cull="CounterClockwise"                                                                    iconSize="0.5"   rotate-x="125"/>
     </MarkerCategory>
   </MarkerCategory>
   
   <POIs>
-    <!-- ========== Slothasor ========== -->
-    <!-- Mushroom Numbers -->
+    <!-- ============================== Slothasor ============================== -->
+    <!-- ========== Mushroom Numbers ========== -->
     <POI xpos="208.928" ypos="4.933"  zpos="25.562"  GUID="orHk62LZ8EyzraKa0gGXKg==" type="HMP.W2_B1.c1" iconFile="Assets/General/1.png"/>
     <POI xpos="174.839" ypos="2.414"  zpos="-9.068"  GUID="FYA1LPmOl0SeX4qUTWMoyw==" type="HMP.W2_B1.c1" iconFile="Assets/General/2.png"/>
     <POI xpos="192.947" ypos="0.846"  zpos="-35.956" GUID="y/MQHT7wCkagUkPZlpFa6A==" type="HMP.W2_B1.c1" iconFile="Assets/General/3.png"/>
     <POI xpos="224.945" ypos="-0.177" zpos="-13.404" GUID="K4lINKdqcEeKpuQMv9sU1g==" type="HMP.W2_B1.c1" iconFile="Assets/General/4.png"/>
-    <!-- ===== Eating Paths ===== -->
+    <!-- ========== Eating Paths ========== -->
     <!-- Inner Strat -->
     <POI xpos="207.705" ypos="2.167"  zpos="14.863"  GUID="VSr7cNnz90CtE9yc0N0MEQ==" type="HMP.W2_B1.c2.sc2.m1" iconFile="Assets/Raids/Mushy1.png"/>
     <POI xpos="200.222" ypos="1.171"  zpos="7.165"   GUID="P5Fo9fxtLEGhaPAq2yk3xA==" type="HMP.W2_B1.c2.sc2.m1" iconFile="Assets/Raids/Mushy2.png"/>
@@ -333,20 +336,20 @@
     <POI xpos="211.215" ypos="0.943"  zpos="1.317"   GUID="xdRvR545Aku0F/s8m7fxJQ==" type="HMP.W2_B1.c2.sc5.m2" iconFile="Assets/Raids/Mushy1.png"/>
     <POI xpos="199.235" ypos="0.445"  zpos="-6.139"  GUID="XfoxDPhR60ODplqNmD3LNw==" type="HMP.W2_B1.c2.sc5.m3" iconFile="Assets/Raids/Mushy1.png"/>
     
-    <!-- ========== Trio ========== -->
-    <!-- Bosses -->
+    <!-- ============================== Bandit Trio ============================== -->
+    <!-- ========== Bosses ========== -->
     <POI xpos="-1.953"  ypos="-0.132" zpos="-235.489" GUID="eoxxKScsskiX+qOPk1EYdQ==" type="HMP.W2_B2"                             iconFile="Assets/General/1.png"   iconSize="1.2" rotate="185,-3,115"/>
     <POI xpos="-0.567"  ypos="-0.619" zpos="-290.812" GUID="uF937Qyrt0qXElHSMUW5nw==" type="HMP.W2_B2"                             iconFile="Assets/General/2.png"   iconSize="1.2" rotate="180,0,45"/>
     <POI xpos="-32.935" ypos="4.176"  zpos="-221.024" GUID="yrpc6HFBLUa1dwelKFK/vQ==" type="HMP.W2_B2"                             iconFile="Assets/General/3.png"   iconSize="1.2" rotate="162,0,225"/>
-    <!-- Oils -->
+    <!-- ========== Oils ========== -->
     <POI xpos="-30.506" ypos="2.374"  zpos="-238.025" GUID="/3CTOpcuskeYgQorlQ/0IQ==" type="HMP.W2_B2" alpha="0.75" color="c2bd23" iconFile="Assets/General/dot.png" iconSize="0.5" rotate="183,5,0"    script-filter="combatFade"/>
-    <!-- Beehive Stack -->
+    <!-- ========== Beehive Stack ========== -->
     <POI xpos="-16.434" ypos="3.023"  zpos="-211.941" GUID="m4f94Wsn90GHWJhUjoVrnw==" type="HMP.W2_B2" alpha="0.75" color="c2bd23" iconFile="Assets/General/dot.png" iconSize="0.5" rotate="185,-1,0"   script-filter="combatFade"/>
     
-    <!-- ========== Matthias ========== -->
-    <!-- Boundary -->
+    <!-- ============================== Matthias ============================== -->
+    <!-- ========== Boundary ========== -->
     <Trail trailData="Assets/Boundary/W2B3-Bound.trl" type="HMP.W2_B3.c1"/>
-    <!-- Wells -->
+    <!-- ========== Wells ========== -->
     <POI xpos="-175.004" ypos="132.375" zpos="125.376" GUID="pCa90+bN6k2VQkym8Ova6w==" type="HMP.W2_B3.c2" iconFile="Assets/General/arrow.png"  rotate-z="315"/>
     <POI xpos="-175.313" ypos="132.375" zpos="174.125" GUID="C4QcRORmNU+5rMn682ag9g==" type="HMP.W2_B3.c2" iconFile="Assets/General/circle.png" rotate-z="225"/>
     <POI xpos="-126.433" ypos="132.375" zpos="174.413" GUID="bAdGkZB4kkisSFhyPTn1bw==" type="HMP.W2_B3.c2" iconFile="Assets/General/heart.png"  rotate-z="135"/>
@@ -374,27 +377,27 @@
   </MarkerCategory>
   
   <POIs>
-    <!-- ========== Keep Construct ========== -->
-    <!-- Boundary -->
+    <!-- ============================== Keep Construct ============================== -->
+    <!-- ========== Boundary ========== -->
     <Trail trailData="Assets/Boundary/W3B2-Bound.trl" type="HMP.W3_B2.c1"/>
-    <!-- Green Circles -->
+    <!-- ========== Green Circles ========== -->
     <POI xpos="-97.019"  ypos="148.556" zpos="255.827" GUID="6mcCZmsn3UOR0Sf/Vy3MIw==" type="HMP.W3_B2.c2"/>
     <POI xpos="-97.019"  ypos="148.556" zpos="255.827" GUID="zyDNL5xAAEOZ5KMK1LWJdg==" type="HMP.W3_B2.c2" alpha="0.75" color="FFFFFF" iconFile="Assets/General/dot-border.png"/>
     <POI xpos="-81.049"  ypos="148.556" zpos="228.662" GUID="jykTMWuCzkKVmu6AwWYjnQ==" type="HMP.W3_B2.c2"/>
     <POI xpos="-81.049"  ypos="148.556" zpos="228.662" GUID="bIEOfNOQAkqO7T+vwxqcbg==" type="HMP.W3_B2.c2" alpha="0.75" color="FFFFFF" iconFile="Assets/General/dot-border.png"/>
     <POI xpos="-114.034" ypos="148.556" zpos="229.050" GUID="x8gfKa8eIUmlxt6L6OD+6Q==" type="HMP.W3_B2.c2"/>
     <POI xpos="-114.034" ypos="148.556" zpos="229.050" GUID="nj5dXVkujEywk08Xm+oQRA==" type="HMP.W3_B2.c2" alpha="0.75" color="FFFFFF" iconFile="Assets/General/dot-border.png"/>
-    <!-- Rifts -->
+    <!-- ========== Rifts ========== -->
     <POI xpos="-109.084" ypos="148.551" zpos="251.514" GUID="4MohG8eTBU2qAk2/Ochs5w==" type="HMP.W3_B2.c3"/>
     <POI xpos="-115.513" ypos="148.551" zpos="229.142" GUID="Fn3ecIHlnE6OHuCgXAKqrg==" type="HMP.W3_B2.c3"/>
     <POI xpos="-85.908"  ypos="148.551" zpos="252.198" GUID="q1c3bnDY6E2y+VDUJPcDBw==" type="HMP.W3_B2.c3"/>
     <POI xpos="-80.100"  ypos="148.551" zpos="228.898" GUID="BHmRO53uKk+MazF3TBR3xw==" type="HMP.W3_B2.c3"/>
     <POI xpos="-97.631"  ypos="148.551" zpos="218.591" GUID="rk3s849nHUe9v3JTUBN1rA==" type="HMP.W3_B2.c3"/>
-    <!-- 1-Orb Pull -->
+    <!-- ========== 1-Orb Pull ========== -->
     <POI xpos="-107.558" ypos="148.552" zpos="249.637" GUID="3jkzHcJ96kaEueETxjSFEQ==" type="HMP.W3_B2.c4"/>
     
-    <!-- ========== Twisted Castle ========== -->
-    <!-- ===== First Button Skip ===== -->
+    <!-- ============================== Twisted Castle ============================== -->
+    <!-- ========== First Button Skip ========== -->
     <!-- Elementalist -->
     <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="eqVbCz9KWkSH8sqrlyHtTw==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/EleFGS3-2.png" iconSize="0.5"  rotate="170,5,60"    profession="elementalist"/>
     <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="T9yS7b74PUqCenRTNuQnxA==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Ele-1y.png"    iconSize="0.5"                       profession="elementalist"/>
@@ -422,17 +425,17 @@
     <!-- Warrior -->
     <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="Lj1A21ERjkWfC1PVLv++FQ==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/WarSw2-2.png"  iconSize="0.5"  rotate="170,5,60"    profession="warrior"/>
     <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="rY9FQOfSHkaW3JRGY1KV2w==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/War-1y.png"    iconSize="0.5"                       profession="warrior"/>
-    <!-- ===== U-Turn Button Skip ===== -->
+    <!-- ========== U-Turn Button Skip ========== -->
     <POI xpos="-17.0224" ypos="192.607" zpos="-11.506" GUID="EIQxhMHA7Uq2uVQ0PJ752w==" type="HMP.W3_B3.c2" fadeFar="1500" fadeNear="1250" iconFile="Assets/Raids/raid1.png"            iconSize="0.15" rotate="55,0,0"      cull="Clockwise"/>
     <POI xpos="-19.2631" ypos="194.300" zpos="-9.3200" GUID="f68IIFt0bkOM77ABBC89kQ==" type="HMP.W3_B3.c2" fadeFar="1550" fadeNear="1300" iconFile="Assets/Raids/raid2.png"            iconSize="0.35" rotate="90,48,180"   cull="CounterClockwise"/>
     <POI xpos="-17.7385" ypos="192.615" zpos="-3.9039" GUID="PHf02FI4Q0KB3L/KnBYSeA==" type="HMP.W3_B3.c2" fadeFar="1500" fadeNear="1250" iconFile="Assets/Raids/raid2.png"            iconSize="0.65" rotate="180,0,223"   cull="CounterClockwise"/>
-    <!-- ===== Buttons ===== -->
+    <!-- ========== Buttons ========== -->
     <POI xpos="-27.900"  ypos="94.336"  zpos="74.211"  GUID="t0VldGp1GESAIL3ssiIKUg==" type="HMP.W3_B3.c3" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/1.png"                                                   tip-name="Opens door for '3' Button"/>
     <POI xpos="-03.053"  ypos="164.135" zpos="-57.326" GUID="vSfb/vVRzEGATQAGG49frA==" type="HMP.W3_B3.c3" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/2.png"                                                   tip-name="Opens door before final staircase"/>
     <POI xpos="-156.468" ypos="136.599" zpos="-65.795" GUID="H3eTIC2UEkyl5pf+mSYL5Q==" type="HMP.W3_B3.c3" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/3.png"                                                   tip-name="Opens U-Turn Door (5) Button"/>
     <POI xpos="-84.908"  ypos="137.374" zpos="-20.908" GUID="qYG1gAP260eMQotj3cMaPA==" type="HMP.W3_B3.c3" fadeFar="2500" fadeNear="2000" iconFile="Assets/General/4.png"                                                   tip-name="Opens second of two final doors"/>
     <POI xpos="-25.004"  ypos="190.441" zpos="31.264"  GUID="cYXiWIsxtkqw7oQgwQQCRw==" type="HMP.W3_B3.c3" fadeFar="3250" fadeNear="2750" iconFile="Assets/General/5.png"                                                   tip-name="Opens first of two final doors"/>
-    <!-- ===== Path ===== -->
+    <!-- ========== Path ========== -->
     <POI xpos="-110.690" ypos="141.022" zpos="143.800" GUID="4K4zw9CiaEmk6tDCRzHzUg==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/1.png"                              rotate="90,0,314"/>
     <POI xpos="-68.403"  ypos="141.022" zpos="164.239" GUID="peUKcGILAUaKrNd1wWSnjA==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/2.png"                              rotate="90,0,129"/>
     <POI xpos="-68.403"  ypos="143.022" zpos="164.239" GUID="sX0So1xIw06sOVe/DTGGPQ==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/3.png"                              rotate="90,0,129"/>
@@ -448,12 +451,13 @@
     <POI xpos="-175.856" ypos="201.627" zpos="29.196"  GUID="EBJqJD8YJ06CFgykCTGJzg==" type="HMP.W3_B3.c4" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/5.png"                              rotate="90,0,0"/>
     <POI xpos="-177.504" ypos="201.730" zpos="-10.890" GUID="DbSwUSuAK0au7TUjxxkpMw==" type="HMP.W3_B3.c4" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/4.png"                              rotate="90,0,0"/>
     
-    <!-- ========== Xera ========== -->
-    <!-- Tank Markers (in-game) -->
+    <!-- ============================== Xera ============================== -->
+    <!-- ========== Tank Markers ========== -->
+    <!-- In-Game Only -->
     <POI xpos="-101.757" ypos="512.356" zpos="-80.51"  GUID="qgI+oAkQD0y//JFZYlBNaw==" type="HMP.W3_B4.c1" color="cfc9a9" iconFile="Assets/General/1.png" rotate-z="240"/>
     <POI xpos="-64.367"  ypos="512.354" zpos="-58.505" GUID="e3TSFGqltESwLLN+jeAnfA==" type="HMP.W3_B4.c1" color="cfc9a9" iconFile="Assets/General/2.png" rotate-z="150"/>
     <POI xpos="-55.524"  ypos="512.354" zpos="-92.326" GUID="sj40sryhwUiOQ2gCcaI1MQ==" type="HMP.W3_B4.c1" color="cfc9a9" iconFile="Assets/General/3.png" rotate-z="60"/>
-    <!-- Tank Markers (map/minimap) -->
+    <!-- Map / Minimap Only -->
     <POI xpos="-101.757" ypos="512.356" zpos="-80.51"  GUID="nePGWjqorE+3LYWj3Yjp2w==" type="HMP.W3_B4.c1" color="e368e3" iconFile="Assets/General/1.png" rotate-z="240" inGameVisibility="0" minimapVisibility="1" mapVisibility="1" tip-name="First P2 Tank Spot"/>
     <POI xpos="-64.367"  ypos="512.354" zpos="-58.505" GUID="8GBIy280XU6GBfJDdImdgA==" type="HMP.W3_B4.c1" color="e368e3" iconFile="Assets/General/2.png" rotate-z="150" inGameVisibility="0" minimapVisibility="1" mapVisibility="1" tip-name="Second P1 Tank Spot&#xA;Second P2 Tank Spot"/>
     <POI xpos="-55.524"  ypos="512.354" zpos="-92.326" GUID="ncleJTvNMUOSDvASc+6abA==" type="HMP.W3_B4.c1" color="e368e3" iconFile="Assets/General/3.png" rotate-z="60"  inGameVisibility="0" minimapVisibility="1" mapVisibility="1" tip-name="First P1 Tank Spot&#xA;Third P2 Tank Spot"/>
