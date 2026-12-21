@@ -1026,372 +1026,334 @@
   
 <!-- ======================================== MOUNT BALRIOR ========================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="W8_B1" DisplayName="Decima the Stormsinger" minimapVisibility="0" mapVisibility="0">
-      <MarkerCategory name="c1" DisplayName="Max Ranges"   texture="Assets/Boundary/RedLine.png">
+    <MarkerCategory name="W8_B1" DisplayName="Decima the Stormsinger" MapID="1564">
+      <MarkerCategory name="c1" DisplayName="Max Ranges" alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png">
         <MarkerCategory name="sc1" DisplayName="Max Melee"/>
-        <MarkerCategory name="sc2" DisplayName="Mines"     defaultToggle="0" trailScale="1.25"/>
-        <MarkerCategory name="sc3" DisplayName="Traps"     defaultToggle="0" trailScale="1.25"                            tip-description="This also includes Guardian Pistol 3"/>
+        <MarkerCategory name="sc2" DisplayName="Mines" defaultToggle="0" trailScale="1.25"/>
+        <MarkerCategory name="sc3" DisplayName="Traps" defaultToggle="0" trailScale="1.25" tip-description="This also includes Guardian Pistol 3"/>
       </MarkerCategory>
-      <MarkerCategory name="c2" DisplayName="Boundary"                                             trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+      <MarkerCategory name="c2" DisplayName="Boundary" alpha="1" animSpeed="0" fadeFar="750" fadeNear="650" texture="Assets/Boundary/RedLine.png" trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
     </MarkerCategory>
-    <MarkerCategory name="W8_B2" DisplayName="Greer the Blightbringer" minimapVisibility="0" mapVisibility="0">
-      <MarkerCategory name="c1" DisplayName="Boundary"                                                          trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start">
-        <MarkerCategory name="sc1" DisplayName="Ground"/>
-        <MarkerCategory name="sc2" DisplayName="Aerial" defaultToggle="0" alpha="0.6" fadeFar="8000" fadeNear="7500" iconFile="Assets/Shapes/Orb20-half.png" iconSize="70.85" tip-description="As a reminder, the Skyscale's hitbox is below their feet."/>
+    <MarkerCategory name="W8_B2" DisplayName="Greer the Blightbringer" MapID="1564">
+      <MarkerCategory name="c1" DisplayName="Boundary" trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start">
+        <MarkerCategory name="sc1" DisplayName="Ground" alpha="1"   animSpeed="0"                   fadeFar="950"  fadeNear="850"  texture="Assets/Boundary/RedLine.png"/>
+        <MarkerCategory name="sc2" DisplayName="Aerial" alpha="0.6"               defaultToggle="0" fadeFar="8000" fadeNear="7500" iconFile="Assets/Shapes/Orb20-half.png" iconSize="70.85" tip-description="As a reminder, the Skyscale's hitbox is below their feet."/>
       </MarkerCategory>
       <MarkerCategory name="c2" DisplayName="Normal Mode Spawn Positions" defaultToggle="0" fadeFar="7000" fadeNear="6750">
-        <MarkerCategory name="sc1" DisplayName="Gree, the Bringer"                                                                              tip-description="Melee-focused Titan">
+        <MarkerCategory name="sc1" DisplayName="Gree, the Bringer" tip-description="Melee-focused Titan">
           <MarkerCategory name="asc1" DisplayName="Spawn Positions" alpha="0.35" heightOffset="-0.05" iconSize="1"   rotate-x="180"/>
-          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5" script-filter="combatFade" tip-description="• '1' is initial spawn position.&#xA;• '2' is split phase position.&#xA;• If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5"                script-filter="combatFade" tip-description="• '1' is initial spawn position.&#xA;• '2' is split phase position.&#xA;• If lua scripts are enabled,&#xA;disappears on Combat Start"/>
         </MarkerCategory>
-        <MarkerCategory name="sc2" DisplayName="Reeg, the Blighter"                                                                             tip-description="Ranged-focused Titan">
+        <MarkerCategory name="sc2" DisplayName="Reeg, the Blighter" tip-description="Ranged-focused Titan">
           <MarkerCategory name="asc1" DisplayName="Spawn Positions" alpha="0.35" heightOffset="-0.05" iconSize="1"   rotate-x="180"/>
-          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5" script-filter="combatFade" tip-description="• '1' is initial spawn position.&#xA;• '2' is split phase position.&#xA;• If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5"                script-filter="combatFade" tip-description="• '1' is initial spawn position.&#xA;• '2' is split phase position.&#xA;• If lua scripts are enabled,&#xA;disappears on Combat Start"/>
         </MarkerCategory>
       </MarkerCategory>
-      <MarkerCategory name="c3" DisplayName="CM Spawn Positions"    defaultToggle="0" fadeFar="7000" fadeNear="6750"                            tip-description="If lua scripts are enabled,&#xA;Numbers and Boons will disappear on Combat Start">
+      <MarkerCategory name="c3" DisplayName="CM Spawn Positions" defaultToggle="0" fadeFar="7000" fadeNear="6750" tip-description="If lua scripts are enabled,&#xA;Numbers and Boons will disappear on Combat Start">
         <MarkerCategory name="sc1" DisplayName="Gree, the Bringer">
           <MarkerCategory name="asc1" DisplayName="Spawn Positions" alpha="0.35" heightOffset="-0.05" iconSize="1"   rotate-x="180"/>
-          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5" script-filter="combatFade"/>
-          <MarkerCategory name="asc3" DisplayName="Boons"                                             iconSize="0.5" script-filter="combatFade" tip-description="Gree has 25 Might and Resolution. Killing Gree removes Protection from Greer and the others."/>
+          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5"                script-filter="combatFade"/>
+          <MarkerCategory name="asc3" DisplayName="Boons"                                             iconSize="0.5"                script-filter="combatFade" tip-description="Gree has 25 Might and Resolution. Killing Gree removes Protection from Greer and the others."/>
         </MarkerCategory>
         <MarkerCategory name="sc2" DisplayName="Reeg, the Blighter" defaultToggle="0">
           <MarkerCategory name="asc1" DisplayName="Spawn Positions" alpha="0.35" heightOffset="-0.05" iconSize="1"   rotate-x="180"/>
-          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5" script-filter="combatFade"/>
-          <MarkerCategory name="asc3" DisplayName="Boons"                                             iconSize="0.5" script-filter="combatFade" tip-description="Reeg has 25 Might and Protection. Killing Reeg removes Resolution from Greer and the others."/>
+          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5"                script-filter="combatFade"/>
+          <MarkerCategory name="asc3" DisplayName="Boons"                                             iconSize="0.5"                script-filter="combatFade" tip-description="Reeg has 25 Might and Protection. Killing Reeg removes Resolution from Greer and the others."/>
         </MarkerCategory>
         <MarkerCategory name="sc3" DisplayName="Ereg, the Enabler" defaultToggle="0">
           <MarkerCategory name="asc1" DisplayName="Spawn Positions" alpha="0.35" heightOffset="-0.05" iconSize="1"   rotate-x="180"/>
-          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5" script-filter="combatFade"/>
-          <MarkerCategory name="asc3" DisplayName="Boons"                                             iconSize="0.5" script-filter="combatFade" tip-description="Ereg has Protection and Resolution. Killing Ereg removes 25 Might from Greer and the others."/>
+          <MarkerCategory name="asc2" DisplayName="Numbers"                                           iconSize="1.5"                script-filter="combatFade"/>
+          <MarkerCategory name="asc3" DisplayName="Boons"                                             iconSize="0.5"                script-filter="combatFade" tip-description="Ereg has Protection and Resolution. Killing Ereg removes 25 Might from Greer and the others."/>
         </MarkerCategory>
-        <MarkerCategory name="sc4" DisplayName="Proto-Greerlings"  defaultToggle="0" alpha="0.75"     iconSize="1"   rotate-x="180" heightOffset="-0.05" minimapVisibility="0" mapVisibility="0" tip-description="These are the 12 possible spawn locations for Proto-Greerlings."/>
+        <MarkerCategory name="sc4" DisplayName="Proto-Greerlings" defaultToggle="0" alpha="0.75" heightOffset="-0.05" iconFile="Assets/General/dot.png" iconSize="1" rotate-x="180" tip-description="These are the 12 possible spawn locations for Proto-Greerlings."/>
       </MarkerCategory>
     </MarkerCategory>
-    <MarkerCategory name="W8_B3" DisplayName="Ura the Steamshrieker">
-      <MarkerCategory name="c1" DisplayName="CM Toxic Geyser Spawns" defaultToggle="0" fadeFar="7000" fadeNear="6750" heightOffset="0.75"                                     iconSize="1.25">
+    <MarkerCategory name="W8_B3" DisplayName="Ura the Steamshrieker" MapID="1564">
+      <MarkerCategory name="c1" DisplayName="CM Toxic Geyser Spawns" defaultToggle="0" fadeFar="7000" fadeNear="6750" heightOffset="0.75" iconSize="1.25">
         <MarkerCategory name="sc1" DisplayName="Phase 1">
-          <MarkerCategory name="num1"  DisplayName="1"/>
-          <MarkerCategory name="num2"  DisplayName="2"/>
-          <MarkerCategory name="num3"  DisplayName="3"/>
-          <MarkerCategory name="num4"  DisplayName="4"/>
-          <MarkerCategory name="num5"  DisplayName="5"/>
-          <MarkerCategory name="num6"  DisplayName="6"/>
-          <MarkerCategory name="num7"  DisplayName="7"/>
-          <MarkerCategory name="num8"  DisplayName="8"/>
-          <MarkerCategory name="num9"  DisplayName="9"/>
-          <MarkerCategory name="num10" DisplayName="10"/>
-          <MarkerCategory name="num11" DisplayName="11"/>
-          <MarkerCategory name="num12" DisplayName="12"/>
-          <MarkerCategory name="num13" DisplayName="13"/>
-          <MarkerCategory name="num14" DisplayName="14"/>
+          <MarkerCategory name="num1"  DisplayName="1"/> <MarkerCategory name="num2"  DisplayName="2"/> <MarkerCategory name="num3"  DisplayName="3"/>  <MarkerCategory name="num4"  DisplayName="4"/>  <MarkerCategory name="num5"  DisplayName="5"/>  <MarkerCategory name="num6"  DisplayName="6"/>  <MarkerCategory name="num7"  DisplayName="7"/>
+          <MarkerCategory name="num8"  DisplayName="8"/> <MarkerCategory name="num9"  DisplayName="9"/> <MarkerCategory name="num10" DisplayName="10"/> <MarkerCategory name="num11" DisplayName="11"/> <MarkerCategory name="num12" DisplayName="12"/> <MarkerCategory name="num13" DisplayName="13"/> <MarkerCategory name="num14" DisplayName="14"/>
         </MarkerCategory>
-        <MarkerCategory name="sc2" DisplayName="Phase 2"             defaultToggle="0">
-          <MarkerCategory name="num1"  DisplayName="1"/>
-          <MarkerCategory name="num2"  DisplayName="2"/>
-          <MarkerCategory name="num3"  DisplayName="3"/>
-          <MarkerCategory name="num4"  DisplayName="4"/>
-          <MarkerCategory name="num5"  DisplayName="5"/>
-          <MarkerCategory name="num6"  DisplayName="6"/>
-          <MarkerCategory name="num7"  DisplayName="7"/>
-          <MarkerCategory name="num8"  DisplayName="8"/>
-          <MarkerCategory name="num9"  DisplayName="9"/>
-          <MarkerCategory name="num10" DisplayName="10"/>
-          <MarkerCategory name="num11" DisplayName="11"/>
-          <MarkerCategory name="num12" DisplayName="12"/>
-          <MarkerCategory name="num13" DisplayName="13"/>
-          <MarkerCategory name="num14" DisplayName="14"/>
+        <MarkerCategory name="sc2" DisplayName="Phase 2" defaultToggle="0">
+          <MarkerCategory name="num1"  DisplayName="1"/> <MarkerCategory name="num2"  DisplayName="2"/> <MarkerCategory name="num3"  DisplayName="3"/>  <MarkerCategory name="num4"  DisplayName="4"/>  <MarkerCategory name="num5"  DisplayName="5"/>  <MarkerCategory name="num6"  DisplayName="6"/>  <MarkerCategory name="num7"  DisplayName="7"/>
+          <MarkerCategory name="num8"  DisplayName="8"/> <MarkerCategory name="num9"  DisplayName="9"/> <MarkerCategory name="num10" DisplayName="10"/> <MarkerCategory name="num11" DisplayName="11"/> <MarkerCategory name="num12" DisplayName="12"/> <MarkerCategory name="num13" DisplayName="13"/> <MarkerCategory name="num14" DisplayName="14"/>
         </MarkerCategory>
-        <MarkerCategory name="sc3" DisplayName="Phase 3"             defaultToggle="0">
-          <MarkerCategory name="num1"  DisplayName="1"/>
-          <MarkerCategory name="num2"  DisplayName="2"/>
-          <MarkerCategory name="num3"  DisplayName="3"/>
-          <MarkerCategory name="num4"  DisplayName="4"/>
-          <MarkerCategory name="num5"  DisplayName="5"/>
-          <MarkerCategory name="num6"  DisplayName="6"/>
-          <MarkerCategory name="num7"  DisplayName="7"/>
-          <MarkerCategory name="num8"  DisplayName="8"/>
-          <MarkerCategory name="num9"  DisplayName="9"/>
-          <MarkerCategory name="num10" DisplayName="10"/>
-          <MarkerCategory name="num11" DisplayName="11"/>
-          <MarkerCategory name="num12" DisplayName="12"/>
-          <MarkerCategory name="num13" DisplayName="13"/>
-          <MarkerCategory name="num14" DisplayName="14"/>
+        <MarkerCategory name="sc3" DisplayName="Phase 3" defaultToggle="0">
+          <MarkerCategory name="num1"  DisplayName="1"/> <MarkerCategory name="num2"  DisplayName="2"/> <MarkerCategory name="num3"  DisplayName="3"/>  <MarkerCategory name="num4"  DisplayName="4"/>  <MarkerCategory name="num5"  DisplayName="5"/>  <MarkerCategory name="num6"  DisplayName="6"/>  <MarkerCategory name="num7"  DisplayName="7"/>
+          <MarkerCategory name="num8"  DisplayName="8"/> <MarkerCategory name="num9"  DisplayName="9"/> <MarkerCategory name="num10" DisplayName="10"/> <MarkerCategory name="num11" DisplayName="11"/> <MarkerCategory name="num12" DisplayName="12"/> <MarkerCategory name="num13" DisplayName="13"/> <MarkerCategory name="num14" DisplayName="14"/>
         </MarkerCategory>
-        <MarkerCategory name="sc4" DisplayName="Visual Aide"                                                                                                                                                                                                 tip-description="Adds lines between the numbers, showcasing their 'Line Formations.'&#xA;• If lua scripts are enabled, disappears on combat start." script-filter="combatFade"/>
-        <MarkerCategory name="sc5" DisplayName="SAK Zone"            alpha="1"         fadeFar="4000" fadeNear="3750" heightOffset="-0.05" iconFile="Assets/Shapes/Orb10.png" iconSize="8.1279956109" rotate-x="180" minimapVisibility="0" mapVisibility="0" tip-description="Displays the radius where using your SAK/Shard will dispel the geyser's protection.&#xA;• If lua scripts are enabled, disappears on combat start." script-filter="combatFade"/>
+        <MarkerCategory name="sc4" DisplayName="Visual Aide" alpha="0.75" animSpeed="0" fadeFar="5000" fadeNear="4850"                      texture="Assets/Boundary/Redline.png" trailScale="3"                         mapVisibility="1" minimapVisibility="1" tip-description="Adds lines between the numbers, showcasing their 'Line Formations.'&#xA;• If lua scripts are enabled, disappears on combat start." script-filter="combatFade"/>
+        <MarkerCategory name="sc5" DisplayName="SAK Zone"    alpha="1"                  fadeFar="4000" fadeNear="3750" heightOffset="-0.05" iconFile="Assets/Shapes/Orb10.png"    iconSize="8.1279956109" rotate-x="180"                                         tip-description="Displays the radius where using your SAK/Shard will dispel the geyser's protection.&#xA;• If lua scripts are enabled, disappears on combat start." script-filter="combatFade"/>
       </MarkerCategory>
-      <MarkerCategory name="c2" DisplayName="Titanspawn Geyser Spawns" defaultToggle="0" alpha="0.75" fadeFar="7000" fadeNear="6750" iconSize="0.75" rotate-x="180" heightOffset="-0.05" minimapVisibility="0" mapVisibility="0" tip-description="These are the 5 possible spawn locations for Titanspawn Geysers."/>
-      <MarkerCategory name="c3" DisplayName="Attack Ranges"            defaultToggle="0"                                                                                                 minimapVisibility="0" mapVisibility="0">
-        <MarkerCategory name="sc1" DisplayName="Hitbox"                defaultToggle="0"                                             texture="Assets/Boundary/HitboxLine.png"/>
-        <MarkerCategory name="sc2" DisplayName="Max Melee"                                                                           texture="Assets/Boundary/RedLine.png"/>
+      <MarkerCategory name="c2" DisplayName="Titanspawn Geyser Spawns" defaultToggle="0" alpha="0.75" fadeFar="7000" fadeNear="6750" heightOffset="-0.05" iconSize="0.75" rotate-x="180" tip-description="These are the 5 possible spawn locations for Titanspawn Geysers."/>
+      <MarkerCategory name="c3" DisplayName="Attack Ranges" animSpeed="0" defaultToggle="0">
+        <MarkerCategory name="sc1" DisplayName="Hitbox"    alpha="0.7" defaultToggle="0" fadeFar="550" fadeNear="500" texture="Assets/Boundary/HitboxLine.png" trailScale="3"/>
+        <MarkerCategory name="sc2" DisplayName="Max Melee" alpha="1"                     fadeFar="615" fadeNear="600" texture="Assets/Boundary/RedLine.png"    trailScale="1"/>
       </MarkerCategory>
-      <MarkerCategory name="c4" DisplayName="Sulfuric Safe Zones"       defaultToggle="0"                                                                    texture="Assets/Boundary/RedLine.png" minimapVisibility="0" mapVisibility="0" tip-description="These ranges are for taking Sulfuric Geysers off group.&#xA;They don't matter if you deal with them on Normal Mode.">
-        <MarkerCategory name="sc1" DisplayName="Normal Mode"                                             fadeFar="700"  fadeNear="650"                                                                                                     tip-description="This radius allows the group to still have full access to Max Melee."/>
-        <MarkerCategory name="sc2" DisplayName="CM / LCM Modes"         defaultToggle="0">
-          <MarkerCategory name="asc1" DisplayName="Safe Placement Zone"                                  fadeFar="2000" fadeNear="1750"/>
-          <MarkerCategory name="asc2" DisplayName="Worst-Case Player Sulfuric Showcase"   defaultToggle="0" color="d58314" fadeFar="3000" fadeNear="2750" heightOffset="-0.05" iconFile="Assets/Shapes/Orb10.png"    iconSize="15.2399917704" rotate-x="180" tip-description="• This shows roughly the worst-case scenario for dealing with Toxic Geysers for a better visualization.&#xA;• If lua scripts are enabled, disappears on combat start." script-filter="combatFade"/>
-          <MarkerCategory name="asc3" DisplayName="Automatic Spawn Sulfuric Showcase"     defaultToggle="0" color="d58314" fadeFar="3000" fadeNear="2750" heightOffset="-0.05" iconFile="Assets/Shapes/Orb10.png"    iconSize="15.2399917704" rotate-x="180" tip-description="• This shows all automatically spawning sulfurics that interfere with Toxic Geysers for a better visualization.&#xA;• If lua scripts are enabled, disappears on combat start."        script-filter="combatFade"/>
+      <MarkerCategory name="c4" DisplayName="Sulfuric Safe Zones" defaultToggle="0" texture="Assets/Boundary/RedLine.png" tip-description="These ranges are for taking Sulfuric Geysers off group.&#xA;They don't matter if you deal with them on Normal Mode.">
+        <MarkerCategory name="sc1" DisplayName="Normal Mode" alpha="0.6" animSpeed="0" fadeFar="700" fadeNear="650" texture="Assets/Boundary/RedLine.png" trailScale="3" tip-description="This radius allows the group to still have full access to Max Melee."/>
+        <MarkerCategory name="sc2" DisplayName="CM / LCM Modes" defaultToggle="0">
+          <MarkerCategory name="asc1" DisplayName="Safe Placement Zone"                 alpha="0.8" animSpeed="0"                                  fadeFar="2000" fadeNear="1750"                      texture="Assets/Boundary/RedLine.png" trailScale="4"/>
+          <MarkerCategory name="asc2" DisplayName="Worst-Case Player Sulfuric Showcase"                           color="d58314" defaultToggle="0" fadeFar="3000" fadeNear="2750" heightOffset="-0.05" iconFile="Assets/Shapes/Orb10.png" iconSize="15.2399917704" rotate-x="180" tip-description="• This shows roughly the worst-case (from players) scenario for dealing with Toxic Geysers for a better visualization.&#xA;• If lua scripts are enabled, disappears on combat start." script-filter="combatFade"/>
+          <MarkerCategory name="asc3" DisplayName="Automatic Spawn Sulfuric Showcase"                             color="d58314" defaultToggle="0" fadeFar="3000" fadeNear="2750" heightOffset="-0.05" iconFile="Assets/Shapes/Orb10.png" iconSize="15.2399917704" rotate-x="180" tip-description="• This shows all automatically spawning sulfurics that interfere with Toxic Geysers for a better visualization.&#xA;• If lua scripts are enabled, disappears on combat start."        script-filter="combatFade"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
   </MarkerCategory>
   <POIs>
     <!-- ============================== Decima, the Stormbringer ============================== -->
-    <!-- Max Ranges (Melee / Mines / Traps / Marks) -->
-    <Trail trailData="Assets/Raids/w8b1_maxMelee.trl" animSpeed="0" alpha="1" type="HMP.W8_B1.c1.sc1" fadeFar="400" fadeNear="350"/>
-    <Trail trailData="Assets/Raids/w8b1_mines.trl"    animSpeed="0" alpha="1" type="HMP.W8_B1.c1.sc2" fadeFar="425" fadeNear="375"/>
-    <Trail trailData="Assets/Raids/w8b1_traps.trl"    animSpeed="0" alpha="1" type="HMP.W8_B1.c1.sc3" fadeFar="425" fadeNear="375"/>
-    <!-- Boundary -->
-    <Trail trailData="Assets/Boundary/W8B1-Bound.trl" animSpeed="0" alpha="1" type="HMP.W8_B1.c2" texture="Assets/Boundary/RedLine.png"  fadeFar="750" fadeNear="650"/>
+    <!-- ========== Max Ranges (Melee / Mines / Traps) ========== -->
+    <Trail trailData="Assets/Raids/w8b1_maxMelee.trl" type="HMP.W8_B1.c1.sc1" fadeFar="400" fadeNear="350"/>
+    <Trail trailData="Assets/Raids/w8b1_mines.trl"    type="HMP.W8_B1.c1.sc2" fadeFar="425" fadeNear="375"/>
+    <Trail trailData="Assets/Raids/w8b1_traps.trl"    type="HMP.W8_B1.c1.sc3" fadeFar="425" fadeNear="375"/>
+    <!-- ========== Boundary ========== -->
+    <Trail trailData="Assets/Boundary/W8B1-Bound.trl" type="HMP.W8_B1.c2"/>
     
-    <!-- ========================= Greer, the Blightbringer ========================= -->
-    <!-- Boundary -->
-    <Trail trailData="Assets/Boundary/W8B2-Bound.trl" animSpeed="0" alpha="1"                     type="HMP.W8_B2.c1.sc1" texture="Assets/Boundary/RedLine.png" fadeFar="950" fadeNear="850"/>
-    <!-- Aerial Boundary -->
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="0Y/u8dbGH06r0iuvedWLVA==" type="HMP.W8_B2.c1.sc2" rotate="90,0,0"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="+4FxWCvMDU+Kk0Qxz1Fh0Q==" type="HMP.W8_B2.c1.sc2" rotate="90,0,15"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="MDW5dTZ0ZkSI4IKR3gWelw==" type="HMP.W8_B2.c1.sc2" rotate="90,0,30"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="KkSvhmpmK06RVGOiMyo8GA==" type="HMP.W8_B2.c1.sc2" rotate="90,0,45"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="3YcV7fRLfkeuRtYWIlKDxA==" type="HMP.W8_B2.c1.sc2" rotate="90,0,60"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="FWI+/mF2mkKIt81KhXbz+w==" type="HMP.W8_B2.c1.sc2" rotate="90,0,75"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="kaJM5eIsgEycbzeaiH5VxQ==" type="HMP.W8_B2.c1.sc2" rotate="90,0,90"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="zka4ksc42k2Q8fCDFZHMGw==" type="HMP.W8_B2.c1.sc2" rotate="90,0,105"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="s37URjiTxkaY//fKuJDVOw==" type="HMP.W8_B2.c1.sc2" rotate="90,0,120"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="qOatjBS1iUytqAn+scXLFg==" type="HMP.W8_B2.c1.sc2" rotate="90,0,135"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="sRzKhJLRFkygkDTV49lVQw==" type="HMP.W8_B2.c1.sc2" rotate="90,0,150"/>
-    <POI MapID="1564" xpos="375.262" ypos="75.797" zpos="-179.55" GUID="fMKjrqiCj06JHTa1Mt/3Ag==" type="HMP.W8_B2.c1.sc2" rotate="90,0,165"/>
-    <!-- Gree's Spawn Positions -->
-    <POI MapID="1564" xpos="342.359" ypos="77.392" zpos="-139.306" GUID="AaiV76xX5EaprZKnENQDjA==" type="HMP.W8_B2.c2.sc1.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="342.359" ypos="77.392" zpos="-139.306" GUID="nFjAxPB270O03vriIw6jNQ==" type="HMP.W8_B2.c2.sc1.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="342.359" ypos="77.392" zpos="-139.306" GUID="nW88bgZ/0k++AuJJ4H/dWA==" type="HMP.W8_B2.c2.sc1.asc2" iconFile="Assets/General/1.png"/>
-    <POI MapID="1564" xpos="407.373" ypos="77.929" zpos="-157.435" GUID="ugLmKaLLlEOnh//xNPh8qQ==" type="HMP.W8_B2.c2.sc1.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="407.373" ypos="77.929" zpos="-157.435" GUID="Nxwz0OncqUaACSCYJSLxSg==" type="HMP.W8_B2.c2.sc1.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="407.373" ypos="77.929" zpos="-157.435" GUID="cmQWwZ554kSR6gmGZ190kA==" type="HMP.W8_B2.c2.sc1.asc2" iconFile="Assets/General/2.png"/>
-    <!-- Reeg's Spawn Positions -->
-    <POI MapID="1564" xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="XX7GzRLPAkiC/yoy7DeWSQ==" type="HMP.W8_B2.c2.sc2.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="5OLEdALMUEem+2PX0+KgrA==" type="HMP.W8_B2.c2.sc2.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="K+WAg4osBE+ERJKKJsLVcg==" type="HMP.W8_B2.c2.sc2.asc2" iconFile="Assets/General/1.png"/>
-    <POI MapID="1564" xpos="330.634" ypos="77.393" zpos="-205.063" GUID="qB6QPUJ9CUi9Q7Qdc+0iiQ==" type="HMP.W8_B2.c2.sc2.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="330.634" ypos="77.393" zpos="-205.063" GUID="HbAb2FuVGkKvvLu0GhIkRA==" type="HMP.W8_B2.c2.sc2.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="330.634" ypos="77.393" zpos="-205.063" GUID="t9n5Ky6knUimKmwefxeX+w==" type="HMP.W8_B2.c2.sc2.asc2" iconFile="Assets/General/2.png"/>
+    <!-- ============================== Greer, the Blightbringer ============================== -->
+    <!-- ========== Boundaries ========== -->
+    <!-- Ground -->
+    <Trail trailData="Assets/Boundary/W8B2-Bound.trl" type="HMP.W8_B2.c1.sc1"/>
+    <!-- Aerial -->
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="0Y/u8dbGH06r0iuvedWLVA==" type="HMP.W8_B2.c1.sc2" rotate="90,0,0"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="+4FxWCvMDU+Kk0Qxz1Fh0Q==" type="HMP.W8_B2.c1.sc2" rotate="90,0,15"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="MDW5dTZ0ZkSI4IKR3gWelw==" type="HMP.W8_B2.c1.sc2" rotate="90,0,30"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="KkSvhmpmK06RVGOiMyo8GA==" type="HMP.W8_B2.c1.sc2" rotate="90,0,45"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="3YcV7fRLfkeuRtYWIlKDxA==" type="HMP.W8_B2.c1.sc2" rotate="90,0,60"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="FWI+/mF2mkKIt81KhXbz+w==" type="HMP.W8_B2.c1.sc2" rotate="90,0,75"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="kaJM5eIsgEycbzeaiH5VxQ==" type="HMP.W8_B2.c1.sc2" rotate="90,0,90"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="zka4ksc42k2Q8fCDFZHMGw==" type="HMP.W8_B2.c1.sc2" rotate="90,0,105"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="s37URjiTxkaY//fKuJDVOw==" type="HMP.W8_B2.c1.sc2" rotate="90,0,120"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="qOatjBS1iUytqAn+scXLFg==" type="HMP.W8_B2.c1.sc2" rotate="90,0,135"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="sRzKhJLRFkygkDTV49lVQw==" type="HMP.W8_B2.c1.sc2" rotate="90,0,150"/>
+    <POI xpos="375.262" ypos="75.797" zpos="-179.55" GUID="fMKjrqiCj06JHTa1Mt/3Ag==" type="HMP.W8_B2.c1.sc2" rotate="90,0,165"/>
+    <!-- ========== Titanspawn Spawn Positions ========== -->
+    <!-- Gree -->
+    <POI xpos="342.359" ypos="77.392" zpos="-139.306" GUID="AaiV76xX5EaprZKnENQDjA==" type="HMP.W8_B2.c2.sc1.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="342.359" ypos="77.392" zpos="-139.306" GUID="nFjAxPB270O03vriIw6jNQ==" type="HMP.W8_B2.c2.sc1.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="342.359" ypos="77.392" zpos="-139.306" GUID="nW88bgZ/0k++AuJJ4H/dWA==" type="HMP.W8_B2.c2.sc1.asc2" iconFile="Assets/General/1.png"/>
+    <POI xpos="407.373" ypos="77.929" zpos="-157.435" GUID="ugLmKaLLlEOnh//xNPh8qQ==" type="HMP.W8_B2.c2.sc1.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="407.373" ypos="77.929" zpos="-157.435" GUID="Nxwz0OncqUaACSCYJSLxSg==" type="HMP.W8_B2.c2.sc1.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="407.373" ypos="77.929" zpos="-157.435" GUID="cmQWwZ554kSR6gmGZ190kA==" type="HMP.W8_B2.c2.sc1.asc2" iconFile="Assets/General/2.png"/>
+    <!-- Reeg -->
+    <POI xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="XX7GzRLPAkiC/yoy7DeWSQ==" type="HMP.W8_B2.c2.sc2.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="5OLEdALMUEem+2PX0+KgrA==" type="HMP.W8_B2.c2.sc2.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="K+WAg4osBE+ERJKKJsLVcg==" type="HMP.W8_B2.c2.sc2.asc2" iconFile="Assets/General/1.png"/>
+    <POI xpos="334.988" ypos="77.646" zpos="-149.461" GUID="qB6QPUJ9CUi9Q7Qdc+0iiQ==" type="HMP.W8_B2.c2.sc2.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="334.988" ypos="77.646" zpos="-149.461" GUID="HbAb2FuVGkKvvLu0GhIkRA==" type="HMP.W8_B2.c2.sc2.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="334.988" ypos="77.646" zpos="-149.461" GUID="t9n5Ky6knUimKmwefxeX+w==" type="HMP.W8_B2.c2.sc2.asc2" iconFile="Assets/General/2.png"/>
     <!-- ========== Greer CM Spawn Positions ========== -->
     <!-- Gree, the Bringer -->
-    <POI MapID="1564" xpos="342.359" ypos="77.392" zpos="-139.306" GUID="f03gV9xCREi9GRfmwaxKvA==" type="HMP.W8_B2.c3.sc1.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="342.359" ypos="77.392" zpos="-139.306" GUID="P+lmSeBHwEiFiTTsrH8hWQ==" type="HMP.W8_B2.c3.sc1.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="342.359" ypos="77.392" zpos="-139.306" GUID="rSe1JNccOE2orrEooyz+3A==" type="HMP.W8_B2.c3.sc1.asc2" iconFile="Assets/General/1.png"/>
-    <POI MapID="1564" xpos="342.359" ypos="78.992" zpos="-139.306" GUID="UEN6qLgYG0qtJ3tqbTj6og==" type="HMP.W8_B2.c3.sc1.asc3" iconFile="Assets/General/Might.png"/>
-    <POI MapID="1564" xpos="342.359" ypos="80.092" zpos="-139.306" GUID="prLhaukkAESXeQ9dA2wtoA==" type="HMP.W8_B2.c3.sc1.asc3" iconFile="Assets/General/Reso.png"/>
-    <POI MapID="1564" xpos="407.373" ypos="77.929" zpos="-157.435" GUID="R72Vd6QuZ0C5M0Y9W0bxgg==" type="HMP.W8_B2.c3.sc1.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="407.373" ypos="77.929" zpos="-157.435" GUID="0EHWZ5ikyU6d9ifCo70L7Q==" type="HMP.W8_B2.c3.sc1.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="407.373" ypos="77.929" zpos="-157.435" GUID="LOxZlIP29U+JPeLP0lkI5g==" type="HMP.W8_B2.c3.sc1.asc2" iconFile="Assets/General/2.png"/>
-    <POI MapID="1564" xpos="407.373" ypos="79.429" zpos="-157.435" GUID="SrKDM1mhtUmQehVh/a9aXw==" type="HMP.W8_B2.c3.sc1.asc3" iconFile="Assets/General/Might.png"/>
-    <POI MapID="1564" xpos="407.373" ypos="80.529" zpos="-157.435" GUID="CkNkMyrIGU+g9oCnkmDzsg==" type="HMP.W8_B2.c3.sc1.asc3" iconFile="Assets/General/Reso.png"/>
+    <POI xpos="342.359" ypos="77.392" zpos="-139.306" GUID="f03gV9xCREi9GRfmwaxKvA==" type="HMP.W8_B2.c3.sc1.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="342.359" ypos="77.392" zpos="-139.306" GUID="P+lmSeBHwEiFiTTsrH8hWQ==" type="HMP.W8_B2.c3.sc1.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="342.359" ypos="77.392" zpos="-139.306" GUID="rSe1JNccOE2orrEooyz+3A==" type="HMP.W8_B2.c3.sc1.asc2" iconFile="Assets/General/1.png"/>
+    <POI xpos="342.359" ypos="78.992" zpos="-139.306" GUID="UEN6qLgYG0qtJ3tqbTj6og==" type="HMP.W8_B2.c3.sc1.asc3" iconFile="Assets/General/Might.png"/>
+    <POI xpos="342.359" ypos="80.092" zpos="-139.306" GUID="prLhaukkAESXeQ9dA2wtoA==" type="HMP.W8_B2.c3.sc1.asc3" iconFile="Assets/General/Reso.png"/>
+    <POI xpos="407.373" ypos="77.929" zpos="-157.435" GUID="R72Vd6QuZ0C5M0Y9W0bxgg==" type="HMP.W8_B2.c3.sc1.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="407.373" ypos="77.929" zpos="-157.435" GUID="0EHWZ5ikyU6d9ifCo70L7Q==" type="HMP.W8_B2.c3.sc1.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="407.373" ypos="77.929" zpos="-157.435" GUID="LOxZlIP29U+JPeLP0lkI5g==" type="HMP.W8_B2.c3.sc1.asc2" iconFile="Assets/General/2.png"/>
+    <POI xpos="407.373" ypos="79.429" zpos="-157.435" GUID="SrKDM1mhtUmQehVh/a9aXw==" type="HMP.W8_B2.c3.sc1.asc3" iconFile="Assets/General/Might.png"/>
+    <POI xpos="407.373" ypos="80.529" zpos="-157.435" GUID="CkNkMyrIGU+g9oCnkmDzsg==" type="HMP.W8_B2.c3.sc1.asc3" iconFile="Assets/General/Reso.png"/>
     <!-- Reeg, the Blighter -->
-    <POI MapID="1564" xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="wObrX9jxCEmUUT4l9bxaPw==" type="HMP.W8_B2.c3.sc2.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="EPEleXT2EEOQcvn8ZCvhNw==" type="HMP.W8_B2.c3.sc2.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="iPMSSOpL00mtZkthlmCqNQ==" type="HMP.W8_B2.c3.sc2.asc2" iconFile="Assets/General/1.png"/>
-    <POI MapID="1564" xpos="383.232" ypos="78.98"  zpos="-238.062" GUID="dupPSbNBS0um8IcKcAn/Ew==" type="HMP.W8_B2.c3.sc2.asc3" iconFile="Assets/General/Might.png"/>
-    <POI MapID="1564" xpos="383.232" ypos="80.08"  zpos="-238.062" GUID="x7XPouH/S0mIZMN3Cd/oHA==" type="HMP.W8_B2.c3.sc2.asc3" iconFile="Assets/General/Prot.png"/>
-    <POI MapID="1564" xpos="334.988" ypos="77.646" zpos="-149.461" GUID="E5vouuOk8E+O3gQ2x4omyA==" type="HMP.W8_B2.c3.sc2.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="334.988" ypos="77.646" zpos="-149.461" GUID="lSK4n0xU2U+ExDs72+7bSQ==" type="HMP.W8_B2.c3.sc2.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="334.988" ypos="77.646" zpos="-149.461" GUID="t1JeoQCyoEGkSWIglNXhxQ==" type="HMP.W8_B2.c3.sc2.asc2" iconFile="Assets/General/2.png"/>
-    <POI MapID="1564" xpos="334.988" ypos="79.146" zpos="-149.461" GUID="rnTcSGBZUUWiZvzMxo3kkg==" type="HMP.W8_B2.c3.sc2.asc3" iconFile="Assets/General/Might.png"/>
-    <POI MapID="1564" xpos="334.988" ypos="80.246" zpos="-149.461" GUID="fEEd3XnJxk2PgK4gQyeqLw==" type="HMP.W8_B2.c3.sc2.asc3" iconFile="Assets/General/Prot.png"/>
+    <POI xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="wObrX9jxCEmUUT4l9bxaPw==" type="HMP.W8_B2.c3.sc2.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="EPEleXT2EEOQcvn8ZCvhNw==" type="HMP.W8_B2.c3.sc2.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="383.232" ypos="77.48"  zpos="-238.062" GUID="iPMSSOpL00mtZkthlmCqNQ==" type="HMP.W8_B2.c3.sc2.asc2" iconFile="Assets/General/1.png"/>
+    <POI xpos="383.232" ypos="78.98"  zpos="-238.062" GUID="dupPSbNBS0um8IcKcAn/Ew==" type="HMP.W8_B2.c3.sc2.asc3" iconFile="Assets/General/Might.png"/>
+    <POI xpos="383.232" ypos="80.08"  zpos="-238.062" GUID="x7XPouH/S0mIZMN3Cd/oHA==" type="HMP.W8_B2.c3.sc2.asc3" iconFile="Assets/General/Prot.png"/>
+    <POI xpos="334.988" ypos="77.646" zpos="-149.461" GUID="E5vouuOk8E+O3gQ2x4omyA==" type="HMP.W8_B2.c3.sc2.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="334.988" ypos="77.646" zpos="-149.461" GUID="lSK4n0xU2U+ExDs72+7bSQ==" type="HMP.W8_B2.c3.sc2.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="334.988" ypos="77.646" zpos="-149.461" GUID="t1JeoQCyoEGkSWIglNXhxQ==" type="HMP.W8_B2.c3.sc2.asc2" iconFile="Assets/General/2.png"/>
+    <POI xpos="334.988" ypos="79.146" zpos="-149.461" GUID="rnTcSGBZUUWiZvzMxo3kkg==" type="HMP.W8_B2.c3.sc2.asc3" iconFile="Assets/General/Might.png"/>
+    <POI xpos="334.988" ypos="80.246" zpos="-149.461" GUID="fEEd3XnJxk2PgK4gQyeqLw==" type="HMP.W8_B2.c3.sc2.asc3" iconFile="Assets/General/Prot.png"/>
     <!-- Ereg, the Enabler -->
-    <POI MapID="1564" xpos="422.158" ypos="77.361" zpos="-164.097" GUID="E+N7TesFa0qzpZWBpp9ynw==" type="HMP.W8_B2.c3.sc3.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="422.158" ypos="77.361" zpos="-164.097" GUID="6ZSBXfo7VE6JyVBq6X/wqg==" type="HMP.W8_B2.c3.sc3.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="422.158" ypos="77.361" zpos="-164.097" GUID="DpyO2OcW5EiS1qxCAAoc0Q==" type="HMP.W8_B2.c3.sc3.asc2" iconFile="Assets/General/1.png"/>
-    <POI MapID="1564" xpos="422.158" ypos="78.961" zpos="-164.097" GUID="dFmipKg4cUu5CvRsw7i5Jg==" type="HMP.W8_B2.c3.sc3.asc3" iconFile="Assets/General/Prot.png"/>
-    <POI MapID="1564" xpos="422.158" ypos="80.061" zpos="-164.097" GUID="b4CFBxMHU0CWBHjkZ4PlAw==" type="HMP.W8_B2.c3.sc3.asc3" iconFile="Assets/General/Reso.png"/>
-    <POI MapID="1564" xpos="330.634" ypos="77.393" zpos="-205.063" GUID="EQtfnQ3EsE2GVJivCfWNAg==" type="HMP.W8_B2.c3.sc3.asc1" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="330.634" ypos="77.393" zpos="-205.063" GUID="TzpcwdnVkkCxh863pyqIow==" type="HMP.W8_B2.c3.sc3.asc1" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="330.634" ypos="77.393" zpos="-205.063" GUID="91SMNLCrcUKF1YeJY6t6Cg==" type="HMP.W8_B2.c3.sc3.asc2" iconFile="Assets/General/2.png"/>
-    <POI MapID="1564" xpos="330.634" ypos="78.943" zpos="-205.063" GUID="Ds8L2KVcTECU0foEvzhJeQ==" type="HMP.W8_B2.c3.sc3.asc3" iconFile="Assets/General/Prot.png"/>
-    <POI MapID="1564" xpos="330.634" ypos="80.043" zpos="-205.063" GUID="TqOyn//+9EqmeuSc8mVfZQ==" type="HMP.W8_B2.c3.sc3.asc3" iconFile="Assets/General/Reso.png"/>
-    <!-- Proto-Greerlings -->
-    <POI MapID="1564" xpos="366.913" ypos="77.393" zpos="-211.665" GUID="lrvRsZsIBE+ZzjiNbfgCng==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="388.503" ypos="77.393" zpos="-214.449" GUID="e6ylr6v2PU2MYQOUA763eA==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="346.075" ypos="77.783" zpos="-162.941" GUID="HgqmqXSzH0eQAXluMYHLxA==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="392.287" ypos="77.581" zpos="-141.487" GUID="n6xVg1oWxUq6p3CogoW1yA==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="409.775" ypos="78.278" zpos="-147.729" GUID="QcXflYpXREuHbYLZKoE+Fg==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="422.757" ypos="77.341" zpos="-162.941" GUID="CyF660xubE+30jiBRKh7UQ==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="342.849" ypos="77.393" zpos="-182.097" GUID="creQAiay6EqO2D8mXLmeJA==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="403.89"  ypos="77.758" zpos="-210.917" GUID="Bw5QWOd11kCKud7kmG6j1A==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="376.326" ypos="77.715" zpos="-143.251" GUID="JcJxK3JhIk+PPMsnHfZ4mQ==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="358.094" ypos="76.9"   zpos="-148.799" GUID="Zomv/NEVZUqEvB5LYuf2Qg==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="418.305" ypos="77.487" zpos="-199.202" GUID="OwKiFrWd70+A7V2zEL8LvQ==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="424.055" ypos="77.393" zpos="-181.916" GUID="yq9fKX1IaEa5G6TAvIH4Rw==" type="HMP.W8_B2.c3.sc4"      iconFile="Assets/General/dot.png"/>
+    <POI xpos="422.158" ypos="77.361" zpos="-164.097" GUID="E+N7TesFa0qzpZWBpp9ynw==" type="HMP.W8_B2.c3.sc3.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="422.158" ypos="77.361" zpos="-164.097" GUID="6ZSBXfo7VE6JyVBq6X/wqg==" type="HMP.W8_B2.c3.sc3.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="422.158" ypos="77.361" zpos="-164.097" GUID="DpyO2OcW5EiS1qxCAAoc0Q==" type="HMP.W8_B2.c3.sc3.asc2" iconFile="Assets/General/1.png"/>
+    <POI xpos="422.158" ypos="78.961" zpos="-164.097" GUID="dFmipKg4cUu5CvRsw7i5Jg==" type="HMP.W8_B2.c3.sc3.asc3" iconFile="Assets/General/Prot.png"/>
+    <POI xpos="422.158" ypos="80.061" zpos="-164.097" GUID="b4CFBxMHU0CWBHjkZ4PlAw==" type="HMP.W8_B2.c3.sc3.asc3" iconFile="Assets/General/Reso.png"/>
+    <POI xpos="330.634" ypos="77.393" zpos="-205.063" GUID="EQtfnQ3EsE2GVJivCfWNAg==" type="HMP.W8_B2.c3.sc3.asc1" iconFile="Assets/General/dot.png"/>
+    <POI xpos="330.634" ypos="77.393" zpos="-205.063" GUID="TzpcwdnVkkCxh863pyqIow==" type="HMP.W8_B2.c3.sc3.asc1" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="330.634" ypos="77.393" zpos="-205.063" GUID="91SMNLCrcUKF1YeJY6t6Cg==" type="HMP.W8_B2.c3.sc3.asc2" iconFile="Assets/General/2.png"/>
+    <POI xpos="330.634" ypos="78.943" zpos="-205.063" GUID="Ds8L2KVcTECU0foEvzhJeQ==" type="HMP.W8_B2.c3.sc3.asc3" iconFile="Assets/General/Prot.png"/>
+    <POI xpos="330.634" ypos="80.043" zpos="-205.063" GUID="TqOyn//+9EqmeuSc8mVfZQ==" type="HMP.W8_B2.c3.sc3.asc3" iconFile="Assets/General/Reso.png"/>
+    <!-- Proto-Greerlings Potential Spawn Locations -->
+    <POI xpos="366.913" ypos="77.393" zpos="-211.665" GUID="lrvRsZsIBE+ZzjiNbfgCng==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="388.503" ypos="77.393" zpos="-214.449" GUID="e6ylr6v2PU2MYQOUA763eA==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="346.075" ypos="77.783" zpos="-162.941" GUID="HgqmqXSzH0eQAXluMYHLxA==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="392.287" ypos="77.581" zpos="-141.487" GUID="n6xVg1oWxUq6p3CogoW1yA==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="409.775" ypos="78.278" zpos="-147.729" GUID="QcXflYpXREuHbYLZKoE+Fg==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="422.757" ypos="77.341" zpos="-162.941" GUID="CyF660xubE+30jiBRKh7UQ==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="342.849" ypos="77.393" zpos="-182.097" GUID="creQAiay6EqO2D8mXLmeJA==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="403.89"  ypos="77.758" zpos="-210.917" GUID="Bw5QWOd11kCKud7kmG6j1A==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="376.326" ypos="77.715" zpos="-143.251" GUID="JcJxK3JhIk+PPMsnHfZ4mQ==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="358.094" ypos="76.9"   zpos="-148.799" GUID="Zomv/NEVZUqEvB5LYuf2Qg==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="418.305" ypos="77.487" zpos="-199.202" GUID="OwKiFrWd70+A7V2zEL8LvQ==" type="HMP.W8_B2.c3.sc4"/>
+    <POI xpos="424.055" ypos="77.393" zpos="-181.916" GUID="yq9fKX1IaEa5G6TAvIH4Rw==" type="HMP.W8_B2.c3.sc4"/>
     
-    <!-- ========================= Ura, the Steamshrieker ========================= -->
-    <!-- Challenge Mode | Toxic Geyser Spawn Positions -->
+    <!-- ============================== Ura, the Steamshrieker ============================== -->
+    <!-- ========== Toxic Geyser Spawn Positions & Other Info ========== -->
     <!-- Phase 1 -->
-    <POI MapID="1564" xpos="196.737" ypos="269.771" zpos="247.251" GUID="on7lPQGWxEyQBNrWgHKazg==" type="HMP.W8_B3.c1.sc1.num1"  iconFile="Assets/Numbers/1.png"/>
-    <POI MapID="1564" xpos="181.636" ypos="269.771" zpos="276.954" GUID="Kz6Vj8ngOEWDmuX+DzuLgA==" type="HMP.W8_B3.c1.sc1.num2"  iconFile="Assets/Numbers/2.png"/>
-    <POI MapID="1564" xpos="193.88"  ypos="269.771" zpos="219.206" GUID="9IdfFb62lUScvXjaio8J4A==" type="HMP.W8_B3.c1.sc1.num3"  iconFile="Assets/Numbers/3.png"/>
-    <POI MapID="1564" xpos="183.058" ypos="269.771" zpos="235.223" GUID="uUZIRVHl9Uuzmmdr6B9tIQ==" type="HMP.W8_B3.c1.sc1.num4"  iconFile="Assets/Numbers/4.png"/>
-    <POI MapID="1564" xpos="165.246" ypos="269.771" zpos="253.157" GUID="PF4APWBMi0qN6W2dUWahZg==" type="HMP.W8_B3.c1.sc1.num5"  iconFile="Assets/Numbers/5.png"/>
-    <POI MapID="1564" xpos="158.04"  ypos="269.771" zpos="280.916" GUID="DwpUQzfAfU6EqtaeI+vdUQ==" type="HMP.W8_B3.c1.sc1.num6"  iconFile="Assets/Numbers/6.png"/>
-    <POI MapID="1564" xpos="178.848" ypos="269.771" zpos="202.34"  GUID="ZKAacWLKb0usGewnEAUV/A==" type="HMP.W8_B3.c1.sc1.num7"  iconFile="Assets/Numbers/7.png"/>
-    <POI MapID="1564" xpos="161.719" ypos="269.771" zpos="228.768" GUID="23Z/C0F1D0SFVu75l35b5Q==" type="HMP.W8_B3.c1.sc1.num8"  iconFile="Assets/Numbers/8.png"/>
-    <POI MapID="1564" xpos="145.962" ypos="269.771" zpos="259.4"   GUID="rXx+mNb/l0W2gbEq7RFfBA==" type="HMP.W8_B3.c1.sc1.num9"  iconFile="Assets/Numbers/9.png"/>
-    <POI MapID="1564" xpos="162.642" ypos="269.771" zpos="200.384" GUID="7J8Gfm+lEEyprHJNJudDTg==" type="HMP.W8_B3.c1.sc1.num10" iconFile="Assets/Numbers/10.png"/>
-    <POI MapID="1564" xpos="145.578" ypos="269.771" zpos="228.939" GUID="1wIffqi3PUe9UYI6AmVfCw==" type="HMP.W8_B3.c1.sc1.num11" iconFile="Assets/Numbers/11.png"/>
-    <POI MapID="1564" xpos="122.406" ypos="269.771" zpos="249.628" GUID="n8KiwIMOl0aWriaHIUMdEg==" type="HMP.W8_B3.c1.sc1.num12" iconFile="Assets/Numbers/12.png"/>
-    <POI MapID="1564" xpos="136.756" ypos="269.771" zpos="199.693" GUID="Ba6djDvPZkS+yTUpeGMmGw==" type="HMP.W8_B3.c1.sc1.num13" iconFile="Assets/Numbers/13.png"/>
-    <POI MapID="1564" xpos="109.508" ypos="269.771" zpos="218.631" GUID="ccmtaRWxrkSV2p+mG87c1w==" type="HMP.W8_B3.c1.sc1.num14" iconFile="Assets/Numbers/14.png"/>
+    <POI xpos="196.737" ypos="269.771" zpos="247.251" GUID="on7lPQGWxEyQBNrWgHKazg==" type="HMP.W8_B3.c1.sc1.num1"  iconFile="Assets/Numbers/1.png"/>
+    <POI xpos="181.636" ypos="269.771" zpos="276.954" GUID="Kz6Vj8ngOEWDmuX+DzuLgA==" type="HMP.W8_B3.c1.sc1.num2"  iconFile="Assets/Numbers/2.png"/>
+    <POI xpos="193.88"  ypos="269.771" zpos="219.206" GUID="9IdfFb62lUScvXjaio8J4A==" type="HMP.W8_B3.c1.sc1.num3"  iconFile="Assets/Numbers/3.png"/>
+    <POI xpos="183.058" ypos="269.771" zpos="235.223" GUID="uUZIRVHl9Uuzmmdr6B9tIQ==" type="HMP.W8_B3.c1.sc1.num4"  iconFile="Assets/Numbers/4.png"/>
+    <POI xpos="165.246" ypos="269.771" zpos="253.157" GUID="PF4APWBMi0qN6W2dUWahZg==" type="HMP.W8_B3.c1.sc1.num5"  iconFile="Assets/Numbers/5.png"/>
+    <POI xpos="158.04"  ypos="269.771" zpos="280.916" GUID="DwpUQzfAfU6EqtaeI+vdUQ==" type="HMP.W8_B3.c1.sc1.num6"  iconFile="Assets/Numbers/6.png"/>
+    <POI xpos="178.848" ypos="269.771" zpos="202.34"  GUID="ZKAacWLKb0usGewnEAUV/A==" type="HMP.W8_B3.c1.sc1.num7"  iconFile="Assets/Numbers/7.png"/>
+    <POI xpos="161.719" ypos="269.771" zpos="228.768" GUID="23Z/C0F1D0SFVu75l35b5Q==" type="HMP.W8_B3.c1.sc1.num8"  iconFile="Assets/Numbers/8.png"/>
+    <POI xpos="145.962" ypos="269.771" zpos="259.4"   GUID="rXx+mNb/l0W2gbEq7RFfBA==" type="HMP.W8_B3.c1.sc1.num9"  iconFile="Assets/Numbers/9.png"/>
+    <POI xpos="162.642" ypos="269.771" zpos="200.384" GUID="7J8Gfm+lEEyprHJNJudDTg==" type="HMP.W8_B3.c1.sc1.num10" iconFile="Assets/Numbers/10.png"/>
+    <POI xpos="145.578" ypos="269.771" zpos="228.939" GUID="1wIffqi3PUe9UYI6AmVfCw==" type="HMP.W8_B3.c1.sc1.num11" iconFile="Assets/Numbers/11.png"/>
+    <POI xpos="122.406" ypos="269.771" zpos="249.628" GUID="n8KiwIMOl0aWriaHIUMdEg==" type="HMP.W8_B3.c1.sc1.num12" iconFile="Assets/Numbers/12.png"/>
+    <POI xpos="136.756" ypos="269.771" zpos="199.693" GUID="Ba6djDvPZkS+yTUpeGMmGw==" type="HMP.W8_B3.c1.sc1.num13" iconFile="Assets/Numbers/13.png"/>
+    <POI xpos="109.508" ypos="269.771" zpos="218.631" GUID="ccmtaRWxrkSV2p+mG87c1w==" type="HMP.W8_B3.c1.sc1.num14" iconFile="Assets/Numbers/14.png"/>
     <!-- Phase 2 -->
-    <POI MapID="1564" xpos="161.719" ypos="269.771" zpos="228.768" GUID="+K3zSrHmPkmfoUGFxBubew==" type="HMP.W8_B3.c1.sc2.num1"  iconFile="Assets/Numbers/1.png"/>
-    <POI MapID="1564" xpos="145.962" ypos="269.771" zpos="259.4"   GUID="EAfrA7IyM0eltcSn9Hxi8w==" type="HMP.W8_B3.c1.sc2.num2"  iconFile="Assets/Numbers/2.png"/>
-    <POI MapID="1564" xpos="162.642" ypos="269.771" zpos="200.384" GUID="QRdOirY8GkGrl/KMyHbRsA==" type="HMP.W8_B3.c1.sc2.num3"  iconFile="Assets/Numbers/3.png"/>
-    <POI MapID="1564" xpos="145.578" ypos="269.771" zpos="228.939" GUID="EJ1u39nDZk6HOtsLczYiCg==" type="HMP.W8_B3.c1.sc2.num4"  iconFile="Assets/Numbers/4.png"/>
-    <POI MapID="1564" xpos="122.406" ypos="269.771" zpos="249.628" GUID="p2m4vjfqBUeebFrnbJ8spA==" type="HMP.W8_B3.c1.sc2.num5"  iconFile="Assets/Numbers/5.png"/>
-    <POI MapID="1564" xpos="136.756" ypos="269.771" zpos="199.693" GUID="ZpAtf9ufnk6vQ+LZoEGZZA==" type="HMP.W8_B3.c1.sc2.num6"  iconFile="Assets/Numbers/6.png"/>
-    <POI MapID="1564" xpos="109.508" ypos="269.771" zpos="218.631" GUID="tGNlUNNoPUOk6lZZt6R4Xw==" type="HMP.W8_B3.c1.sc2.num7"  iconFile="Assets/Numbers/7.png"/>
-    <POI MapID="1564" xpos="196.737" ypos="269.771" zpos="247.251" GUID="QgCqm0Su4kapdkYsjug2jQ==" type="HMP.W8_B3.c1.sc2.num8"  iconFile="Assets/Numbers/8.png"/>
-    <POI MapID="1564" xpos="181.636" ypos="269.771" zpos="276.954" GUID="yPJaQM868kiTToKMcAxNKA==" type="HMP.W8_B3.c1.sc2.num9"  iconFile="Assets/Numbers/9.png"/>
-    <POI MapID="1564" xpos="193.88"  ypos="269.771" zpos="219.206" GUID="kgXy5x7/tEKHl933QHbGUg==" type="HMP.W8_B3.c1.sc2.num10" iconFile="Assets/Numbers/10.png"/>
-    <POI MapID="1564" xpos="183.058" ypos="269.771" zpos="235.223" GUID="eJey6TlVd062eZ2jr6eiaQ==" type="HMP.W8_B3.c1.sc2.num11" iconFile="Assets/Numbers/11.png"/>
-    <POI MapID="1564" xpos="165.246" ypos="269.771" zpos="253.157" GUID="Tek2kkkKmE+tp+TKCGwmcQ==" type="HMP.W8_B3.c1.sc2.num12" iconFile="Assets/Numbers/12.png"/>
-    <POI MapID="1564" xpos="158.04"  ypos="269.771" zpos="280.916" GUID="h8XiWqqt+kiH+AJZvxSeRg==" type="HMP.W8_B3.c1.sc2.num13" iconFile="Assets/Numbers/13.png"/>
-    <POI MapID="1564" xpos="178.848" ypos="269.771" zpos="202.34"  GUID="LYySj7C+O0yWhtDqaoQJIg==" type="HMP.W8_B3.c1.sc2.num14" iconFile="Assets/Numbers/14.png"/>
+    <POI xpos="161.719" ypos="269.771" zpos="228.768" GUID="+K3zSrHmPkmfoUGFxBubew==" type="HMP.W8_B3.c1.sc2.num1"  iconFile="Assets/Numbers/1.png"/>
+    <POI xpos="145.962" ypos="269.771" zpos="259.4"   GUID="EAfrA7IyM0eltcSn9Hxi8w==" type="HMP.W8_B3.c1.sc2.num2"  iconFile="Assets/Numbers/2.png"/>
+    <POI xpos="162.642" ypos="269.771" zpos="200.384" GUID="QRdOirY8GkGrl/KMyHbRsA==" type="HMP.W8_B3.c1.sc2.num3"  iconFile="Assets/Numbers/3.png"/>
+    <POI xpos="145.578" ypos="269.771" zpos="228.939" GUID="EJ1u39nDZk6HOtsLczYiCg==" type="HMP.W8_B3.c1.sc2.num4"  iconFile="Assets/Numbers/4.png"/>
+    <POI xpos="122.406" ypos="269.771" zpos="249.628" GUID="p2m4vjfqBUeebFrnbJ8spA==" type="HMP.W8_B3.c1.sc2.num5"  iconFile="Assets/Numbers/5.png"/>
+    <POI xpos="136.756" ypos="269.771" zpos="199.693" GUID="ZpAtf9ufnk6vQ+LZoEGZZA==" type="HMP.W8_B3.c1.sc2.num6"  iconFile="Assets/Numbers/6.png"/>
+    <POI xpos="109.508" ypos="269.771" zpos="218.631" GUID="tGNlUNNoPUOk6lZZt6R4Xw==" type="HMP.W8_B3.c1.sc2.num7"  iconFile="Assets/Numbers/7.png"/>
+    <POI xpos="196.737" ypos="269.771" zpos="247.251" GUID="QgCqm0Su4kapdkYsjug2jQ==" type="HMP.W8_B3.c1.sc2.num8"  iconFile="Assets/Numbers/8.png"/>
+    <POI xpos="181.636" ypos="269.771" zpos="276.954" GUID="yPJaQM868kiTToKMcAxNKA==" type="HMP.W8_B3.c1.sc2.num9"  iconFile="Assets/Numbers/9.png"/>
+    <POI xpos="193.88"  ypos="269.771" zpos="219.206" GUID="kgXy5x7/tEKHl933QHbGUg==" type="HMP.W8_B3.c1.sc2.num10" iconFile="Assets/Numbers/10.png"/>
+    <POI xpos="183.058" ypos="269.771" zpos="235.223" GUID="eJey6TlVd062eZ2jr6eiaQ==" type="HMP.W8_B3.c1.sc2.num11" iconFile="Assets/Numbers/11.png"/>
+    <POI xpos="165.246" ypos="269.771" zpos="253.157" GUID="Tek2kkkKmE+tp+TKCGwmcQ==" type="HMP.W8_B3.c1.sc2.num12" iconFile="Assets/Numbers/12.png"/>
+    <POI xpos="158.04"  ypos="269.771" zpos="280.916" GUID="h8XiWqqt+kiH+AJZvxSeRg==" type="HMP.W8_B3.c1.sc2.num13" iconFile="Assets/Numbers/13.png"/>
+    <POI xpos="178.848" ypos="269.771" zpos="202.34"  GUID="LYySj7C+O0yWhtDqaoQJIg==" type="HMP.W8_B3.c1.sc2.num14" iconFile="Assets/Numbers/14.png"/>
     <!-- Phase 3 -->
-    <POI MapID="1564" xpos="178.848" ypos="269.771" zpos="202.34"  GUID="H0Rext2aaEuS7qB6MSSI0g==" type="HMP.W8_B3.c1.sc3.num1"  iconFile="Assets/Numbers/1.png"/>
-    <POI MapID="1564" xpos="161.719" ypos="269.771" zpos="228.768" GUID="5IoMPqb++0eY3MXh8rzBVA==" type="HMP.W8_B3.c1.sc3.num2"  iconFile="Assets/Numbers/2.png"/>
-    <POI MapID="1564" xpos="145.962" ypos="269.771" zpos="259.4"   GUID="h+87WHbovEeIs0+m2bqX9g==" type="HMP.W8_B3.c1.sc3.num3"  iconFile="Assets/Numbers/3.png"/>
-    <POI MapID="1564" xpos="162.642" ypos="269.771" zpos="200.384" GUID="sKbHm43UTEeDmXxPR6gQ0g==" type="HMP.W8_B3.c1.sc3.num4"  iconFile="Assets/Numbers/4.png"/>
-    <POI MapID="1564" xpos="145.578" ypos="269.771" zpos="228.939" GUID="N3LUUgtLzEafEfo5S1rfAg==" type="HMP.W8_B3.c1.sc3.num5"  iconFile="Assets/Numbers/5.png"/>
-    <POI MapID="1564" xpos="122.406" ypos="269.771" zpos="249.628" GUID="9xEQ5ls9dE2zdV8ysLyAkQ==" type="HMP.W8_B3.c1.sc3.num6"  iconFile="Assets/Numbers/6.png"/>
-    <POI MapID="1564" xpos="136.756" ypos="269.771" zpos="199.693" GUID="Lq0hnFCZmUuwGh/blpIoRw==" type="HMP.W8_B3.c1.sc3.num7"  iconFile="Assets/Numbers/7.png"/>
-    <POI MapID="1564" xpos="109.508" ypos="269.771" zpos="218.631" GUID="LfiLezvYyUmPKe9GutbGLQ==" type="HMP.W8_B3.c1.sc3.num8"  iconFile="Assets/Numbers/8.png"/>
-    <POI MapID="1564" xpos="196.737" ypos="269.771" zpos="247.251" GUID="5sYAtQYImkuvXFpo0yrjnQ==" type="HMP.W8_B3.c1.sc3.num9"  iconFile="Assets/Numbers/9.png"/>
-    <POI MapID="1564" xpos="181.636" ypos="269.771" zpos="276.954" GUID="mBVpGoap8ku7ZTZUcEfptQ==" type="HMP.W8_B3.c1.sc3.num10" iconFile="Assets/Numbers/10.png"/>
-    <POI MapID="1564" xpos="193.88"  ypos="269.771" zpos="219.206" GUID="O9HYmgvk8EyDAJFdDX7BvQ==" type="HMP.W8_B3.c1.sc3.num11" iconFile="Assets/Numbers/11.png"/>
-    <POI MapID="1564" xpos="183.058" ypos="269.771" zpos="235.223" GUID="vcKSMrDVwUyES/gNSCGkFA==" type="HMP.W8_B3.c1.sc3.num12" iconFile="Assets/Numbers/12.png"/>
-    <POI MapID="1564" xpos="165.246" ypos="269.771" zpos="253.157" GUID="WksKT/MnJEalYtSI095jew==" type="HMP.W8_B3.c1.sc3.num13" iconFile="Assets/Numbers/13.png"/>
-    <POI MapID="1564" xpos="158.04"  ypos="269.771" zpos="280.916" GUID="aWKh9Em0q02835qgQ/QVRA==" type="HMP.W8_B3.c1.sc3.num14" iconFile="Assets/Numbers/14.png"/>
+    <POI xpos="178.848" ypos="269.771" zpos="202.34"  GUID="H0Rext2aaEuS7qB6MSSI0g==" type="HMP.W8_B3.c1.sc3.num1"  iconFile="Assets/Numbers/1.png"/>
+    <POI xpos="161.719" ypos="269.771" zpos="228.768" GUID="5IoMPqb++0eY3MXh8rzBVA==" type="HMP.W8_B3.c1.sc3.num2"  iconFile="Assets/Numbers/2.png"/>
+    <POI xpos="145.962" ypos="269.771" zpos="259.4"   GUID="h+87WHbovEeIs0+m2bqX9g==" type="HMP.W8_B3.c1.sc3.num3"  iconFile="Assets/Numbers/3.png"/>
+    <POI xpos="162.642" ypos="269.771" zpos="200.384" GUID="sKbHm43UTEeDmXxPR6gQ0g==" type="HMP.W8_B3.c1.sc3.num4"  iconFile="Assets/Numbers/4.png"/>
+    <POI xpos="145.578" ypos="269.771" zpos="228.939" GUID="N3LUUgtLzEafEfo5S1rfAg==" type="HMP.W8_B3.c1.sc3.num5"  iconFile="Assets/Numbers/5.png"/>
+    <POI xpos="122.406" ypos="269.771" zpos="249.628" GUID="9xEQ5ls9dE2zdV8ysLyAkQ==" type="HMP.W8_B3.c1.sc3.num6"  iconFile="Assets/Numbers/6.png"/>
+    <POI xpos="136.756" ypos="269.771" zpos="199.693" GUID="Lq0hnFCZmUuwGh/blpIoRw==" type="HMP.W8_B3.c1.sc3.num7"  iconFile="Assets/Numbers/7.png"/>
+    <POI xpos="109.508" ypos="269.771" zpos="218.631" GUID="LfiLezvYyUmPKe9GutbGLQ==" type="HMP.W8_B3.c1.sc3.num8"  iconFile="Assets/Numbers/8.png"/>
+    <POI xpos="196.737" ypos="269.771" zpos="247.251" GUID="5sYAtQYImkuvXFpo0yrjnQ==" type="HMP.W8_B3.c1.sc3.num9"  iconFile="Assets/Numbers/9.png"/>
+    <POI xpos="181.636" ypos="269.771" zpos="276.954" GUID="mBVpGoap8ku7ZTZUcEfptQ==" type="HMP.W8_B3.c1.sc3.num10" iconFile="Assets/Numbers/10.png"/>
+    <POI xpos="193.88"  ypos="269.771" zpos="219.206" GUID="O9HYmgvk8EyDAJFdDX7BvQ==" type="HMP.W8_B3.c1.sc3.num11" iconFile="Assets/Numbers/11.png"/>
+    <POI xpos="183.058" ypos="269.771" zpos="235.223" GUID="vcKSMrDVwUyES/gNSCGkFA==" type="HMP.W8_B3.c1.sc3.num12" iconFile="Assets/Numbers/12.png"/>
+    <POI xpos="165.246" ypos="269.771" zpos="253.157" GUID="WksKT/MnJEalYtSI095jew==" type="HMP.W8_B3.c1.sc3.num13" iconFile="Assets/Numbers/13.png"/>
+    <POI xpos="158.04"  ypos="269.771" zpos="280.916" GUID="aWKh9Em0q02835qgQ/QVRA==" type="HMP.W8_B3.c1.sc3.num14" iconFile="Assets/Numbers/14.png"/>
     <!-- Visual Aide -->
-    <Trail trailData="Assets/Raids/W8B3_TG_VisualAide.trl" alpha="0.75" animSpeed="0"              type="HMP.W8_B3.c1.sc4" texture="Assets/Boundary/Redline.png" trailScale="3" fadeFar="5000" fadeNear="4850"/>
+    <Trail trailData="Assets/Raids/W8B3_TG_VisualAide.trl" type="HMP.W8_B3.c1.sc4"/>
     <!-- SAK Usage Zone -->
-    <POI MapID="1564" xpos="196.737" ypos="269.771" zpos="247.251" GUID="Kyyk3nfYBUKhWaAMWW7ufw==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="181.636" ypos="269.771" zpos="276.954" GUID="a/lOORXFqU6UiAxIbbMMNw==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="193.88"  ypos="269.771" zpos="219.206" GUID="N3mcbJDghEa6yoHQh6ZBUQ==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="183.058" ypos="269.771" zpos="235.223" GUID="iG7gaBnpsk+gvvkyNv2j6g==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="165.246" ypos="269.771" zpos="253.157" GUID="cOXjTwTCKESsNJ/kXvHzbA==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="158.04"  ypos="269.771" zpos="280.916" GUID="02yYAJi23EWX3PBMH9Pn0A==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="178.848" ypos="269.771" zpos="202.34"  GUID="9eRtD5Qs/0+7emcPApO4bg==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="161.719" ypos="269.771" zpos="228.768" GUID="zPKxpzo5ZUSxKErpyfKVug==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="145.962" ypos="269.771" zpos="259.4"   GUID="SMYBPqNyWUallFlIGfp5TQ==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="162.642" ypos="269.771" zpos="200.384" GUID="ccjf82C+FEWmaugeuiwTiQ==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="145.578" ypos="269.771" zpos="228.939" GUID="m4rDUbce306b+ZRsIR4uNg==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="122.406" ypos="269.771" zpos="249.628" GUID="gdwsd1N9vkyyKVO5d2gkFg==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="136.756" ypos="269.771" zpos="199.693" GUID="DquPl1rvCkSiaZW7q0CK5A==" type="HMP.W8_B3.c1.sc5"/>
-    <POI MapID="1564" xpos="109.508" ypos="269.771" zpos="218.631" GUID="18xy8DF8oUC8ETzQYl3YWw==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="196.737" ypos="269.971" zpos="247.251" GUID="Kyyk3nfYBUKhWaAMWW7ufw==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="181.636" ypos="269.971" zpos="276.954" GUID="a/lOORXFqU6UiAxIbbMMNw==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="193.88"  ypos="269.971" zpos="219.206" GUID="N3mcbJDghEa6yoHQh6ZBUQ==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="183.058" ypos="269.971" zpos="235.223" GUID="iG7gaBnpsk+gvvkyNv2j6g==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="165.246" ypos="269.971" zpos="253.157" GUID="cOXjTwTCKESsNJ/kXvHzbA==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="158.04"  ypos="269.971" zpos="280.916" GUID="02yYAJi23EWX3PBMH9Pn0A==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="178.848" ypos="269.971" zpos="202.34"  GUID="9eRtD5Qs/0+7emcPApO4bg==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="161.719" ypos="269.971" zpos="228.768" GUID="zPKxpzo5ZUSxKErpyfKVug==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="145.962" ypos="269.971" zpos="259.4"   GUID="SMYBPqNyWUallFlIGfp5TQ==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="162.642" ypos="269.971" zpos="200.384" GUID="ccjf82C+FEWmaugeuiwTiQ==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="145.578" ypos="269.971" zpos="228.939" GUID="m4rDUbce306b+ZRsIR4uNg==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="122.406" ypos="269.971" zpos="249.628" GUID="gdwsd1N9vkyyKVO5d2gkFg==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="136.756" ypos="269.971" zpos="199.693" GUID="DquPl1rvCkSiaZW7q0CK5A==" type="HMP.W8_B3.c1.sc5"/>
+    <POI xpos="109.508" ypos="269.971" zpos="218.631" GUID="18xy8DF8oUC8ETzQYl3YWw==" type="HMP.W8_B3.c1.sc5"/>
+    <!-- ========== Titanspawn Geysers Potential Spawn Positions ========== -->
+    <POI xpos="171.516" ypos="269.847" zpos="218.84"  GUID="CUwXxvDmE0SkYRaO2xT2UQ==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
+    <POI xpos="128.843" ypos="269.847" zpos="234.446" GUID="6u/iMeX4W0m/rsyOrFYkLw==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
+    <POI xpos="150.502" ypos="269.847" zpos="255.448" GUID="/nJEx29I/ECjncUhzIovNQ==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
+    <POI xpos="141.474" ypos="269.847" zpos="210.485" GUID="coOkL84eiECgHzlqlBse7Q==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
+    <POI xpos="176.858" ypos="269.847" zpos="243.991" GUID="ZrPiYV8Pfk6WkjZcS7lwXg==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
+    <POI xpos="171.516" ypos="269.847" zpos="218.84"  GUID="tj9Qyq5+a0eB9PBwJRByOg==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="128.843" ypos="269.847" zpos="234.446" GUID="/YIx9/H/g0G0ICGvSYxOcw==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="150.502" ypos="269.847" zpos="255.448" GUID="YAyknm+vNUyVnCS0TNt9CA==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="141.474" ypos="269.847" zpos="210.485" GUID="FKWW21OhMEG0FUANdVIEzw==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="176.858" ypos="269.847" zpos="243.991" GUID="4M6LPDXmqUKIFSKZDr0Kkg==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
+    <!-- ========== Attack Ranges ========== -->
+    <Trail trailData="Assets/Raids/W8B3-hitbox.trl"   type="HMP.W8_B3.c3.sc1" />
+    <Trail trailData="Assets/Raids/W8B3-maxMelee.trl" type="HMP.W8_B3.c3.sc2" />
     
-    <!-- ===== Titanspawn Geysers Potential Spawn Positions ===== -->
-    <POI MapID="1564" xpos="171.516" ypos="269.847" zpos="218.84"  GUID="CUwXxvDmE0SkYRaO2xT2UQ==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="128.843" ypos="269.847" zpos="234.446" GUID="6u/iMeX4W0m/rsyOrFYkLw==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="150.502" ypos="269.847" zpos="255.448" GUID="/nJEx29I/ECjncUhzIovNQ==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="141.474" ypos="269.847" zpos="210.485" GUID="coOkL84eiECgHzlqlBse7Q==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="176.858" ypos="269.847" zpos="243.991" GUID="ZrPiYV8Pfk6WkjZcS7lwXg==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot.png"/>
-    <POI MapID="1564" xpos="171.516" ypos="269.847" zpos="218.84"  GUID="tj9Qyq5+a0eB9PBwJRByOg==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="128.843" ypos="269.847" zpos="234.446" GUID="/YIx9/H/g0G0ICGvSYxOcw==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="150.502" ypos="269.847" zpos="255.448" GUID="YAyknm+vNUyVnCS0TNt9CA==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="141.474" ypos="269.847" zpos="210.485" GUID="FKWW21OhMEG0FUANdVIEzw==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1564" xpos="176.858" ypos="269.847" zpos="243.991" GUID="4M6LPDXmqUKIFSKZDr0Kkg==" type="HMP.W8_B3.c2" iconFile="Assets/General/dot-border.png"/>
-    
-    <!-- ===== Attack Ranges ===== -->
-    <Trail trailData="Assets/Raids/W8B3-hitbox.trl"   alpha="0.7" animSpeed="0" type="HMP.W8_B3.c3.sc1" trailScale="3" fadeFar="550" fadeNear="500"/>
-    <Trail trailData="Assets/Raids/W8B3-maxMelee.trl" alpha="1"   animSpeed="0" type="HMP.W8_B3.c3.sc2" trailScale="1" fadeFar="615" fadeNear="600"/>
-    
-    <!-- ===== Sulfuric Geyser Safe Zone ===== -->
-    <!-- Normal Mode -->
-    <Trail trailData="Assets/Raids/W8B3-SulfuricSafeZone-NM.trl" texture="Assets/Boundary/RedLine.png" animSpeed="0" alpha="0.6" type="HMP.W8_B3.c4.sc1" trailScale="3"/>
-    <!-- Challenge Modes -->
-    <Trail trailData="Assets/Raids/W8B3-SulfuricSafeZone-CM.trl" texture="Assets/Boundary/RedLine.png" animSpeed="0" alpha="0.8" type="HMP.W8_B3.c4.sc2.asc1" trailScale="4"/>
-    <!-- Sulfuric Geyser Showcase -->
-    <POI MapID="1564" xpos="199.299"  ypos="269.9278" zpos="262.5844" GUID="i/kgfTPoNEaZH7QROvvqpA==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="199.299"  ypos="269.9278" zpos="262.5844" GUID="i/kgfTPoNEaZH7QROvvqpA==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="199.299"  ypos="269.9278" zpos="262.5844" GUID="i/kgfTPoNEaZH7QROvvqpA==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="195.361"  ypos="270.0288" zpos="269.5642" GUID="r9ppJ8UkkkSbNZu3vp26Kw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="195.361"  ypos="270.0288" zpos="269.5642" GUID="r9ppJ8UkkkSbNZu3vp26Kw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="195.361"  ypos="270.0288" zpos="269.5642" GUID="r9ppJ8UkkkSbNZu3vp26Kw==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="171.4971" ypos="269.9133" zpos="288.7403" GUID="bOshOhs5mU+O1E6F+3mOjg==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="171.4971" ypos="269.9133" zpos="288.7403" GUID="bOshOhs5mU+O1E6F+3mOjg==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="171.4971" ypos="269.9133" zpos="288.7403" GUID="bOshOhs5mU+O1E6F+3mOjg==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="143.8209" ypos="269.929"  zpos="274.7818" GUID="h7X82uEp/0ayw43DKfbvBQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="143.8209" ypos="269.929"  zpos="274.7818" GUID="h7X82uEp/0ayw43DKfbvBQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="143.8209" ypos="269.929"  zpos="274.7818" GUID="h7X82uEp/0ayw43DKfbvBQ==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="131.2178" ypos="269.9289" zpos="264.3846" GUID="s1TZ17fyt0mDMZ5oj5Gc8w==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="131.2178" ypos="269.9289" zpos="264.3846" GUID="s1TZ17fyt0mDMZ5oj5Gc8w==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="131.2178" ypos="269.9289" zpos="264.3846" GUID="s1TZ17fyt0mDMZ5oj5Gc8w==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="129.5627" ypos="269.9289" zpos="263.429"  GUID="egFI0oXT4kmcOrSRUPd38A==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="129.5627" ypos="269.9289" zpos="263.429"  GUID="egFI0oXT4kmcOrSRUPd38A==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="129.5627" ypos="269.9289" zpos="263.429"  GUID="egFI0oXT4kmcOrSRUPd38A==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="109.2873" ypos="269.9289" zpos="241.3532" GUID="gyIo5xg/uk+JHoTU+7srnw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="109.2873" ypos="269.9289" zpos="241.3532" GUID="gyIo5xg/uk+JHoTU+7srnw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="109.2873" ypos="269.9289" zpos="241.3532" GUID="gyIo5xg/uk+JHoTU+7srnw==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="99.15703" ypos="269.9298" zpos="230.1246" GUID="wEPwFg0RakqpZG2HixY/5A==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="99.15703" ypos="269.9298" zpos="230.1246" GUID="wEPwFg0RakqpZG2HixY/5A==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="99.15703" ypos="269.9298" zpos="230.1246" GUID="wEPwFg0RakqpZG2HixY/5A==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="115.9007" ypos="269.9297" zpos="204.5127" GUID="wBp7TOJAZ0OscLROpRUw0w==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="115.9007" ypos="269.9297" zpos="204.5127" GUID="wBp7TOJAZ0OscLROpRUw0w==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="115.9007" ypos="269.9297" zpos="204.5127" GUID="wBp7TOJAZ0OscLROpRUw0w==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="121.2562" ypos="269.9297" zpos="200.1239" GUID="a+xt3GlMzkacKzQdzt9UnA==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="121.2562" ypos="269.9297" zpos="200.1239" GUID="a+xt3GlMzkacKzQdzt9UnA==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="121.2562" ypos="269.9297" zpos="200.1239" GUID="a+xt3GlMzkacKzQdzt9UnA==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="149.8841" ypos="269.9289" zpos="191.4486" GUID="6tR3xvVGqUKx2TWKTdH8eQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="149.8841" ypos="269.9289" zpos="191.4486" GUID="6tR3xvVGqUKx2TWKTdH8eQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="149.8841" ypos="269.9289" zpos="191.4486" GUID="6tR3xvVGqUKx2TWKTdH8eQ==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="172.2849" ypos="269.9403" zpos="188.2084" GUID="5BuanBBynkWTCzKaSMjrPA==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="172.2849" ypos="269.9403" zpos="188.2084" GUID="5BuanBBynkWTCzKaSMjrPA==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="172.2849" ypos="269.9403" zpos="188.2084" GUID="5BuanBBynkWTCzKaSMjrPA==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="194.3647" ypos="269.9403" zpos="203.6272" GUID="xlEkx7er0kelGNH7OWwfyw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="194.3647" ypos="269.9403" zpos="203.6272" GUID="xlEkx7er0kelGNH7OWwfyw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="194.3647" ypos="269.9403" zpos="203.6272" GUID="xlEkx7er0kelGNH7OWwfyw==" type="HMP.W8_B3.c4.sc2.asc2"/>
-    <POI MapID="1564" xpos="201.6941" ypos="269.9403" zpos="232.5707" GUID="/16Cm5cZvUS8rG/kKFAFZw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="201.6941" ypos="269.9403" zpos="232.5707" GUID="/16Cm5cZvUS8rG/kKFAFZw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="201.6941" ypos="269.9403" zpos="232.5707" GUID="/16Cm5cZvUS8rG/kKFAFZw==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <!-- ========== Sulfuric Geyser Safe Zone & Other Information ========== -->
+    <!-- Safe Zones (NM / CM & LCM) -->
+    <Trail trailData="Assets/Raids/W8B3-SulfuricSafeZone-NM.trl" type="HMP.W8_B3.c4.sc1"/>
+    <Trail trailData="Assets/Raids/W8B3-SulfuricSafeZone-CM.trl" type="HMP.W8_B3.c4.sc2.asc1"/>
+    <!-- Worst-Case Player Sulfuric Geyser Showcase -->
+    <POI xpos="199.299"  ypos="269.9278" zpos="262.5844" GUID="uJMvCZFkV0+DwJlcxOY/YQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="199.299"  ypos="269.9278" zpos="262.5844" GUID="Zb7fzu5EfUiwcG6L6AhzVw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="199.299"  ypos="269.9278" zpos="262.5844" GUID="evXMREzAZU2D0wTnl84qEw==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="195.361"  ypos="270.0288" zpos="269.5642" GUID="IDnsp/0JUEq1I1AUn7tMCQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="195.361"  ypos="270.0288" zpos="269.5642" GUID="twgCJy3/VUS/gD6fUkRQaQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="195.361"  ypos="270.0288" zpos="269.5642" GUID="ehZhtAA5kEGFmUNxrYaYNA==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="171.4971" ypos="269.9133" zpos="288.7403" GUID="DSfOUdYq0U29SvSNjQjVeg==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="171.4971" ypos="269.9133" zpos="288.7403" GUID="Jb59/E5iFEOoZsBJ6S0O1Q==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="171.4971" ypos="269.9133" zpos="288.7403" GUID="YkE8xpgkOEaHARuxS2GjRQ==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="143.8209" ypos="269.929"  zpos="274.7818" GUID="lMZG7g0eyEi7kKMgS9d81A==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="143.8209" ypos="269.929"  zpos="274.7818" GUID="ZEdSVCRjWU6Mi6EgHkVbCg==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="143.8209" ypos="269.929"  zpos="274.7818" GUID="S6rxKhutmEuJOeIzNLzUIg==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="131.2178" ypos="269.9289" zpos="264.3846" GUID="/RoqaIlockOEOpxdeVNndQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="131.2178" ypos="269.9289" zpos="264.3846" GUID="f1cZTPoB6Eiw5F1j9E4Z/A==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="131.2178" ypos="269.9289" zpos="264.3846" GUID="erC4lGc990GOzB6qmLSIOQ==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="129.5627" ypos="269.9289" zpos="263.429"  GUID="qAhJ05vIJE6fCUNEgOKliA==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="129.5627" ypos="269.9289" zpos="263.429"  GUID="p+GYLQsuj0mIw5fmCYJ7lw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="129.5627" ypos="269.9289" zpos="263.429"  GUID="ilSzpb3eA0O5hjNgczTmWQ==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="109.2873" ypos="269.9289" zpos="241.3532" GUID="4cXvGONAtkmnz1nfOtNjwg==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="109.2873" ypos="269.9289" zpos="241.3532" GUID="i21RHgysBkqi4jcBqw3zqw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="109.2873" ypos="269.9289" zpos="241.3532" GUID="ITZOBYClgkCH4bJvoHn+Yw==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="99.15703" ypos="269.9298" zpos="230.1246" GUID="errCnCIA1Eeyz82jZ0v/wQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="99.15703" ypos="269.9298" zpos="230.1246" GUID="jlecI/kc60SpZgtBN6JloA==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="99.15703" ypos="269.9298" zpos="230.1246" GUID="pF5D4g4NkEe9vx4AXOMCvA==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="115.9007" ypos="269.9297" zpos="204.5127" GUID="I/Q079H5/EOUW8LaeevqVw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="115.9007" ypos="269.9297" zpos="204.5127" GUID="uV4qIM9cwU271mIARJ7uKA==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="115.9007" ypos="269.9297" zpos="204.5127" GUID="+WjWX8DfxEGzh8T0leEYaQ==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="121.2562" ypos="269.9297" zpos="200.1239" GUID="ktCXkpADrEyY77XH/WctZw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="121.2562" ypos="269.9297" zpos="200.1239" GUID="bfPqfENSMUOE4t16pHNMcg==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="121.2562" ypos="269.9297" zpos="200.1239" GUID="GLRIntm8wUW/8yDOoS2mbg==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="149.8841" ypos="269.9289" zpos="191.4486" GUID="JBcjYLDNN0ScL/UFLutmpg==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="149.8841" ypos="269.9289" zpos="191.4486" GUID="XhNzJtpAg0KGWGTT2f/lig==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="149.8841" ypos="269.9289" zpos="191.4486" GUID="0M+Eug+BikeSayvcqguInQ==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="172.2849" ypos="269.9403" zpos="188.2084" GUID="cjpDRq6Fm02DCTiBGyDt/w==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="172.2849" ypos="269.9403" zpos="188.2084" GUID="tdA1xlg7jECP6ywJpXt59Q==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="172.2849" ypos="269.9403" zpos="188.2084" GUID="mLAvqE+UnkGxjOjR1lLu7A==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="194.3647" ypos="269.9403" zpos="203.6272" GUID="H3LT287R4UO48txaOGVeOw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="194.3647" ypos="269.9403" zpos="203.6272" GUID="Fe57VS+OF0K3EU7rKZQrHw==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="194.3647" ypos="269.9403" zpos="203.6272" GUID="sBHhMFI+hkeWybzJrb4d7w==" type="HMP.W8_B3.c4.sc2.asc2"/>
+    <POI xpos="201.6941" ypos="269.9403" zpos="232.5707" GUID="hketGUtCpEGFgaBvLP+dsQ==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="201.6941" ypos="269.9403" zpos="232.5707" GUID="HGqN/uqtXkSbq8orjnTzqg==" type="HMP.W8_B3.c4.sc2.asc2" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="201.6941" ypos="269.9403" zpos="232.5707" GUID="Eq0wClQG+EWsyuTAUNaaMw==" type="HMP.W8_B3.c4.sc2.asc2"/>
     <!-- Automatic Spawn Sulfuric Geyser Showcase -->
-    <POI MapID="1564" xpos="100.929" ypos="270.073" zpos="225.626" GUID="4teEgSFApUSFBAVUgsY2nw==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="100.929" ypos="270.073" zpos="225.626" GUID="4teEgSFApUSFBAVUgsY2nw==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="100.929" ypos="270.073" zpos="225.626" GUID="4teEgSFApUSFBAVUgsY2nw==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="111.696" ypos="270.073" zpos="204.072" GUID="KCTKFSatdUigytpaCTGi2w==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="111.696" ypos="270.073" zpos="204.072" GUID="KCTKFSatdUigytpaCTGi2w==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="111.696" ypos="270.073" zpos="204.072" GUID="KCTKFSatdUigytpaCTGi2w==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="202.895" ypos="270.073" zpos="220.337" GUID="bF1t3+zihkKULy1hWGueYQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="202.895" ypos="270.073" zpos="220.337" GUID="bF1t3+zihkKULy1hWGueYQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="202.895" ypos="270.073" zpos="220.337" GUID="bF1t3+zihkKULy1hWGueYQ==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="186.945" ypos="270.073" zpos="198.074" GUID="4L7rG7dsXkGlPv1/W7Wi5A==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="186.945" ypos="270.073" zpos="198.074" GUID="4L7rG7dsXkGlPv1/W7Wi5A==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="186.945" ypos="270.073" zpos="198.074" GUID="4L7rG7dsXkGlPv1/W7Wi5A==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="204.697" ypos="270.073" zpos="250.816" GUID="tyHxngYe+Uu2EUGRXH3FHg==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="204.697" ypos="270.073" zpos="250.816" GUID="tyHxngYe+Uu2EUGRXH3FHg==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="204.697" ypos="270.073" zpos="250.816" GUID="tyHxngYe+Uu2EUGRXH3FHg==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="162.13"  ypos="270.073" zpos="186.429" GUID="X3/cTjnYIEO/sZF3NrlNjQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="162.13"  ypos="270.073" zpos="186.429" GUID="X3/cTjnYIEO/sZF3NrlNjQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="162.13"  ypos="270.073" zpos="186.429" GUID="X3/cTjnYIEO/sZF3NrlNjQ==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="139.398" ypos="270.073" zpos="287.518" GUID="nhne6LEM8ke5yZ1I008Eow==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="139.398" ypos="270.073" zpos="287.518" GUID="nhne6LEM8ke5yZ1I008Eow==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="139.398" ypos="270.073" zpos="287.518" GUID="nhne6LEM8ke5yZ1I008Eow==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="166.553" ypos="270.073" zpos="294.122" GUID="wNOBb1JNmUOCfq86xfLcPQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="166.553" ypos="270.073" zpos="294.122" GUID="wNOBb1JNmUOCfq86xfLcPQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="166.553" ypos="270.073" zpos="294.122" GUID="wNOBb1JNmUOCfq86xfLcPQ==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="188.728" ypos="270.073" zpos="293.67"  GUID="wNEZFH9MvU26eLNukNFj1Q==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="188.728" ypos="270.073" zpos="293.67"  GUID="wNEZFH9MvU26eLNukNFj1Q==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="188.728" ypos="270.073" zpos="293.67"  GUID="wNEZFH9MvU26eLNukNFj1Q==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="130.848" ypos="270.073" zpos="190.084" GUID="p+qwRrGMuUWfqd1mRSacGQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="130.848" ypos="270.073" zpos="190.084" GUID="p+qwRrGMuUWfqd1mRSacGQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="130.848" ypos="270.073" zpos="190.084" GUID="p+qwRrGMuUWfqd1mRSacGQ==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="202.468" ypos="270.073" zpos="274.711" GUID="NO/q2dhyJE6oYxUyCloKNA==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="202.468" ypos="270.073" zpos="274.711" GUID="NO/q2dhyJE6oYxUyCloKNA==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="202.468" ypos="270.073" zpos="274.711" GUID="NO/q2dhyJE6oYxUyCloKNA==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="111.749" ypos="270.073" zpos="275.953" GUID="jRfCsYFKTUiEB9TUpbaRsw==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="111.749" ypos="270.073" zpos="275.953" GUID="jRfCsYFKTUiEB9TUpbaRsw==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="111.749" ypos="270.073" zpos="275.953" GUID="jRfCsYFKTUiEB9TUpbaRsw==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    <POI MapID="1564" xpos="96.845"  ypos="270.073" zpos="251.183" GUID="OpNb0laHAE6i49LLlAXR4g==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
-    <POI MapID="1564" xpos="96.845"  ypos="270.073" zpos="251.183" GUID="OpNb0laHAE6i49LLlAXR4g==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1564" xpos="96.845"  ypos="270.073" zpos="251.183" GUID="OpNb0laHAE6i49LLlAXR4g==" type="HMP.W8_B3.c4.sc2.asc3"/>
-    
+    <POI xpos="100.929"  ypos="270.073"  zpos="225.626"  GUID="V+x+OtHGCk6nrzy7ayGqUQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="100.929"  ypos="270.073"  zpos="225.626"  GUID="RCgO46IwO02pYa3RKvqanA==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="100.929"  ypos="270.073"  zpos="225.626"  GUID="M4xtPMrcZU2punZQbD4T5g==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="111.696"  ypos="270.073"  zpos="204.072"  GUID="hdiKl39M6ECKHGGLKIZx5g==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="111.696"  ypos="270.073"  zpos="204.072"  GUID="aa+028HttUeAi9tR/OB2oQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="111.696"  ypos="270.073"  zpos="204.072"  GUID="x1R8A3iO2U6XMpRp/9REHg==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="202.895"  ypos="270.073"  zpos="220.337"  GUID="iEVZJgtEYkqD/DbwQzMqcg==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="202.895"  ypos="270.073"  zpos="220.337"  GUID="NLcr1iwQf0alfB4K47Ww6g==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="202.895"  ypos="270.073"  zpos="220.337"  GUID="31JJDIvcjEmDK/j8F71Wmg==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="186.945"  ypos="270.073"  zpos="198.074"  GUID="PI5bB8pdpUSz5d/XF5R1EQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="186.945"  ypos="270.073"  zpos="198.074"  GUID="LHnMlu2q/kGLhrUiGOx8Vw==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="186.945"  ypos="270.073"  zpos="198.074"  GUID="zCO+fh14IkSTLit7vdC7jw==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="204.697"  ypos="270.073"  zpos="250.816"  GUID="W3C4qcvejkW1AIyuTAwDTQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="204.697"  ypos="270.073"  zpos="250.816"  GUID="tGTsj3LwHEib7oEa+cz/Tw==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="204.697"  ypos="270.073"  zpos="250.816"  GUID="rjcTp1/8m0ydEqMbWwszBg==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="162.13"   ypos="270.073"  zpos="186.429"  GUID="/bt5Fphbc0yLpH1XMn2kjA==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="162.13"   ypos="270.073"  zpos="186.429"  GUID="hm8RgSgCWUqRiIK8eWHPGQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="162.13"   ypos="270.073"  zpos="186.429"  GUID="GMcdd6+TtkySmKGwMFE0Zg==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="139.398"  ypos="270.073"  zpos="287.518"  GUID="rVMp56VTb0qVfV3ZtDpV8w==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="139.398"  ypos="270.073"  zpos="287.518"  GUID="Ls6YnMUYlE+pYo4LScYDzw==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="139.398"  ypos="270.073"  zpos="287.518"  GUID="w05gX9gFiUq7CCwwksGMsg==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="166.553"  ypos="270.073"  zpos="294.122"  GUID="tICWNrpbQUSK2zk36K9ujQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="166.553"  ypos="270.073"  zpos="294.122"  GUID="QPA3EAtfN0yHhCxSKIzkFQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="166.553"  ypos="270.073"  zpos="294.122"  GUID="AOPh/SJkXkysDNbGh6DNbg==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="188.728"  ypos="270.073"  zpos="293.67"   GUID="FZhY1HAx4k+qX0CIuWHgqQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="188.728"  ypos="270.073"  zpos="293.67"   GUID="pSi8skCSDUiPKbcd8wkMjg==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="188.728"  ypos="270.073"  zpos="293.67"   GUID="FW9otbzG006GzfSevosBUg==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="130.848"  ypos="270.073"  zpos="190.084"  GUID="rusHV2WYuE2SFTpFStM7iw==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="130.848"  ypos="270.073"  zpos="190.084"  GUID="a4D3ezpICU+TkU0FWun/Lg==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="130.848"  ypos="270.073"  zpos="190.084"  GUID="Fh3wKTklqES0FSvjiNT0nQ==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="202.468"  ypos="270.073"  zpos="274.711"  GUID="pkgAejyvUEyY8/ZoFLkkBg==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="202.468"  ypos="270.073"  zpos="274.711"  GUID="B728QNQGKUKhW5zKwWZE6Q==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="202.468"  ypos="270.073"  zpos="274.711"  GUID="Iat2y/7CvUSFI2u7TjEnmw==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="111.749"  ypos="270.073"  zpos="275.953"  GUID="gTadQM5lREi/0TqztWFSFQ==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="111.749"  ypos="270.073"  zpos="275.953"  GUID="ylEU2AVG3USLrG1tv5ihog==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="111.749"  ypos="270.073"  zpos="275.953"  GUID="GT8ys+esC0yit6PiiGT10w==" type="HMP.W8_B3.c4.sc2.asc3"/>
+    <POI xpos="96.845"   ypos="270.073"  zpos="251.183"  GUID="etKSfYkLiEa5/T0E9fdFxA==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.5" iconFile="Assets/General/dot.png" iconSize="0.75"/>
+    <POI xpos="96.845"   ypos="270.073"  zpos="251.183"  GUID="zWYm/eeRgUaIbsPamh3l6A==" type="HMP.W8_B3.c4.sc2.asc3" alpha="0.2" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="96.845"   ypos="270.073"  zpos="251.183"  GUID="+pqcreh+REGDpBd7UKYScw==" type="HMP.W8_B3.c4.sc2.asc3"/>
   </POIs>
 </OverlayData>
