@@ -797,71 +797,81 @@
   
   
 <!-- ======================================== MYTHWRIGHT GAMBIT ============================================================================================================================================================ -->
-  <MarkerCategory       name="HMP"   DisplayName="Hero's Pack">
-    <MarkerCategory     name="W6_B1" DisplayName="Conjured Amalgamate">
-      <MarkerCategory   name="c1"    DisplayName="Boundary"                                    fadeFar="500"  fadeNear="375"                                trailScale="1.5"               mapVisibility="0" minimapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-      <MarkerCategory   name="c2"    DisplayName="Shield/Sword">
-        <MarkerCategory name="sc1"   DisplayName="In-Game"                                     fadeFar="3000" fadeNear="2500"                               iconSize="0.75" rotate-x="180" mapVisibility="0" minimapVisibility="0"/>
-        <MarkerCategory name="sc2"   DisplayName="Minimap/Map"         defaultToggle="0"                                                                                                   mapDisplaySize="25" inGameVisibility="0"/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="W6_B1" DisplayName="Conjured Amalgamate" MapID="1303">
+      <MarkerCategory name="c1" DisplayName="Boundary" alpha="1" animSpeed="0" fadeFar="500" fadeNear="375" texture="Assets/Boundary/RedLine.png" trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+      <MarkerCategory name="c2" DisplayName="Shield/Sword">
+        <MarkerCategory name="sc1" DisplayName="In-Game"                       fadeFar="3000" fadeNear="2500" iconSize="0.75" rotate-x="180"/>
+        <MarkerCategory name="sc2" DisplayName="Minimap/Map" defaultToggle="0"                                                               inGameVisibility="0" mapVisibility="1" minimapVisibility="1" mapDisplaySize="25"/>
+      </MarkerCategory>
+      <MarkerCategory name="c3" DisplayName="Max Melee">
+        <MarkerCategory name="sc1" DisplayName="Right Arm (Close)"/>
+        <MarkerCategory name="sc2" DisplayName="Right Arm (Far)"/>
+        <MarkerCategory name="sc3" DisplayName="Left Arm (Close)"/>
+        <MarkerCategory name="sc4" DisplayName="Left Arm (Far)"/>
       </MarkerCategory>
     </MarkerCategory>
-    <MarkerCategory     name="W6_B2" DisplayName="Twin Largos">
-      <MarkerCategory   name="c1"    DisplayName="Directional Aide" MapID="1303" alpha="0.75" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" rotate-x="90" inGameVisibility="0" minimapVisibility="0" mapVisibility="0" tip-description="Only works while in combat.&#xA;Lowers markers on each platform&#xA;based on your display preferences.">
-        <MarkerCategory   name="sc0"   DisplayName="Enable Preview"   InGameVisibility="1">
-          <MarkerCategory name="asc1"  DisplayName="Welcome Message"  tip-description="Displays the initial welcome message."/>
+    <MarkerCategory name="W6_B2" DisplayName="Twin Largos" MapID="1303">
+      <MarkerCategory name="c1" DisplayName="Directional Aide" alpha="0.75" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" rotate-x="90" inGameVisibility="0" tip-description="Only works while in combat.&#xA;Lowers markers on each platform&#xA;based on your display preferences.">
+        <MarkerCategory name="sc0" DisplayName="Enable Preview" InGameVisibility="1">
+          <MarkerCategory name="asc1" DisplayName="Welcome Message" tip-description="Displays the initial welcome message."/>
         </MarkerCategory>
-        <MarkerCategory   name="sc1"   DisplayName="Display Options"  IsSeparator="1">
-          <MarkerCategory name="asc1"  DisplayName="Show Geysers"     tip-description="Only useful for Challenge Mode."/>
-          <MarkerCategory name="asc2"  DisplayName="Show Nikare"/>
-          <MarkerCategory name="asc3"  DisplayName="Show Kenut"/>
+        <MarkerCategory name="sc1" DisplayName="Display Options" IsSeparator="1">
+          <MarkerCategory name="asc1" DisplayName="Show Geysers" tip-description="Only useful for Challenge Mode."/>
+          <MarkerCategory name="asc2" DisplayName="Show Nikare"/>
+          <MarkerCategory name="asc3" DisplayName="Show Kenut"/>
         </MarkerCategory>
         <MarkerCategory   name="sc2"  DisplayName="Boss Icon Options" IsSeparator="1">
           <MarkerCategory name="asc1" DisplayName="Icons"/>
-          <MarkerCategory name="asc2" DisplayName="Names"             defaultToggle="0"/>
-          <MarkerCategory name="asc3" DisplayName="Letter"            defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Names" defaultToggle="0"/>
+          <MarkerCategory name="asc3" DisplayName="Letter" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
-    <MarkerCategory     name="W6_B3" DisplayName="Qadim">
-      <MarkerCategory   name="c1"    DisplayName="Boundary"                                    fadeFar="600"  fadeNear="450"                                trailScale="1.5"               mapVisibility="0" minimapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-      <MarkerCategory   name="c2"    DisplayName="Pyres"                                       fadeFar="4000" fadeNear="3750"                               iconSize="0.75"                mapVisibility="0" minimapVisibility="0">
-        <MarkerCategory name="sc1"   DisplayName="Resolution"/>
-        <MarkerCategory name="sc2"   DisplayName="Protection"/>
-        <MarkerCategory name="sc3"   DisplayName="Stability"/>
+    <MarkerCategory name="W6_B3" DisplayName="Qadim" MapID="1303">
+      <MarkerCategory name="c1" DisplayName="Boundary" alpha="1" animSpeed="0" fadeFar="600"  fadeNear="450"  texture="Assets/Boundary/RedLine.png" trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+      <MarkerCategory name="c2" DisplayName="Pyres"                            fadeFar="4000" fadeNear="3750"                                       iconSize="0.75">
+        <MarkerCategory name="sc1" DisplayName="Resolution"/>
+        <MarkerCategory name="sc2" DisplayName="Protection"/>
+        <MarkerCategory name="sc3" DisplayName="Stability"/>
       </MarkerCategory>
-      <MarkerCategory   name="c3"    DisplayName="Lamp"                alpha="0.75"            fadeFar="3000" fadeNear="2000"                                               rotate-x="180" mapDisplaySize="35">
-        <MarkerCategory   name="L1"   DisplayName="1st Path"           color="e0ca4c"                                         iconFile="Assets/General/1.png">
+      <MarkerCategory name="c3" DisplayName="Lamp" alpha="0.75" fadeFar="3000" fadeNear="2000" rotate-x="180" mapVisibility="1" minimapVisibility="1" mapDisplaySize="35">
+        <MarkerCategory name="L1" DisplayName="1st Path" color="e0ca4c" iconFile="Assets/General/1.png">
           <MarkerCategory name="asc1" DisplayName="Floor Markers"/>
           <MarkerCategory name="asc2" DisplayName="Minimap Marker"/>
         </MarkerCategory>
-        <MarkerCategory   name="L2"   DisplayName="2nd Path"           color="b36237"                                         iconFile="Assets/General/2.png">
+        <MarkerCategory name="L2" DisplayName="2nd Path" color="b36237" iconFile="Assets/General/2.png">
           <MarkerCategory name="asc1" DisplayName="Floor Markers"/>
           <MarkerCategory name="asc2" DisplayName="Minimap Marker"/>
         </MarkerCategory>
-        <MarkerCategory   name="L3"   DisplayName="3rd Path"           color="ab2d11"                                         iconFile="Assets/General/3.png">
+        <MarkerCategory name="L3" DisplayName="3rd Path" color="ab2d11" iconFile="Assets/General/3.png">
           <MarkerCategory name="asc1" DisplayName="Floor Markers"/>
           <MarkerCategory name="asc2" DisplayName="Minimap Marker"/>
         </MarkerCategory>
       </MarkerCategory>
-      <MarkerCategory   name="c4"    DisplayName="Max Melee"           cull="CounterClockwise" fadeFar="250"  fadeNear="175"                                trailScale="1.5"               mapVisibility="0" minimapVisibility="0">
-        <MarkerCategory name="sc1"   DisplayName="Phase 1"             defaultToggle="0"/>
-        <MarkerCategory name="sc2"   DisplayName="Phase 2"             defaultToggle="0"/>
-        <MarkerCategory name="sc3"   DisplayName="Phase 3.1"/>
-        <MarkerCategory name="sc4"   DisplayName="Phase 3.2"/>
+      <MarkerCategory name="c4" DisplayName="Max Melee" alpha="0.65" animSpeed="0" cull="CounterClockwise" fadeFar="250" fadeNear="175" texture="Assets/Boundary/RedLine.png" trailScale="1.5">
+        <MarkerCategory name="sc1" DisplayName="Phase 1" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="Phase 2" defaultToggle="0"/>
+        <MarkerCategory name="sc3" DisplayName="Phase 3.1"/>
+        <MarkerCategory name="sc4" DisplayName="Phase 3.2"/>
       </MarkerCategory>
     </MarkerCategory>
   </MarkerCategory>
+  
   <POIs>
-    <!-- ========== Conjured Amalgamate ========== -->
-    <!-- Boundary -->
-    <Trail trailData="Assets/Boundary/W6B1-Bound.trl"  animSpeed="0" alpha="1"                         type="HMP.W6_B1.c1"     texture="Assets/Boundary/RedLine.png"/>
-    <!-- In-Game Markers -->
-    <POI MapID="1303" xpos="-96.686"  ypos="50.914" zpos="-314.767"  GUID="dEwIb7aW6UiY6ai/12wYOg==" type="HMP.W6_B1.c2.sc1" iconFile="Assets/Raids/GS.png"       rotate-z="50"/>
-    <POI MapID="1303" xpos="-95.111"  ypos="50.914" zpos="-343.214"  GUID="9uBOUgNzJUG5HC8e+jq9uw==" type="HMP.W6_B1.c2.sc1" iconFile="Assets/Raids/Shield.png"   rotate-z="140"/>
-    <!-- Minimap/Map Markers -->
-    <POI MapID="1303" xpos="-112.686" ypos="50.914" zpos="-281.767"  GUID="mNXeDVUuAkW9oBVEoUD+og==" type="HMP.W6_B1.c2.sc2" iconFile="Assets/Raids/GS.png"                                          tip-name="Swords"/>
-    <POI MapID="1303" xpos="-110.686" ypos="50.914" zpos="-375.214"  GUID="XDN1jfzRjES79mlybv0vrg==" type="HMP.W6_B1.c2.sc2" iconFile="Assets/Raids/Shield.png"                                      tip-name="Shields"/>
-    <!-- ========== Twin Largos ========== -->
+    <!-- ============================== Conjured Amalgamate ============================== -->
+    <!-- ========== Boundary ========== -->
+    <Trail trailData="Assets/Boundary/W6B1-Bound.trl" type="HMP.W6_B1.c1"/>
+    <!-- ========== Shield / Greatsword Arena Sides ========== -->
+    <!-- In-Game Only -->
+    <POI xpos="-96.686"  ypos="50.914" zpos="-314.767" GUID="dEwIb7aW6UiY6ai/12wYOg==" type="HMP.W6_B1.c2.sc1" iconFile="Assets/Raids/GS.png"     rotate-z="50"/>
+    <POI xpos="-95.111"  ypos="50.914" zpos="-343.214" GUID="9uBOUgNzJUG5HC8e+jq9uw==" type="HMP.W6_B1.c2.sc1" iconFile="Assets/Raids/Shield.png" rotate-z="140"/>
+    <!-- Minimap & Map Only -->
+    <POI xpos="-112.686" ypos="50.914" zpos="-281.767" GUID="mNXeDVUuAkW9oBVEoUD+og==" type="HMP.W6_B1.c2.sc2" iconFile="Assets/Raids/GS.png"     tip-name="Swords"/>
+    <POI xpos="-110.686" ypos="50.914" zpos="-375.214" GUID="XDN1jfzRjES79mlybv0vrg==" type="HMP.W6_B1.c2.sc2" iconFile="Assets/Raids/Shield.png" tip-name="Shields"/>
+    
+    <!-- ============================== Twin Largos ============================== -->
+    <!-- ========== Directional Aide ========== -->
     <!-- Preview Markers -->
     <POI xpos="342.092" ypos="38.808" zpos="-194.793" GUID="3GddgVFyaEucktVKexglxA==" type="HMP.W6_B2.c1.sc0"                                                              rotate="90, 0, 180"/>
     <POI xpos="345.201" ypos="38.808" zpos="-194.808" GUID="xdPyzy3oMkmfVHPi9nNlFQ==" type="HMP.W6_B2.c1.sc0"                                                              rotate="90, 0, 180"/>
@@ -873,74 +883,76 @@
     <!-- Welcome Message -->
     <POI xpos="345.1599" ypos="38.80796" zpos="-196.4543" GUID="5RDZuSwxY025woZfzIxvgQ==" type="HMP.W6_B2.c1.sc0.asc1" iconFile="Assets/General/empty.png" triggerRange="5" info="Welcome to the Twin Largos Aide!&#xA;&#xA;You're currently looking at a display preview for the aide, allowing you to customize it before the real fight.&#xA;You can do this at the following category: Hero's Pack => Twin Largos => Directional Aide.&#xA;&#xA;When arriving on a platform, markers will appear at each edge of the platform that would lead to a geyser and the next largos platform, to help Kenut P1 and geyser navigation.&#xA;&#xA;Interact (&quot;F&quot; by default) to hide this message." hide="HMP.W6_B2.c1.sc0.asc1"/>
     <!-- Nikare P1 -->
-    <POI xpos="366.827" ypos="33.25" zpos="-65.704"   GUID="uFMjTyXW3ka5eDy0NoHhxA==" type="HMP.W6_B2.c1"    rotate-z="180"/>
-    <POI xpos="347.802" ypos="33.25" zpos="-82.207"   GUID="qH5SvVuOB0m/ZXFAoQNwtw==" type="HMP.W6_B2.c1"    rotate-z="270"/>
+    <POI xpos="366.827" ypos="33.25" zpos="-65.704"   GUID="uFMjTyXW3ka5eDy0NoHhxA==" type="HMP.W6_B2.c1" rotate-z="180"/>
+    <POI xpos="347.802" ypos="33.25" zpos="-82.207"   GUID="qH5SvVuOB0m/ZXFAoQNwtw==" type="HMP.W6_B2.c1" rotate-z="270"/>
     <POI xpos="366.847" ypos="33.25" zpos="-98.506"   GUID="eT6Dybp89k6O3HZluVSugA==" type="HMP.W6_B2.c1"/>
-    <POI xpos="385.808" ypos="33.25" zpos="-82.182"   GUID="Au8+ZOn7Z0+uU8r5mulOXw==" type="HMP.W6_B2.c1"    rotate-z="90"/>
+    <POI xpos="385.808" ypos="33.25" zpos="-82.182"   GUID="Au8+ZOn7Z0+uU8r5mulOXw==" type="HMP.W6_B2.c1" rotate-z="90"/>
     <!-- Kenut P1 -->
-    <POI xpos="352.557" ypos="33.25" zpos="8.919"     GUID="h/UIEZo4hkKJ+8geDOZCkA==" type="HMP.W6_B2.c1"    rotate-z="240"/>
-    <POI xpos="381.072" ypos="33.25" zpos="8.943"     GUID="5Af4bCPaHEmnE4iqPo2OkA==" type="HMP.W6_B2.c1"    rotate-z="120"/>
+    <POI xpos="352.557" ypos="33.25" zpos="8.919"     GUID="h/UIEZo4hkKJ+8geDOZCkA==" type="HMP.W6_B2.c1" rotate-z="240"/>
+    <POI xpos="381.072" ypos="33.25" zpos="8.943"     GUID="5Af4bCPaHEmnE4iqPo2OkA==" type="HMP.W6_B2.c1" rotate-z="120"/>
     <POI xpos="366.842" ypos="33.25" zpos="-15.762"   GUID="aQbS3P0XuU+mAeAM5FG+wg==" type="HMP.W6_B2.c1"/>
-    <POI xpos="366.827" ypos="33.25" zpos="17.162"    GUID="Mg5kkCzDHUWu5pXYK/wvvA==" type="HMP.W6_B2.c1"    rotate-z="180"/>
+    <POI xpos="366.827" ypos="33.25" zpos="17.162"    GUID="Mg5kkCzDHUWu5pXYK/wvvA==" type="HMP.W6_B2.c1" rotate-z="180"/>
     <!-- Nikare P2 -->
-    <POI xpos="294.886" ypos="33.25" zpos="56.408"    GUID="TJThngoYGkm/+qATogAwkw==" type="HMP.W6_B2.c1"    rotate-z="180"/>
-    <POI xpos="309.177" ypos="33.25" zpos="31.818"    GUID="8NEULN+sTU2raaBInUc7ig==" type="HMP.W6_B2.c1"    rotate-z="60"/>
+    <POI xpos="294.886" ypos="33.25" zpos="56.408"    GUID="TJThngoYGkm/+qATogAwkw==" type="HMP.W6_B2.c1" rotate-z="180"/>
+    <POI xpos="309.177" ypos="33.25" zpos="31.818"    GUID="8NEULN+sTU2raaBInUc7ig==" type="HMP.W6_B2.c1" rotate-z="60"/>
     <!-- Nikare P3 -->
-    <POI xpos="313.941" ypos="33.25" zpos="125.386"   GUID="wu3qFb1RE0Gg3GrNIFaaIg==" type="HMP.W6_B2.c1"    rotate-z="90"/>
+    <POI xpos="313.941" ypos="33.25" zpos="125.386"   GUID="wu3qFb1RE0Gg3GrNIFaaIg==" type="HMP.W6_B2.c1" rotate-z="90"/>
     <POI xpos="294.940" ypos="33.25" zpos="108.902"   GUID="fA6M/vKB7UyHbx/s6cp46Q==" type="HMP.W6_B2.c1"/>
-    <POI xpos="275.919" ypos="33.25" zpos="125.350"   GUID="H46lyEijDkKM+B/2E9+WBA==" type="HMP.W6_B2.c1"    rotate-z="270"/>
-    <POI xpos="304.405" ypos="33.25" zpos="141.830"   GUID="SSHEbZ7wVEuYDK967ikroQ==" type="HMP.W6_B2.c1"    rotate-z="150"/>
+    <POI xpos="275.919" ypos="33.25" zpos="125.350"   GUID="H46lyEijDkKM+B/2E9+WBA==" type="HMP.W6_B2.c1" rotate-z="270"/>
+    <POI xpos="304.405" ypos="33.25" zpos="141.830"   GUID="SSHEbZ7wVEuYDK967ikroQ==" type="HMP.W6_B2.c1" rotate-z="150"/>
     <!-- Kenut P2 -->
-    <POI xpos="439.971" ypos="33.25" zpos="56.780"    GUID="7aXiDzTU60yBBhlDKe8TZg==" type="HMP.W6_B2.c1"    rotate-z="180"/>
-    <POI xpos="425.742" ypos="33.25" zpos="32.101"    GUID="YrTd9EAnYkOzcUclHhfVEQ==" type="HMP.W6_B2.c1"    rotate-z="300"/>
+    <POI xpos="439.971" ypos="33.25" zpos="56.780"    GUID="7aXiDzTU60yBBhlDKe8TZg==" type="HMP.W6_B2.c1" rotate-z="180"/>
+    <POI xpos="425.742" ypos="33.25" zpos="32.101"    GUID="YrTd9EAnYkOzcUclHhfVEQ==" type="HMP.W6_B2.c1" rotate-z="300"/>
     <!-- Kenut P3 -->
-    <POI xpos="420.906" ypos="33.25" zpos="125.638"   GUID="q7NIQqoIkkK/jYSRHkWzlw==" type="HMP.W6_B2.c1"    rotate-z="270"/>
+    <POI xpos="420.906" ypos="33.25" zpos="125.638"   GUID="q7NIQqoIkkK/jYSRHkWzlw==" type="HMP.W6_B2.c1" rotate-z="270"/>
     <POI xpos="439.974" ypos="33.25" zpos="109.149"   GUID="avTdG2bmjEC7KoKMDqXw4Q==" type="HMP.W6_B2.c1"/>
-    <POI xpos="459.038" ypos="33.25" zpos="125.671"   GUID="vdCNNiMqK0+EAELQyLrWfA==" type="HMP.W6_B2.c1"    rotate-z="90"/>
-    <POI xpos="430.460" ypos="33.25" zpos="142.108"   GUID="MdAgWqWpqUm8th5I/dMu2A==" type="HMP.W6_B2.c1"    rotate-z="210"/>
+    <POI xpos="459.038" ypos="33.25" zpos="125.671"   GUID="vdCNNiMqK0+EAELQyLrWfA==" type="HMP.W6_B2.c1" rotate-z="90"/>
+    <POI xpos="430.460" ypos="33.25" zpos="142.108"   GUID="MdAgWqWpqUm8th5I/dMu2A==" type="HMP.W6_B2.c1" rotate-z="210"/>
     <!-- Empty Markers to show categories to player -->
-    <POI xpos="0" ypos="0" zpos="0" GUID="dDwbM6VclUOyYydz9EIrmQ==" type="HMP.W6_B2.c1.sc1.asc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
-    <POI xpos="0" ypos="0" zpos="0" GUID="2l5dGNk/fkaIepAG/vrkKg==" type="HMP.W6_B2.c1.sc1.asc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
-    <POI xpos="0" ypos="0" zpos="0" GUID="a6s5r0Y+uUGQk0p1mkbeBg==" type="HMP.W6_B2.c1.sc1.asc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
-    <POI xpos="0" ypos="0" zpos="0" GUID="qwmI/1bhEU6AugyieDB5DA==" type="HMP.W6_B2.c1.sc2.asc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
-    <POI xpos="0" ypos="0" zpos="0" GUID="smdbvrRA5kqLSZkwPj4kkQ==" type="HMP.W6_B2.c1.sc2.asc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
-    <POI xpos="0" ypos="0" zpos="0" GUID="P8xvuOudVE+bawacYVWD/Q==" type="HMP.W6_B2.c1.sc2.asc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
-    <!-- ========== Qadim ========== -->
-    <!-- Boundary -->
-    <Trail trailData="Assets/Boundary/W6B3-Bound.trl" animSpeed="0" alpha="1"                          type="HMP.W6_B3.c1"     texture="Assets/Boundary/RedLine.png"/>
-    <!-- Pyres (Resolution, Protection, Stability) -->
-    <POI MapID="1303" xpos="-188.502" ypos="119.641" zpos="257.282"  GUID="r1GZU2Y9qUGzWscDIuiakA==" type="HMP.W6_B3.c2.sc1" iconFile="Assets/General/Reso.png"/>
-    <POI MapID="1303" xpos="-231.717" ypos="119.567" zpos="331.625"  GUID="MVp+U+9p+kW0f9OPDybNig==" type="HMP.W6_B3.c2.sc2" iconFile="Assets/General/Prot.png"/>
-    <POI MapID="1303" xpos="-145.4"   ypos="119.605" zpos="331.606"  GUID="aytz76QBXEmYh0D1q7mUnQ==" type="HMP.W6_B3.c2.sc3" iconFile="Assets/General/Stab.png"/>
-    <!-- Lamp Path 1 -->
-    <POI MapID="1303" xpos="-225.263" ypos="0.512"   zpos="364.238"  GUID="eGF+lHzvDE+O02xI/GRbdw==" type="HMP.W6_B3.c3.L1.asc1"                                     rotate-z="90"  mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-189.957" ypos="0.510"   zpos="363.048"  GUID="hPRoLFdtk0e0dlu8NvsUew==" type="HMP.W6_B3.c3.L1.asc1"                                     rotate-z="90"  mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-163.740" ypos="0.510"   zpos="344.665"  GUID="Q9clWPiLUkqviwzndFu8vw==" type="HMP.W6_B3.c3.L1.asc1"                                                    mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-155.314" ypos="0.511"   zpos="331.048"  GUID="km5+mDoqUEGOZd8E2Cs84A==" type="HMP.W6_B3.c3.L1.asc1"                                     rotate-z="90"  mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-132.067" ypos="0.510"   zpos="309.717"  GUID="pCU6bumoDUWIwYF02DK58g==" type="HMP.W6_B3.c3.L1.asc1"                                                    mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-131.463" ypos="0.513"   zpos="274.439"  GUID="H/AciZzZbUuO5vteLpwFmg==" type="HMP.W6_B3.c3.L1.asc1"                                                    mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-131.463" ypos="0.513"   zpos="274.439"  GUID="H/AciZzZbUuO5vteLpwFmg==" type="HMP.W6_B3.c3.L1.asc2"                                                    inGameVisibility="0" tip-name="Lamp #1 Last Square"/>
-    <!-- Lamp Path 2 -->
-    <POI MapID="1303" xpos="-239.403" ypos="0.515"   zpos="344.335"  GUID="rreXhNvsNkmrJMmhxG5ngw==" type="HMP.W6_B3.c3.L2.asc1"                                                    mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-239.807" ypos="0.515"   zpos="309.902"  GUID="Vl1qh65mO0i1maSPBqMHdQ==" type="HMP.W6_B3.c3.L2.asc1"                                                    mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-224.641" ypos="0.513"   zpos="289.454"  GUID="HfqqSHqG3UGu+FqWfAq8Rw==" type="HMP.W6_B3.c3.L2.asc1"                                     rotate-z="90"  mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-189.306" ypos="0.513"   zpos="288.997"  GUID="orx7QXAWmEyoygnI2rl0fg==" type="HMP.W6_B3.c3.L2.asc1"                                     rotate-z="90"  mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-170.044" ypos="0.515"   zpos="273.470"  GUID="JaFVN+uF1E2qs51/DkCqqA==" type="HMP.W6_B3.c3.L2.asc1"                                                    mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-154.663" ypos="0.515"   zpos="256.305"  GUID="zsWT243gaU6wyE1Jlwv1ng==" type="HMP.W6_B3.c3.L2.asc1"                                     rotate-z="90"  mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-154.663" ypos="0.515"   zpos="256.305"  GUID="zsWT243gaU6wyE1Jlwv1ng==" type="HMP.W6_B3.c3.L2.asc2"                                     rotate-z="90"  inGameVisibility="0" tip-name="Lamp #2 Last Square"/>
-    <!-- Lamp Path 3 -->
-    <POI MapID="1303" xpos="-225.488" ypos="0.512"   zpos="352.110"  GUID="T7HJCdJqyU2xROwc5MjeJw==" type="HMP.W6_B3.c3.L3.asc1"                                     rotate-z="90"  mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-211.932" ypos="0.510"   zpos="344.213"  GUID="nZwO5P2tl0i+nxAUM747cg==" type="HMP.W6_B3.c3.L3.asc1"                                                    mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-212.744" ypos="0.510"   zpos="309.693"  GUID="iMGYc9JcwU2Q2AD8b2g23w==" type="HMP.W6_B3.c3.L3.asc1"                                                    mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-212.568" ypos="0.513"   zpos="274.590"  GUID="QxfJA4WZnEq8xXN3tjLMaA==" type="HMP.W6_B3.c3.L3.asc1"                                                    mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-190.187" ypos="0.512"   zpos="248.778"  GUID="Jkcei9uc70qeI/EPrK6n0Q==" type="HMP.W6_B3.c3.L3.asc1"                                     rotate-z="90"  mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-155.008" ypos="0.515"   zpos="248.878"  GUID="zQh9zQtIB0Oej/AlbgdAYA==" type="HMP.W6_B3.c3.L3.asc1"                                     rotate-z="90"  mapVisibility="0" minimapVisibility="0"/>
-    <POI MapID="1303" xpos="-155.008" ypos="0.515"   zpos="248.878"  GUID="zQh9zQtIB0Oej/AlbgdAYA==" type="HMP.W6_B3.c3.L3.asc2"                                     rotate-z="90"  inGameVisibility="0" tip-name="Lamp #3 Last Square"/>
-    <!-- Qadim Max Melee -->
-    <Trail trailData="Assets/Raids/w6b3_maxMelee1.trl"  alpha="0.65" animSpeed="0"                      type="HMP.W6_B3.c4.sc1"    texture="Assets/Boundary/RedLine.png"/>
-    <Trail trailData="Assets/Raids/w6b3_maxMelee2.trl"  alpha="0.65" animSpeed="0"                      type="HMP.W6_B3.c4.sc2"    texture="Assets/Boundary/RedLine.png"/>
-    <Trail trailData="Assets/Raids/w6b3_maxMelee3.trl"  alpha="0.65" animSpeed="0"                      type="HMP.W6_B3.c4.sc3"    texture="Assets/Boundary/RedLine.png"/>
-    <Trail trailData="Assets/Raids/w6b3_maxMelee4.trl"  alpha="0.65" animSpeed="0"                      type="HMP.W6_B3.c4.sc4"    texture="Assets/Boundary/RedLine.png"/>
+    <POI GUID="dDwbM6VclUOyYydz9EIrmQ==" type="HMP.W6_B2.c1.sc1.asc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="2l5dGNk/fkaIepAG/vrkKg==" type="HMP.W6_B2.c1.sc1.asc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="a6s5r0Y+uUGQk0p1mkbeBg==" type="HMP.W6_B2.c1.sc1.asc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qwmI/1bhEU6AugyieDB5DA==" type="HMP.W6_B2.c1.sc2.asc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="smdbvrRA5kqLSZkwPj4kkQ==" type="HMP.W6_B2.c1.sc2.asc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="P8xvuOudVE+bawacYVWD/Q==" type="HMP.W6_B2.c1.sc2.asc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    
+    <!-- ============================== Qadim ============================== -->
+    <!-- ========== Boundary ========== -->
+    <Trail trailData="Assets/Boundary/W6B3-Bound.trl" type="HMP.W6_B3.c1"/>
+    <!-- ========== Pyres (Resolution, Protection, Stability) ========== -->
+    <POI xpos="-188.502" ypos="119.641" zpos="257.282" GUID="r1GZU2Y9qUGzWscDIuiakA==" type="HMP.W6_B3.c2.sc1" iconFile="Assets/General/Reso.png"/>
+    <POI xpos="-231.717" ypos="119.567" zpos="331.625" GUID="MVp+U+9p+kW0f9OPDybNig==" type="HMP.W6_B3.c2.sc2" iconFile="Assets/General/Prot.png"/>
+    <POI xpos="-145.4"   ypos="119.605" zpos="331.606" GUID="aytz76QBXEmYh0D1q7mUnQ==" type="HMP.W6_B3.c2.sc3" iconFile="Assets/General/Stab.png"/>
+    <!-- ========== Lamp Paths ========== -->
+    <!-- Path 1 (100%) -->
+    <POI xpos="-225.263" ypos="0.512" zpos="364.238" GUID="eGF+lHzvDE+O02xI/GRbdw==" type="HMP.W6_B3.c3.L1.asc1" rotate-z="90"/>
+    <POI xpos="-189.957" ypos="0.510" zpos="363.048" GUID="hPRoLFdtk0e0dlu8NvsUew==" type="HMP.W6_B3.c3.L1.asc1" rotate-z="90"/>
+    <POI xpos="-163.740" ypos="0.510" zpos="344.665" GUID="Q9clWPiLUkqviwzndFu8vw==" type="HMP.W6_B3.c3.L1.asc1"/>
+    <POI xpos="-155.314" ypos="0.511" zpos="331.048" GUID="km5+mDoqUEGOZd8E2Cs84A==" type="HMP.W6_B3.c3.L1.asc1" rotate-z="90"/>
+    <POI xpos="-132.067" ypos="0.510" zpos="309.717" GUID="pCU6bumoDUWIwYF02DK58g==" type="HMP.W6_B3.c3.L1.asc1"/>
+    <POI xpos="-131.463" ypos="0.513" zpos="274.439" GUID="H/AciZzZbUuO5vteLpwFmg==" type="HMP.W6_B3.c3.L1.asc1"/>
+    <POI xpos="-131.463" ypos="0.513" zpos="274.439" GUID="H/AciZzZbUuO5vteLpwFmg==" type="HMP.W6_B3.c3.L1.asc2"                inGameVisibility="0" mapVisibility="1" minimapVisibility="1" tip-name="Lamp #1 Last Square"/>
+    <!-- Path 2 (66%) -->
+    <POI xpos="-239.403" ypos="0.515" zpos="344.335" GUID="rreXhNvsNkmrJMmhxG5ngw==" type="HMP.W6_B3.c3.L2.asc1"/>
+    <POI xpos="-239.807" ypos="0.515" zpos="309.902" GUID="Vl1qh65mO0i1maSPBqMHdQ==" type="HMP.W6_B3.c3.L2.asc1"/>
+    <POI xpos="-224.641" ypos="0.513" zpos="289.454" GUID="HfqqSHqG3UGu+FqWfAq8Rw==" type="HMP.W6_B3.c3.L2.asc1" rotate-z="90"/>
+    <POI xpos="-189.306" ypos="0.513" zpos="288.997" GUID="orx7QXAWmEyoygnI2rl0fg==" type="HMP.W6_B3.c3.L2.asc1" rotate-z="90"/>
+    <POI xpos="-170.044" ypos="0.515" zpos="273.470" GUID="JaFVN+uF1E2qs51/DkCqqA==" type="HMP.W6_B3.c3.L2.asc1"/>
+    <POI xpos="-154.663" ypos="0.515" zpos="256.305" GUID="zsWT243gaU6wyE1Jlwv1ng==" type="HMP.W6_B3.c3.L2.asc1" rotate-z="90"/>
+    <POI xpos="-154.663" ypos="0.515" zpos="256.305" GUID="zsWT243gaU6wyE1Jlwv1ng==" type="HMP.W6_B3.c3.L2.asc2" rotate-z="90"  inGameVisibility="0" mapVisibility="1" minimapVisibility="1" tip-name="Lamp #2 Last Square"/>
+    <!-- Path 3 (33%) -->
+    <POI xpos="-225.488" ypos="0.512" zpos="352.110" GUID="T7HJCdJqyU2xROwc5MjeJw==" type="HMP.W6_B3.c3.L3.asc1" rotate-z="90"/>
+    <POI xpos="-211.932" ypos="0.510" zpos="344.213" GUID="nZwO5P2tl0i+nxAUM747cg==" type="HMP.W6_B3.c3.L3.asc1"/>
+    <POI xpos="-212.744" ypos="0.510" zpos="309.693" GUID="iMGYc9JcwU2Q2AD8b2g23w==" type="HMP.W6_B3.c3.L3.asc1"/>
+    <POI xpos="-212.568" ypos="0.513" zpos="274.590" GUID="QxfJA4WZnEq8xXN3tjLMaA==" type="HMP.W6_B3.c3.L3.asc1"/>
+    <POI xpos="-190.187" ypos="0.512" zpos="248.778" GUID="Jkcei9uc70qeI/EPrK6n0Q==" type="HMP.W6_B3.c3.L3.asc1" rotate-z="90"/>
+    <POI xpos="-155.008" ypos="0.515" zpos="248.878" GUID="zQh9zQtIB0Oej/AlbgdAYA==" type="HMP.W6_B3.c3.L3.asc1" rotate-z="90"/>
+    <POI xpos="-155.008" ypos="0.515" zpos="248.878" GUID="zQh9zQtIB0Oej/AlbgdAYA==" type="HMP.W6_B3.c3.L3.asc2" rotate-z="90"  inGameVisibility="0" mapVisibility="1" minimapVisibility="1" tip-name="Lamp #3 Last Square"/>
+    <!-- ========== Max Melee Ranges ========== -->
+    <Trail trailData="Assets/Raids/w6b3_maxMelee1.trl" type="HMP.W6_B3.c4.sc1"/>
+    <Trail trailData="Assets/Raids/w6b3_maxMelee2.trl" type="HMP.W6_B3.c4.sc2"/>
+    <Trail trailData="Assets/Raids/w6b3_maxMelee3.trl" type="HMP.W6_B3.c4.sc3"/>
+    <Trail trailData="Assets/Raids/w6b3_maxMelee4.trl" type="HMP.W6_B3.c4.sc4"/>
   </POIs>
   
   
