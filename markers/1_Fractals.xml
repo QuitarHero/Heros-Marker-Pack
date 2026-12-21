@@ -612,9 +612,10 @@
     <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-SE_Mines1.trl"       type="HMP.F_ShO_opti.sc1.b2_1.se.asc2"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1205-B2-Clone-SE_Traps1.trl"       type="HMP.F_ShO_opti.sc1.b2_1.se.asc3"/>
     <!-- B3 - Arkk -->
-    <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Mines2.trl"   type="HMP.F_ShO_opti.sc1.b3.asc1.yasc1"/>
-    <Trail trailData="Assets/Fracs/Optimizations/M1205-B3_MinesOrb.trl" type="HMP.F_ShO_opti.sc1.b3.asc1.yasc2"/>
-    <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Traps2.trl"   type="HMP.F_ShO_opti.sc1.b3.asc2.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Mines1.trl" type="HMP.F_ShO_opti.sc1.b3.asc1.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Mines2.trl" type="HMP.F_ShO_opti.sc1.b3.asc1.yasc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Traps1.trl" type="HMP.F_ShO_opti.sc1.b3.asc2.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1205_B3_Traps2.trl" type="HMP.F_ShO_opti.sc1.b3.asc2.yasc2"/>
     <!-- ========== Artsariiv 600r Areas ========== -->
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_NW-Area.trl" type="HMP.F_ShO_opti.sc2.asc1"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_NE-Area.trl" type="HMP.F_ShO_opti.sc2.asc2"/>
