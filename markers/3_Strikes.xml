@@ -1,119 +1,133 @@
 <OverlayData>
-<!-- ========================================= ICEBROOD CONSTRUCT  ========================================================================================================================================================= -->
-  <MarkerCategory   name="HMP"      DisplayName="Hero's Pack">
-    <MarkerCategory name="StrB1_c1" DisplayName="Stack Positions" alpha="0.6"             fadeFar="2500" fadeNear="2250"                                          iconSize="0.5" rotate-x="180"    mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="sc1"    DisplayName="Phase 1"                                                                iconFile="Assets/General/dot1.png"/>
-      <MarkerCategory name="sc2"    DisplayName="Phase 2"                                                                iconFile="Assets/General/dot2.png"/>
+<!-- ========================================= ICEBROOD CONSTRUCT ========================================================================================================================================================= -->
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="StrB1_c1" DisplayName="Stack Positions" alpha="0.6" fadeFar="2500" fadeNear="2250" iconSize="0.5" MapID="1332" rotate-x="180">
+      <MarkerCategory name="sc1" DisplayName="Phase 1" iconFile="Assets/General/dot1.png"/>
+      <MarkerCategory name="sc2" DisplayName="Phase 2" iconFile="Assets/General/dot2.png"/>
     </MarkerCategory>
-    <MarkerCategory name="StrB1_c3" DisplayName="Slaying"         cull="CounterClockwise"                                                                                                          mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="sc1"    DisplayName="Cave Entrance"   alpha="0.9"             fadeFar="3000" fadeNear="2750"                                          iconSize="2.5" rotate="80,0,255" tip-description="• Sharp Stone&#xA;• Force&#xA;• Night"/>
-      <MarkerCategory name="sc2"    DisplayName="IC's Arena"                                                                                                      iconSize="2"   rotate="95,0,32"  tip-description="• Sharp Stone&#xA;• Force&#xA;• Night"/>
+    
+    <MarkerCategory name="StrB1_sy" DisplayName="Slaying" cull="CounterClockwise" MapID="1332">
+      <MarkerCategory name="sc1" DisplayName="Cave Entrance" alpha="0.9" fadeFar="3000" fadeNear="2750" iconSize="2.5" MapID="1332" rotate="80,0,255" tip-description="• Sharp Stone&#xA;• Force&#xA;• Night"/>
+      <MarkerCategory name="sc2" DisplayName="IC's Arena"                                               iconSize="2"                rotate="95,0,32"  tip-description="• Sharp Stone&#xA;• Force&#xA;• Night"/>
     </MarkerCategory>
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Phase 1 ========== -->
-    <POI MapID="1332" xpos="-782.414" ypos="158.096" zpos="-238.352" GUID="Tw4KNtW8I0Gh2F8NzMYdBQ==" type="HMP.StrB1_c1.sc1" color="27c1e8" rotate-z="30"/>
-    <POI MapID="1332" xpos="-789.622" ypos="158.096" zpos="-250.661" GUID="Yg9JJL54gUuX+JQYdgYdOg==" type="HMP.StrB1_c1.sc1" color="27c1e8" rotate-z="130"/>
-    <POI MapID="1332" xpos="-778.858" ypos="158.096" zpos="-257.841" GUID="i3mh4DwYkk+nNJD99POPWQ==" type="HMP.StrB1_c1.sc1" color="27c1e8" rotate-z="215"/>
-    <POI MapID="1332" xpos="-770.853" ypos="158.096" zpos="-244.962" GUID="T2pjWsxnWUuiEx7EujD7ZA==" type="HMP.StrB1_c1.sc1" color="27c1e8" rotate-z="-50"/>
-    <POI MapID="1332" xpos="-782.414" ypos="158.096" zpos="-238.352" GUID="Tw4KNtW8I0Gh2F8NzMYdBQ==" type="HMP.StrB1_c1.sc1" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1332" xpos="-789.622" ypos="158.096" zpos="-250.661" GUID="Yg9JJL54gUuX+JQYdgYdOg==" type="HMP.StrB1_c1.sc1" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1332" xpos="-778.858" ypos="158.096" zpos="-257.841" GUID="i3mh4DwYkk+nNJD99POPWQ==" type="HMP.StrB1_c1.sc1" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1332" xpos="-770.853" ypos="158.096" zpos="-244.962" GUID="T2pjWsxnWUuiEx7EujD7ZA==" type="HMP.StrB1_c1.sc1" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-782.414" ypos="158.096" zpos="-238.352" GUID="Tw4KNtW8I0Gh2F8NzMYdBQ==" type="HMP.StrB1_c1.sc1" color="27c1e8" rotate-z="30"/>
+    <POI xpos="-789.622" ypos="158.096" zpos="-250.661" GUID="Yg9JJL54gUuX+JQYdgYdOg==" type="HMP.StrB1_c1.sc1" color="27c1e8" rotate-z="130"/>
+    <POI xpos="-778.858" ypos="158.096" zpos="-257.841" GUID="i3mh4DwYkk+nNJD99POPWQ==" type="HMP.StrB1_c1.sc1" color="27c1e8" rotate-z="215"/>
+    <POI xpos="-770.853" ypos="158.096" zpos="-244.962" GUID="T2pjWsxnWUuiEx7EujD7ZA==" type="HMP.StrB1_c1.sc1" color="27c1e8" rotate-z="-50"/>
+    <POI xpos="-782.414" ypos="158.096" zpos="-238.352" GUID="Tw4KNtW8I0Gh2F8NzMYdBQ==" type="HMP.StrB1_c1.sc1" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-789.622" ypos="158.096" zpos="-250.661" GUID="Yg9JJL54gUuX+JQYdgYdOg==" type="HMP.StrB1_c1.sc1" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-778.858" ypos="158.096" zpos="-257.841" GUID="i3mh4DwYkk+nNJD99POPWQ==" type="HMP.StrB1_c1.sc1" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-770.853" ypos="158.096" zpos="-244.962" GUID="T2pjWsxnWUuiEx7EujD7ZA==" type="HMP.StrB1_c1.sc1" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
     <!-- ========== Phase 2 ========== -->
-    <POI MapID="1332" xpos="-789.151" ypos="158.096" zpos="-243.869" GUID="2izJPP+XKkOa0OY+5BlQSw==" type="HMP.StrB1_c1.sc2" color="27c1e8" rotate-z="40"/>
-    <POI MapID="1332" xpos="-784.851" ypos="158.096" zpos="-256.424" GUID="OEKRwLVYOkubIUER2kpIeQ==" type="HMP.StrB1_c1.sc2" color="27c1e8" rotate-z="135"/>
-    <POI MapID="1332" xpos="-771.402" ypos="158.096" zpos="-251.962" GUID="mCMSe49v6kaL+q++1jLH3A==" type="HMP.StrB1_c1.sc2" color="27c1e8" rotate-z="215"/>
-    <POI MapID="1332" xpos="-776.661" ypos="158.096" zpos="-238.666" GUID="nOtLOKT+A0aMDHkjYISRgA==" type="HMP.StrB1_c1.sc2" color="27c1e8" rotate-z="-50"/>
-    <POI MapID="1332" xpos="-789.151" ypos="158.096" zpos="-243.869" GUID="2izJPP+XKkOa0OY+5BlQSw==" type="HMP.StrB1_c1.sc2" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1332" xpos="-784.851" ypos="158.096" zpos="-256.424" GUID="OEKRwLVYOkubIUER2kpIeQ==" type="HMP.StrB1_c1.sc2" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1332" xpos="-771.402" ypos="158.096" zpos="-251.962" GUID="mCMSe49v6kaL+q++1jLH3A==" type="HMP.StrB1_c1.sc2" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1332" xpos="-776.661" ypos="158.096" zpos="-238.666" GUID="nOtLOKT+A0aMDHkjYISRgA==" type="HMP.StrB1_c1.sc2" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
-    <!-- ========== Slaying ========== -->
-    <POI MapID="1332" xpos="-781.270" ypos="85.4864" zpos="-615.795" GUID="D7Zt1MJt8U+0iOrxOMef3g==" type="HMP.StrB1_c3.sc1"                              iconFile="Assets/Strikes/Slaying/IC.png"/>
-    <POI MapID="1332" xpos="-781.270" ypos="71.4864" zpos="-615.795" GUID="DhNjqgFU0kK7xoDYC3nnzg==" type="HMP.StrB1_c3.sc1"                              iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
+    <POI xpos="-789.151" ypos="158.096" zpos="-243.869" GUID="2izJPP+XKkOa0OY+5BlQSw==" type="HMP.StrB1_c1.sc2" color="27c1e8" rotate-z="40"/>
+    <POI xpos="-784.851" ypos="158.096" zpos="-256.424" GUID="OEKRwLVYOkubIUER2kpIeQ==" type="HMP.StrB1_c1.sc2" color="27c1e8" rotate-z="135"/>
+    <POI xpos="-771.402" ypos="158.096" zpos="-251.962" GUID="mCMSe49v6kaL+q++1jLH3A==" type="HMP.StrB1_c1.sc2" color="27c1e8" rotate-z="215"/>
+    <POI xpos="-776.661" ypos="158.096" zpos="-238.666" GUID="nOtLOKT+A0aMDHkjYISRgA==" type="HMP.StrB1_c1.sc2" color="27c1e8" rotate-z="-50"/>
+    <POI xpos="-789.151" ypos="158.096" zpos="-243.869" GUID="2izJPP+XKkOa0OY+5BlQSw==" type="HMP.StrB1_c1.sc2" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-784.851" ypos="158.096" zpos="-256.424" GUID="OEKRwLVYOkubIUER2kpIeQ==" type="HMP.StrB1_c1.sc2" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-771.402" ypos="158.096" zpos="-251.962" GUID="mCMSe49v6kaL+q++1jLH3A==" type="HMP.StrB1_c1.sc2" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-776.661" ypos="158.096" zpos="-238.666" GUID="nOtLOKT+A0aMDHkjYISRgA==" type="HMP.StrB1_c1.sc2" alpha="0.35"   iconFile="Assets/General/dot-border.png"/>
     
-    <POI MapID="1332" xpos="-796.919" ypos="160.790" zpos="-282.519" GUID="I9YONiTfnE22ebTCxSnvmg==" type="HMP.StrB1_c3.sc2" fadeFar="850" fadeNear="750" iconFile="Assets/Strikes/Slaying/IC.png"/>
-    <POI MapID="1332" xpos="-796.919" ypos="146.790" zpos="-282.519" GUID="OkGII8N1zE6toXF7AXSgqQ==" type="HMP.StrB1_c3.sc2" fadeFar="950" fadeNear="850" iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
+    <!-- ========== Slaying ========== -->
+    <POI xpos="-781.270" ypos="85.4864" zpos="-615.795" GUID="D7Zt1MJt8U+0iOrxOMef3g==" type="HMP.StrB1_sy.sc1"                              iconFile="Assets/Strikes/Slaying/IC.png"/>
+    <POI xpos="-781.270" ypos="71.4864" zpos="-615.795" GUID="DhNjqgFU0kK7xoDYC3nnzg==" type="HMP.StrB1_sy.sc1"                              iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
+    <POI xpos="-796.919" ypos="160.790" zpos="-282.519" GUID="I9YONiTfnE22ebTCxSnvmg==" type="HMP.StrB1_sy.sc2" fadeFar="850" fadeNear="750" iconFile="Assets/Strikes/Slaying/IC.png"/>
+    <POI xpos="-796.919" ypos="146.790" zpos="-282.519" GUID="OkGII8N1zE6toXF7AXSgqQ==" type="HMP.StrB1_sy.sc2" fadeFar="950" fadeNear="850" iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
   </POIs>
   
 <!-- ========================================= FALLEN VOICE / CLAW ========================================================================================================================================================= -->
-  <MarkerCategory   name="HMP"      DisplayName="Hero's Pack">
-    <MarkerCategory name="StrB2_c1" DisplayName="Boundary"                               fadeFar="700"  fadeNear="575"  texture="Assets/Boundary/RedLine.png"    trailScale="1.5"                 mapVisibility="0" minimapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;dsappears on Combat Start"/>
-    <MarkerCategory name="StrB2_c2" DisplayName="Boss Positions"                         fadeFar="4000" fadeNear="3750"                                                         rotate-x="180"    mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory name="StrB2_c3" DisplayName="Slaying"        cull="CounterClockwise" fadeFar="800"  fadeNear="650"                                           iconSize="1.4" rotate="96,0,155" mapVisibility="0" minimapVisibility="0" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="StrB2_c1" DisplayName="Boundary"       alpha="0.75" animSpeed="0" fadeFar="700"  fadeNear="575"  texture="Assets/Boundary/RedLine.png" MapID="1346" trailScale="1.5"                script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;dsappears on Combat Start"/>
+    <MarkerCategory name="StrB2_c2" DisplayName="Boss Positions"                            fadeFar="4000" fadeNear="3750"                                       MapID="1346"                  rotate-x="180"/>
+    
+    <MarkerCategory name="StrB2_sy" DisplayName="Slaying" cull="CounterClockwise" fadeFar="800" fadeNear="650" iconSize="1.4" MapID="1346" rotate="96,0,155" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Boundary ========== -->
-    <Trail trailData="Assets/Boundary/StrB2-Bound.trl" animSpeed="0" alpha="0.75"                 type="HMP.StrB2_c1"/>
+    <Trail trailData="Assets/Boundary/StrB2-Bound.trl" type="HMP.StrB2_c1"/>
     <!-- ========== Boss Positions ========== -->
-    <POI MapID="1346" xpos="-8.690" ypos="178.538" zpos="-5.287"  GUID="L3sEHR2sAkKFOhct1KhGyg==" type="HMP.StrB2_c2" iconFile="Assets/Strikes/pos1.png" iconSize="0.75" rotate-z="275"/>
-    <POI MapID="1346" xpos="16.201" ypos="178.112" zpos="22.438"  GUID="WGt9DHoBdECZoamIeyJXkw==" type="HMP.StrB2_c2" iconFile="Assets/Strikes/pos2.png" iconSize="1.25" rotate-z="177"/>
-    <POI MapID="1346" xpos="43.213" ypos="178.338" zpos="-1.512"  GUID="FaYhk7qPsE6w0acLCb7UHQ==" type="HMP.StrB2_c2" iconFile="Assets/Strikes/pos3.png" iconSize="1.25" rotate-z="87"/>
+    <POI xpos="-8.690" ypos="178.538" zpos="-5.287"  GUID="L3sEHR2sAkKFOhct1KhGyg==" type="HMP.StrB2_c2" iconFile="Assets/Strikes/pos1.png" iconSize="0.75" rotate-z="275"/>
+    <POI xpos="16.201" ypos="178.112" zpos="22.438"  GUID="WGt9DHoBdECZoamIeyJXkw==" type="HMP.StrB2_c2" iconFile="Assets/Strikes/pos2.png" iconSize="1.25" rotate-z="177"/>
+    <POI xpos="43.213" ypos="178.338" zpos="-1.512"  GUID="FaYhk7qPsE6w0acLCb7UHQ==" type="HMP.StrB2_c2" iconFile="Assets/Strikes/pos3.png" iconSize="1.25" rotate-z="87"/>
+    
     <!-- ========== Slaying ========== -->
-    <POI MapID="1346" xpos="65.859" ypos="179.483" zpos="-26.838" GUID="dRYbC3QTvECx6asow5KknQ==" type="HMP.StrB2_c3" iconFile="Assets/Strikes/Slaying/KB.png"/>
-    <POI MapID="1346" xpos="65.859" ypos="165.483" zpos="-26.838" GUID="YTQu5jUg+0SAikOG52gvew==" type="HMP.StrB2_c3" iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
+    <POI xpos="65.859" ypos="179.483" zpos="-26.838" GUID="dRYbC3QTvECx6asow5KknQ==" type="HMP.StrB2_sy" iconFile="Assets/Strikes/Slaying/KB.png"/>
+    <POI xpos="65.859" ypos="165.483" zpos="-26.838" GUID="YTQu5jUg+0SAikOG52gvew==" type="HMP.StrB2_sy" iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
   </POIs>
 
 <!-- ========================================= FRAENIR OF JORMAG =========================================================================================================================================================== -->
-  <MarkerCategory   name="HMP"      DisplayName="Hero's Pack">
-    <MarkerCategory name="StrB3_c1" DisplayName="Boundary"                               fadeFar="800"  fadeNear="675"  texture="Assets/Boundary/RedLine.png"     trailScale="1.5"                 mapVisibility="0" minimapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-    <MarkerCategory name="StrB3_c2" DisplayName="Stack Spots" alpha="0.6" color="34f1fa" fadeFar="4000" fadeNear="3750" iconFile="Assets/General/dot.png"         iconSize="0.5"  rotate-x="180"   mapVisibility="0" minimapVisibility="0"/>
-    <MarkerCategory name="StrB3_c3" DisplayName="Slaying"     cull="CounterClockwise"    fadeFar="1000" fadeNear="850"                                            iconSize="2.25" rotate="90,0,35" mapVisibility="0" minimapVisibility="0" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="StrB3_c1" DisplayName="Boundary"    alpha="0.75" animSpeed="0"                                        fadeFar="800"  fadeNear="675"  texture="Assets/Boundary/RedLine.png" trailScale="1.5"                 script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+    <MarkerCategory name="StrB3_c2" DisplayName="Stack Spots" alpha="0.6"                color="34f1fa"                         fadeFar="4000" fadeNear="3750" iconFile="Assets/General/dot.png"     iconSize="0.5"  rotate-x="180"/>
+    
+    <MarkerCategory name="StrB3_sy" DisplayName="Slaying"                                               cull="CounterClockwise" fadeFar="1000" fadeNear="850"                                        iconSize="2.25" rotate="90,0,35" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Boundary ========== -->
-    <Trail trailData="Assets/Boundary/StrB3-Bound.trl" animSpeed="0" alpha="0.75"                  type="HMP.StrB3_c1"/>
+    <Trail trailData="Assets/Boundary/StrB3-Bound.trl" type="HMP.StrB3_c1"/>
     <!-- ========== IC Markers ========== -->
-    <POI MapID="1341" xpos="16.215" ypos="178.325" zpos="-2.602"  GUID="0JlsA3MrVkadrzakJXHcKw==" type="HMP.StrB3_c2"/>
-    <POI MapID="1341" xpos="11.345" ypos="178.325" zpos="1.620"   GUID="B8UNMpf3y0aMfaaj07+PJg==" type="HMP.StrB3_c2"/>
+    <POI xpos="16.215" ypos="178.325" zpos="-2.602"  GUID="0JlsA3MrVkadrzakJXHcKw==" type="HMP.StrB3_c2"/>
+    <POI xpos="11.345" ypos="178.325" zpos="1.620"   GUID="B8UNMpf3y0aMfaaj07+PJg==" type="HMP.StrB3_c2"/>
+    
     <!-- ========== Slaying ========== -->
-    <POI MapID="1341" xpos="71.854" ypos="180.871" zpos="-31.525" GUID="+NP39xQHIECbPsO9PYsiUw==" type="HMP.StrB3_c3" iconFile="Assets/Strikes/Slaying/FoJ.png"/>
-    <POI MapID="1341" xpos="71.854" ypos="166.871" zpos="-31.525" GUID="yaD8OGBu3UuGacqkPLeVhQ==" type="HMP.StrB3_c3" iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
+    <POI xpos="71.854" ypos="180.871" zpos="-31.525" GUID="+NP39xQHIECbPsO9PYsiUw==" type="HMP.StrB3_sy" iconFile="Assets/Strikes/Slaying/FoJ.png"/>
+    <POI xpos="71.854" ypos="166.871" zpos="-31.525" GUID="yaD8OGBu3UuGacqkPLeVhQ==" type="HMP.StrB3_sy" iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
   </POIs>
 
 <!-- ========================================= BONESKINNER ================================================================================================================================================================= -->
   <MarkerCategory   name="HMP"      DisplayName="Hero's Pack">
-    <MarkerCategory name="StrB4_c1" DisplayName="Boundary"                                        fadeFar="500"  fadeNear="375"  trailScale="1.5"              mapVisibility="0" minimapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-    <MarkerCategory name="StrB4_c2" DisplayName="Torches"  color="66A144" cull="CounterClockwise" fadeFar="4000" fadeNear="3750" iconSize="1" rotate-x="90"/>
-    <MarkerCategory name="StrB4_c3" DisplayName="Slaying"                 cull="CounterClockwise" fadeFar="1200" fadeNear="1050" iconSize="2.25" rotate="90,0,35" mapVisibility="0" minimapVisibility="0" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
+    <MarkerCategory name="StrB4_c1" DisplayName="Boundary" alpha="0.75" animSpeed="0"                                        fadeFar="500"  fadeNear="375"  texture="Assets/Boundary/RedLine.png" trailScale="1.5" MapID="1339"                                                       script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+    <MarkerCategory name="StrB4_c2" DisplayName="Torches"                             color="66A144" cull="CounterClockwise" fadeFar="4000" fadeNear="3750"                                       iconSize="1"     MapID="1339" rotate-x="90" mapVisibility="1" minimapVisibility="1"/>
+    
+    <MarkerCategory name="StrB4_sy" DisplayName="Slaying" cull="CounterClockwise" fadeFar="1200" fadeNear="1050" iconSize="2.25" MapID="1339" rotate="90,0,35" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Boundary ========== -->
-    <Trail trailData="Assets/Boundary/StrB4-Bound.trl" animSpeed="0" alpha="0.75"                    type="HMP.StrB4_c1" texture="Assets/Boundary/RedLine.png"/>
+    <Trail trailData="Assets/Boundary/StrB4-Bound.trl" type="HMP.StrB4_c1"/>
     <!-- ========== Torches ========== -->
-    <POI MapID="1339" xpos="45.121"  ypos="179.836" zpos="-3.009"  GUID="fJGkuCKCEUSZuadJa7cAvw==" type="HMP.StrB4_c2" iconFile="Assets/General/1.png" rotate-z="90"  tip-name="1/2 are destroyed&#xA;first with low DPS"/>
-    <POI MapID="1339" xpos="-13.409" ypos="179.819" zpos="-2.181"  GUID="0zHg0NSWNk+DW9V8koJWHw==" type="HMP.StrB4_c2" iconFile="Assets/General/2.png" rotate-z="270" tip-name="1/2 are destroyed&#xA;first with low DPS"/>
-    <POI MapID="1339" xpos="32.780"  ypos="179.712" zpos="-26.875" GUID="1DI2Cfms2kaoC7O2wNcWFw==" type="HMP.StrB4_c2" iconFile="Assets/General/3.png" rotate-z="35"  tip-name="3/4 are destroyed&#xA;second with low DPS"/>
-    <POI MapID="1339" xpos="0.291"   ypos="179.786" zpos="22.614"  GUID="g7En932TFEqELhm3OZM6Hg==" type="HMP.StrB4_c2" iconFile="Assets/General/4.png" rotate-z="220" tip-name="3/4 are destroyed&#xA;second with low DPS"/>
-    <POI MapID="1339" xpos="3.416"   ypos="179.711" zpos="-28.427" GUID="wTquuH1PdkO8Vvld1UScaQ==" type="HMP.StrB4_c2" iconFile="Assets/General/5.png" rotate-z="-25" tip-name="5/6 are destroyed&#xA;third with low DPS"/>
-    <POI MapID="1339" xpos="32.281"  ypos="179.845" zpos="21.882"  GUID="I9wCdHuBF0mbDqQEkpxhpg==" type="HMP.StrB4_c2" iconFile="Assets/General/6.png" rotate-z="145" tip-name="5/6 are destroyed&#xA;third with low DPS"/>
+    <POI xpos="45.121"  ypos="179.836" zpos="-3.009"  GUID="fJGkuCKCEUSZuadJa7cAvw==" type="HMP.StrB4_c2" iconFile="Assets/General/1.png" rotate-z="90"  tip-name="1/2 are destroyed&#xA;first with low DPS"/>
+    <POI xpos="-13.409" ypos="179.819" zpos="-2.181"  GUID="0zHg0NSWNk+DW9V8koJWHw==" type="HMP.StrB4_c2" iconFile="Assets/General/2.png" rotate-z="270" tip-name="1/2 are destroyed&#xA;first with low DPS"/>
+    <POI xpos="32.780"  ypos="179.712" zpos="-26.875" GUID="1DI2Cfms2kaoC7O2wNcWFw==" type="HMP.StrB4_c2" iconFile="Assets/General/3.png" rotate-z="35"  tip-name="3/4 are destroyed&#xA;second with low DPS"/>
+    <POI xpos="0.291"   ypos="179.786" zpos="22.614"  GUID="g7En932TFEqELhm3OZM6Hg==" type="HMP.StrB4_c2" iconFile="Assets/General/4.png" rotate-z="220" tip-name="3/4 are destroyed&#xA;second with low DPS"/>
+    <POI xpos="3.416"   ypos="179.711" zpos="-28.427" GUID="wTquuH1PdkO8Vvld1UScaQ==" type="HMP.StrB4_c2" iconFile="Assets/General/5.png" rotate-z="-25" tip-name="5/6 are destroyed&#xA;third with low DPS"/>
+    <POI xpos="32.281"  ypos="179.845" zpos="21.882"  GUID="I9wCdHuBF0mbDqQEkpxhpg==" type="HMP.StrB4_c2" iconFile="Assets/General/6.png" rotate-z="145" tip-name="5/6 are destroyed&#xA;third with low DPS"/>
+    
     <!-- ========== Slaying ========== -->
-    <POI MapID="1339" xpos="71.854"  ypos="180.903" zpos="-31.525" GUID="TOvCGnLtDEGax15Od7qVdQ==" type="HMP.StrB4_c3" iconFile="Assets/Strikes/Slaying/BS.png"/>
-    <POI MapID="1339" xpos="71.854"  ypos="166.903" zpos="-31.525" GUID="/kEM8LUFnk2aamRPmL6Tjw==" type="HMP.StrB4_c3" iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
+    <POI xpos="71.854" ypos="180.903" zpos="-31.525" GUID="TOvCGnLtDEGax15Od7qVdQ==" type="HMP.StrB4_sy" iconFile="Assets/Strikes/Slaying/BS.png"/>
+    <POI xpos="71.854" ypos="166.903" zpos="-31.525" GUID="/kEM8LUFnk2aamRPmL6Tjw==" type="HMP.StrB4_sy" iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
   </POIs>
   
 <!-- ========================================= WHISPER OF JORMAG =========================================================================================================================================================== -->
-  <MarkerCategory   name="HMP"      DisplayName="Hero's Pack">
-    <MarkerCategory name="StrB5_c1" DisplayName="Directions" color="1fc4ed" cull="CounterClockwise" fadeFar="2500" fadeNear="2250" iconSize="1"   rotate-x="90"/>
-    <MarkerCategory name="StrB5_c2" DisplayName="Slaying"                   cull="CounterClockwise" fadeFar="1250" fadeNear="1100" iconSize="1.5" rotate="140,0,85" mapVisibility="0" minimapVisibility="0" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
-    <MarkerCategory name="StrB5_c3" DisplayName="Max Melee"  defaultToggle="0"                      fadeFar="300"  fadeNear="250"  trailScale="1.5">
-      <MarkerCategory name="sc1"    DisplayName="Phase 1"/>
-      <MarkerCategory name="sc2"    DisplayName="Phases 2/3"/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="StrB5_c1" DisplayName="Directions"               color="1fc4ed" cull="CounterClockwise"                   fadeFar="2500" fadeNear="2250"                                       iconSize="1"     MapID="1359" rotate-x="90"/>
+    <MarkerCategory name="StrB5_c3" DisplayName="Max Melee"  animSpeed="0"                                        defaultToggle="0" fadeFar="300"  fadeNear="250"  texture="Assets/Boundary/RedLine.png" trailScale="1.5" MapID="1359">
+      <MarkerCategory name="sc1" DisplayName="Phase 1"    alpha="0.35"/>
+      <MarkerCategory name="sc2" DisplayName="Phases 2/3" alpha="0.6"/>
     </MarkerCategory>
+    
+    <MarkerCategory name="StrB5_sy" DisplayName="Slaying" cull="CounterClockwise" fadeFar="1250" fadeNear="1100" iconSize="1.5" MapID="1359" rotate="140,0,85" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Directions ========== -->
-    <POI MapID="1359" xpos="2.320"   ypos="54.296" zpos="66.525"  GUID="mUuPysgaDUKNgxz3vs3POQ==" type="HMP.StrB5_c1"     iconFile="Assets/General/n.png"             rotate-z="170" tip-name="North"/>
-    <POI MapID="1359" xpos="1.285"   ypos="54.296" zpos="11.692"  GUID="uCkpIqw1OkutzJ5j2U4+Bg==" type="HMP.StrB5_c1"     iconFile="Assets/General/s.png"                            tip-name="South"/>
-    <POI MapID="1359" xpos="27.831"  ypos="54.296" zpos="39.954"  GUID="jM1djHOvL0qKeJEqoscURQ==" type="HMP.StrB5_c1"     iconFile="Assets/General/e.png"             rotate-z="90"  tip-name="East"/>
-    <POI MapID="1359" xpos="-27.287" ypos="54.296" zpos="39.777"  GUID="W95eoXEAJkWp5ExvtG7IYg==" type="HMP.StrB5_c1"     iconFile="Assets/General/w.png"             rotate-z="-90" tip-name="West"/>
-    <!-- ========== Slaying ========== -->
-    <POI MapID="1359" xpos="10.667"  ypos="68.310" zpos="-42.808" GUID="z3cNrJbGg0WYeMLd6nezJw==" type="HMP.StrB5_c2"     iconFile="Assets/Strikes/Slaying/WoJ.png"/>
-    <POI MapID="1359" xpos="10.667"  ypos="54.310" zpos="-42.808" GUID="PsQI8HPQw0KyoNODm0n4kA==" type="HMP.StrB5_c2"     iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
+    <POI xpos="2.320"   ypos="54.296" zpos="66.525" GUID="mUuPysgaDUKNgxz3vs3POQ==" type="HMP.StrB5_c1" iconFile="Assets/General/n.png" rotate-z="170" tip-name="North"/>
+    <POI xpos="1.285"   ypos="54.296" zpos="11.692" GUID="uCkpIqw1OkutzJ5j2U4+Bg==" type="HMP.StrB5_c1" iconFile="Assets/General/s.png"                tip-name="South"/>
+    <POI xpos="27.831"  ypos="54.296" zpos="39.954" GUID="jM1djHOvL0qKeJEqoscURQ==" type="HMP.StrB5_c1" iconFile="Assets/General/e.png" rotate-z="90"  tip-name="East"/>
+    <POI xpos="-27.287" ypos="54.296" zpos="39.777" GUID="W95eoXEAJkWp5ExvtG7IYg==" type="HMP.StrB5_c1" iconFile="Assets/General/w.png" rotate-z="-90" tip-name="West"/>
     <!-- ========== Max Melee ========== -->
-    <Trail trailData="Assets/Strikes/B5-atkRange_max_1.trl" alpha="0.35" animSpeed="0"            type="HMP.StrB5_c3.sc1" texture="Assets/Boundary/RedLine.png"/>
-    <Trail trailData="Assets/Strikes/B5-atkRange_max_2.trl" alpha="0.6"  animSpeed="0"            type="HMP.StrB5_c3.sc2" texture="Assets/Boundary/RedLine.png"/>
+    <Trail trailData="Assets/Strikes/B5-atkRange_max_1.trl" type="HMP.StrB5_c3.sc1"/>
+    <Trail trailData="Assets/Strikes/B5-atkRange_max_2.trl" type="HMP.StrB5_c3.sc2"/>
+    
+    <!-- ========== Slaying ========== -->
+    <POI xpos="10.667" ypos="68.310" zpos="-42.808" GUID="z3cNrJbGg0WYeMLd6nezJw==" type="HMP.StrB5_sy" iconFile="Assets/Strikes/Slaying/WoJ.png"/>
+    <POI xpos="10.667" ypos="54.310" zpos="-42.808" GUID="PsQI8HPQw0KyoNODm0n4kA==" type="HMP.StrB5_sy" iconFile="Assets/Strikes/Slaying/IbsBG.png" heightOffset="15.5"/>
   </POIs>
   
 <!-- ========================================= COLD WAR ==================================================================================================================================================================== -->
