@@ -246,108 +246,110 @@
   
   
 <!-- ======================================== SALVATION PASS =============================================================================================================================================================== -->
-  <MarkerCategory       name="HMP"   DisplayName="Hero's Pack">
-    <MarkerCategory     name="W2_B1" DisplayName="Slothasor"      fadeFar="3500" fadeNear="3250" iconSize="1"                                     mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory   name="c1"    DisplayName="Numbers"/>        
-      <MarkerCategory   name="c2"    DisplayName="Shroom Paths"   behavior="4" defaultToggle="0" iconSize="0.4" resetLength="59" triggerRange="5" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory   name="sc2"   DisplayName="Inner Strat">
-        <MarkerCategory name="m1"    DisplayName="Mushroom 1"/>
-        <MarkerCategory name="m2"    DisplayName="Mushroom 2"/>
-        <MarkerCategory name="m3"    DisplayName="Mushroom 3"/>
-        <MarkerCategory name="m4"    DisplayName="Mushroom 4"/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="W2_B1" DisplayName="Slothasor" fadeFar="3500" fadeNear="3250" iconSize="1" MapID="1149">
+      <MarkerCategory name="c1" DisplayName="Numbers"/>        
+      <MarkerCategory name="c2" DisplayName="Shroom Paths" behavior="4" defaultToggle="0" iconSize="0.4" resetLength="59" triggerRange="5">
+      <MarkerCategory name="sc2" DisplayName="Inner Strat">
+        <MarkerCategory name="m1" DisplayName="Mushroom 1"/>
+        <MarkerCategory name="m2" DisplayName="Mushroom 2"/>
+        <MarkerCategory name="m3" DisplayName="Mushroom 3"/>
+        <MarkerCategory name="m4" DisplayName="Mushroom 4"/>
       </MarkerCategory>
-      <MarkerCategory   name="sc3"   DisplayName="Outer Strat">
-        <MarkerCategory name="m1"    DisplayName="Mushroom 1"/>
-        <MarkerCategory name="m2"    DisplayName="Mushroom 2"/>
-        <MarkerCategory name="m3"    DisplayName="Mushroom 3"/>
-        <MarkerCategory name="m4"    DisplayName="Mushroom 4"/>
+      <MarkerCategory name="sc3" DisplayName="Outer Strat">
+        <MarkerCategory name="m1" DisplayName="Mushroom 1"/>
+        <MarkerCategory name="m2" DisplayName="Mushroom 2"/>
+        <MarkerCategory name="m3" DisplayName="Mushroom 3"/>
+        <MarkerCategory name="m4" DisplayName="Mushroom 4"/>
       </MarkerCategory>
-      <MarkerCategory   name="sc4"   DisplayName="Center Strat">
-        <MarkerCategory name="m1"    DisplayName="Mushroom 1"/>
-        <MarkerCategory name="m2"    DisplayName="Mushroom 2"/>
-        <MarkerCategory name="m3"    DisplayName="Mushroom 3"/>
-        <MarkerCategory name="m4"    DisplayName="Mushroom 4"/>
+      <MarkerCategory name="sc4" DisplayName="Center Strat">
+        <MarkerCategory name="m1" DisplayName="Mushroom 1"/>
+        <MarkerCategory name="m2" DisplayName="Mushroom 2"/>
+        <MarkerCategory name="m3" DisplayName="Mushroom 3"/>
+        <MarkerCategory name="m4" DisplayName="Mushroom 4"/>
       </MarkerCategory>
-      <MarkerCategory   name="sc5"   DisplayName="Minimal Eating">
-        <MarkerCategory name="m1"    DisplayName="Mushroom 1"/>
-        <MarkerCategory name="m2"    DisplayName="Mushroom 2"/>
-        <MarkerCategory name="m3"    DisplayName="Mushroom 3"/>
+      <MarkerCategory name="sc5" DisplayName="Minimal Eating">
+        <MarkerCategory name="m1" DisplayName="Mushroom 1"/>
+        <MarkerCategory name="m2" DisplayName="Mushroom 2"/>
+        <MarkerCategory name="m3" DisplayName="Mushroom 3"/>
       </MarkerCategory>          
     </MarkerCategory>
     </MarkerCategory>
-    <MarkerCategory     name="W2_B2" DisplayName="Trio"           fadeFar="4750" fadeNear="4500"                                                  mapVisibility="0" minimapVisibility="0" tip-description="If lua scripts are enabled,&#xA;Bee/Oil markers disappear on Combat Start"/>
-    <MarkerCategory     name="W2_B3" DisplayName="Matthias"       fadeFar="2750" fadeNear="2500"                                                  mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory   name="c1"    DisplayName="Boundary"       fadeFar="475"  fadeNear="350"  trailScale="1.5"                                 script-filter="combatFade"              tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-      <MarkerCategory   name="c2"    DisplayName="Wells" cull="CounterClockwise" iconSize="0.5"  rotate-x="125"/>
+    <MarkerCategory name="W2_B2" DisplayName="Trio"     fadeFar="4750" fadeNear="4500" MapID="1149" tip-description="If lua scripts are enabled,&#xA;Bee/Oil markers disappear on Combat Start"/>
+    <MarkerCategory name="W2_B3" DisplayName="Matthias" fadeFar="2750" fadeNear="2500" MapID="1149">
+      <MarkerCategory name="c1" DisplayName="Boundary" alpha="0.75" animSpeed="0"                         fadeFar="475" fadeNear="350" texture="Assets/Boundary/RedLine.png" trailScale="1.5"                script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+      <MarkerCategory name="c2" DisplayName="Wells"                               cull="CounterClockwise"                                                                    iconSize="0.5"   rotate-x="125"/>
     </MarkerCategory>
   </MarkerCategory>
   <POIs>
     <!-- ========== Slothasor ========== -->
     <!-- Mushroom Numbers -->
-    <POI MapID="1149" xpos="208.928"  ypos="4.933"  zpos="25.562"   GUID="orHk62LZ8EyzraKa0gGXKg==" type="HMP.W2_B1.c1"                             iconFile="Assets/General/1.png"/>
-    <POI MapID="1149" xpos="174.839"  ypos="2.414"  zpos="-9.068"   GUID="FYA1LPmOl0SeX4qUTWMoyw==" type="HMP.W2_B1.c1"                             iconFile="Assets/General/2.png"/>
-    <POI MapID="1149" xpos="192.947"  ypos="0.846"  zpos="-35.956"  GUID="y/MQHT7wCkagUkPZlpFa6A==" type="HMP.W2_B1.c1"                             iconFile="Assets/General/3.png"/>
-    <POI MapID="1149" xpos="224.945"  ypos="-0.177" zpos="-13.404"  GUID="K4lINKdqcEeKpuQMv9sU1g==" type="HMP.W2_B1.c1"                             iconFile="Assets/General/4.png"/>
+    <POI xpos="208.928" ypos="4.933"  zpos="25.562"  GUID="orHk62LZ8EyzraKa0gGXKg==" type="HMP.W2_B1.c1" iconFile="Assets/General/1.png"/>
+    <POI xpos="174.839" ypos="2.414"  zpos="-9.068"  GUID="FYA1LPmOl0SeX4qUTWMoyw==" type="HMP.W2_B1.c1" iconFile="Assets/General/2.png"/>
+    <POI xpos="192.947" ypos="0.846"  zpos="-35.956" GUID="y/MQHT7wCkagUkPZlpFa6A==" type="HMP.W2_B1.c1" iconFile="Assets/General/3.png"/>
+    <POI xpos="224.945" ypos="-0.177" zpos="-13.404" GUID="K4lINKdqcEeKpuQMv9sU1g==" type="HMP.W2_B1.c1" iconFile="Assets/General/4.png"/>
     <!-- ===== Eating Paths ===== -->
     <!-- Inner Strat -->
-    <POI MapID="1149" xpos="207.705"  ypos="2.167"  zpos="14.863"   GUID="VSr7cNnz90CtE9yc0N0MEQ==" type="HMP.W2_B1.c2.sc2.m1"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="200.222"  ypos="1.171"  zpos="7.165"    GUID="P5Fo9fxtLEGhaPAq2yk3xA==" type="HMP.W2_B1.c2.sc2.m1"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="199.235"  ypos="0.445"  zpos="-6.139"   GUID="DgOT1T/Fj0+hvh4ntZUjIA==" type="HMP.W2_B1.c2.sc2.m1"                      iconFile="Assets/Raids/Mushy3.png"/>
-    <POI MapID="1149" xpos="187.797"  ypos="1.011"  zpos="-8.577"   GUID="8xijJCElYUSf28prk8UTmg==" type="HMP.W2_B1.c2.sc2.m1"                      iconFile="Assets/Raids/Mushy4.png"/>
-    <POI MapID="1149" xpos="177.11"   ypos="0.950"  zpos="-27.753"  GUID="KTYhnVkb40KYdBKCzzIsEA==" type="HMP.W2_B1.c2.sc2.m2"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="189.093"  ypos="0.453"  zpos="-19.121"  GUID="ZweG42PbiUuk+tgDAGxfsQ==" type="HMP.W2_B1.c2.sc2.m2"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="190.299"  ypos="0.531"  zpos="-33.916"  GUID="eVmBj3JgJEO/aSXv/kPqyg==" type="HMP.W2_B1.c2.sc2.m2"                      iconFile="Assets/Raids/Mushy3.png"/>
-    <POI MapID="1149" xpos="200.454"  ypos="-0.225" zpos="-20.464"  GUID="MnVFsJD/CkywT+LS/yqaIQ==" type="HMP.W2_B1.c2.sc2.m3"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="212.753"  ypos="-0.555" zpos="-23.973"  GUID="D1gkyzsCKUC9eTmorMIGUA==" type="HMP.W2_B1.c2.sc2.m3"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="212.396"  ypos="-0.060" zpos="-12.361"  GUID="Pnk9mQ0i3k2PtP5B3/1grw==" type="HMP.W2_B1.c2.sc2.m3"                      iconFile="Assets/Raids/Mushy3.png"/>
-    <POI MapID="1149" xpos="224.416"  ypos="0.250"  zpos="-1.644"   GUID="/GjTtgRYAUqJwEZ1+brtYQ==" type="HMP.W2_B1.c2.sc2.m4"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="211.215"  ypos="0.943"  zpos="1.317"    GUID="OQiU472ChkOKDX1Kv99NAw==" type="HMP.W2_B1.c2.sc2.m4"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="219.478"  ypos="1.887"  zpos="11.120"   GUID="0H5qVuOn6Ee0SVn0tX99Yg==" type="HMP.W2_B1.c2.sc2.m4"                      iconFile="Assets/Raids/Mushy3.png"/>
+    <POI xpos="207.705" ypos="2.167"  zpos="14.863"  GUID="VSr7cNnz90CtE9yc0N0MEQ==" type="HMP.W2_B1.c2.sc2.m1" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="200.222" ypos="1.171"  zpos="7.165"   GUID="P5Fo9fxtLEGhaPAq2yk3xA==" type="HMP.W2_B1.c2.sc2.m1" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="199.235" ypos="0.445"  zpos="-6.139"  GUID="DgOT1T/Fj0+hvh4ntZUjIA==" type="HMP.W2_B1.c2.sc2.m1" iconFile="Assets/Raids/Mushy3.png"/>
+    <POI xpos="187.797" ypos="1.011"  zpos="-8.577"  GUID="8xijJCElYUSf28prk8UTmg==" type="HMP.W2_B1.c2.sc2.m1" iconFile="Assets/Raids/Mushy4.png"/>
+    <POI xpos="177.11"  ypos="0.950"  zpos="-27.753" GUID="KTYhnVkb40KYdBKCzzIsEA==" type="HMP.W2_B1.c2.sc2.m2" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="189.093" ypos="0.453"  zpos="-19.121" GUID="ZweG42PbiUuk+tgDAGxfsQ==" type="HMP.W2_B1.c2.sc2.m2" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="190.299" ypos="0.531"  zpos="-33.916" GUID="eVmBj3JgJEO/aSXv/kPqyg==" type="HMP.W2_B1.c2.sc2.m2" iconFile="Assets/Raids/Mushy3.png"/>
+    <POI xpos="200.454" ypos="-0.225" zpos="-20.464" GUID="MnVFsJD/CkywT+LS/yqaIQ==" type="HMP.W2_B1.c2.sc2.m3" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="212.753" ypos="-0.555" zpos="-23.973" GUID="D1gkyzsCKUC9eTmorMIGUA==" type="HMP.W2_B1.c2.sc2.m3" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="212.396" ypos="-0.060" zpos="-12.361" GUID="Pnk9mQ0i3k2PtP5B3/1grw==" type="HMP.W2_B1.c2.sc2.m3" iconFile="Assets/Raids/Mushy3.png"/>
+    <POI xpos="224.416" ypos="0.250"  zpos="-1.644"  GUID="/GjTtgRYAUqJwEZ1+brtYQ==" type="HMP.W2_B1.c2.sc2.m4" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="211.215" ypos="0.943"  zpos="1.317"   GUID="OQiU472ChkOKDX1Kv99NAw==" type="HMP.W2_B1.c2.sc2.m4" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="219.478" ypos="1.887"  zpos="11.120"  GUID="0H5qVuOn6Ee0SVn0tX99Yg==" type="HMP.W2_B1.c2.sc2.m4" iconFile="Assets/Raids/Mushy3.png"/>
     <!-- Outer Strat -->
-    <POI MapID="1149" xpos="201.349"  ypos="4.022"  zpos="24.131"   GUID="8NzVWc05ME28bONHTqqtkg==" type="HMP.W2_B1.c2.sc3.m1"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="194.629"  ypos="3.337"  zpos="16.667"   GUID="Imqw+X+bxUy4VERyi5M/ww==" type="HMP.W2_B1.c2.sc3.m1"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="190.466"  ypos="1.295"  zpos="5.311"    GUID="ipOATJVVgUOQJOcBGtCwgQ==" type="HMP.W2_B1.c2.sc3.m1"                      iconFile="Assets/Raids/Mushy3.png"/>
-    <POI MapID="1149" xpos="181.369"  ypos="1.841"  zpos="-2.562"   GUID="eF92Wx65uUO3xRzYS+r4Xw==" type="HMP.W2_B1.c2.sc3.m1"                      iconFile="Assets/Raids/Mushy4.png"/>
-    <POI MapID="1149" xpos="175.659"  ypos="1.552"  zpos="-12.696"  GUID="erK9BX0LQEWLf/yVouHnrw==" type="HMP.W2_B1.c2.sc3.m2"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="177.11"   ypos="0.950"  zpos="-27.753"  GUID="VpKMAFxLGkSgRbUcp7b+fA==" type="HMP.W2_B1.c2.sc3.m2"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="190.299"  ypos="0.531"  zpos="-33.916"  GUID="8vP4BAeDeUSHZTPn3PQdCA==" type="HMP.W2_B1.c2.sc3.m2"                      iconFile="Assets/Raids/Mushy3.png"/>
-    <POI MapID="1149" xpos="224.242"  ypos="-0.697" zpos="-16.022"  GUID="+b1xoFXazE2yBtLO2b/2QQ==" type="HMP.W2_B1.c2.sc3.m3"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="221.84"   ypos="-0.675" zpos="-26.657"  GUID="pzfHrb9Bsk+iTn3N+0qDCA==" type="HMP.W2_B1.c2.sc3.m3"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="213.227"  ypos="-0.674" zpos="-31.066"  GUID="2A7sqG2fn0mt16v892niXg==" type="HMP.W2_B1.c2.sc3.m3"                      iconFile="Assets/Raids/Mushy3.png"/>
-    <POI MapID="1149" xpos="203.922"  ypos="-0.429" zpos="-33.969"  GUID="hk3snTwuzkKvMdeTmKC1Nw==" type="HMP.W2_B1.c2.sc3.m3"                      iconFile="Assets/Raids/Mushy4.png"/>
-    <POI MapID="1149" xpos="224.416"  ypos="0.250"  zpos="-1.644"   GUID="oU9mzz7tz0iMoybdvceHyA==" type="HMP.W2_B1.c2.sc3.m4"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="219.478"  ypos="1.887"  zpos="11.120"   GUID="HPCQEQJwbkObyzlAf4oMvA==" type="HMP.W2_B1.c2.sc3.m4"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="207.705"  ypos="2.167"  zpos="14.863"   GUID="Rkh5ULe/oUe7baYjfWuz0w==" type="HMP.W2_B1.c2.sc3.m4"                      iconFile="Assets/Raids/Mushy3.png"/>
+    <POI xpos="201.349" ypos="4.022"  zpos="24.131"  GUID="8NzVWc05ME28bONHTqqtkg==" type="HMP.W2_B1.c2.sc3.m1" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="194.629" ypos="3.337"  zpos="16.667"  GUID="Imqw+X+bxUy4VERyi5M/ww==" type="HMP.W2_B1.c2.sc3.m1" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="190.466" ypos="1.295"  zpos="5.311"   GUID="ipOATJVVgUOQJOcBGtCwgQ==" type="HMP.W2_B1.c2.sc3.m1" iconFile="Assets/Raids/Mushy3.png"/>
+    <POI xpos="181.369" ypos="1.841"  zpos="-2.562"  GUID="eF92Wx65uUO3xRzYS+r4Xw==" type="HMP.W2_B1.c2.sc3.m1" iconFile="Assets/Raids/Mushy4.png"/>
+    <POI xpos="175.659" ypos="1.552"  zpos="-12.696" GUID="erK9BX0LQEWLf/yVouHnrw==" type="HMP.W2_B1.c2.sc3.m2" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="177.11"  ypos="0.950"  zpos="-27.753" GUID="VpKMAFxLGkSgRbUcp7b+fA==" type="HMP.W2_B1.c2.sc3.m2" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="190.299" ypos="0.531"  zpos="-33.916" GUID="8vP4BAeDeUSHZTPn3PQdCA==" type="HMP.W2_B1.c2.sc3.m2" iconFile="Assets/Raids/Mushy3.png"/>
+    <POI xpos="224.242" ypos="-0.697" zpos="-16.022" GUID="+b1xoFXazE2yBtLO2b/2QQ==" type="HMP.W2_B1.c2.sc3.m3" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="221.84"  ypos="-0.675" zpos="-26.657" GUID="pzfHrb9Bsk+iTn3N+0qDCA==" type="HMP.W2_B1.c2.sc3.m3" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="213.227" ypos="-0.674" zpos="-31.066" GUID="2A7sqG2fn0mt16v892niXg==" type="HMP.W2_B1.c2.sc3.m3" iconFile="Assets/Raids/Mushy3.png"/>
+    <POI xpos="203.922" ypos="-0.429" zpos="-33.969" GUID="hk3snTwuzkKvMdeTmKC1Nw==" type="HMP.W2_B1.c2.sc3.m3" iconFile="Assets/Raids/Mushy4.png"/>
+    <POI xpos="224.416" ypos="0.250"  zpos="-1.644"  GUID="oU9mzz7tz0iMoybdvceHyA==" type="HMP.W2_B1.c2.sc3.m4" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="219.478" ypos="1.887"  zpos="11.120"  GUID="HPCQEQJwbkObyzlAf4oMvA==" type="HMP.W2_B1.c2.sc3.m4" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="207.705" ypos="2.167"  zpos="14.863"  GUID="Rkh5ULe/oUe7baYjfWuz0w==" type="HMP.W2_B1.c2.sc3.m4" iconFile="Assets/Raids/Mushy3.png"/>
     <!-- Center Strat -->
-    <POI MapID="1149" xpos="207.705"  ypos="2.167"  zpos="14.863"   GUID="emKcFJeCM02wTJLiXjZjsg==" type="HMP.W2_B1.c2.sc4.m1"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="200.222"  ypos="1.171"  zpos="7.165"    GUID="EIu0nLucX0O80l1gFdG9Gg==" type="HMP.W2_B1.c2.sc4.m1"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="199.235"  ypos="0.445"  zpos="-6.139"   GUID="5AaGdEePu02NP25RC+8s7g==" type="HMP.W2_B1.c2.sc4.m1"                      iconFile="Assets/Raids/Mushy3.png"/>
-    <POI MapID="1149" xpos="187.797"  ypos="1.011"  zpos="-8.577"   GUID="jxRFcfUCf0uNCiL5Bvq7Fw==" type="HMP.W2_B1.c2.sc4.m1"                      iconFile="Assets/Raids/Mushy4.png"/>
-    <POI MapID="1149" xpos="189.093"  ypos="0.453"  zpos="-19.121"  GUID="TXuMLsXjF0+wTPLVrl0oxg==" type="HMP.W2_B1.c2.sc4.m2"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="200.454"  ypos="-0.225" zpos="-20.464"  GUID="MJdc9j22hE6c/rExa0SiMA==" type="HMP.W2_B1.c2.sc4.m3"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="199.235"  ypos="0.445"  zpos="-6.139"   GUID="0wbUf4vGf0+ylL27ULhdpw==" type="HMP.W2_B1.c2.sc4.m4"                      iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="207.705" ypos="2.167"  zpos="14.863"  GUID="emKcFJeCM02wTJLiXjZjsg==" type="HMP.W2_B1.c2.sc4.m1" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="200.222" ypos="1.171"  zpos="7.165"   GUID="EIu0nLucX0O80l1gFdG9Gg==" type="HMP.W2_B1.c2.sc4.m1" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="199.235" ypos="0.445"  zpos="-6.139"  GUID="5AaGdEePu02NP25RC+8s7g==" type="HMP.W2_B1.c2.sc4.m1" iconFile="Assets/Raids/Mushy3.png"/>
+    <POI xpos="187.797" ypos="1.011"  zpos="-8.577"  GUID="jxRFcfUCf0uNCiL5Bvq7Fw==" type="HMP.W2_B1.c2.sc4.m1" iconFile="Assets/Raids/Mushy4.png"/>
+    <POI xpos="189.093" ypos="0.453"  zpos="-19.121" GUID="TXuMLsXjF0+wTPLVrl0oxg==" type="HMP.W2_B1.c2.sc4.m2" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="200.454" ypos="-0.225" zpos="-20.464" GUID="MJdc9j22hE6c/rExa0SiMA==" type="HMP.W2_B1.c2.sc4.m3" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="199.235" ypos="0.445"  zpos="-6.139"  GUID="0wbUf4vGf0+ylL27ULhdpw==" type="HMP.W2_B1.c2.sc4.m4" iconFile="Assets/Raids/Mushy1.png"/>
     <!-- Minimal Eating Strat -->
-    <POI MapID="1149" xpos="207.705"  ypos="2.167"  zpos="14.863"   GUID="d/Jvf620fEaKO8NrH29EuQ==" type="HMP.W2_B1.c2.sc5.m1"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="200.222"  ypos="1.171"  zpos="7.165"    GUID="Me/WfeiAukS3PRlcd6zgBg==" type="HMP.W2_B1.c2.sc5.m1"                      iconFile="Assets/Raids/Mushy2.png"/>
-    <POI MapID="1149" xpos="211.215"  ypos="0.943"  zpos="1.317"    GUID="xdRvR545Aku0F/s8m7fxJQ==" type="HMP.W2_B1.c2.sc5.m2"                      iconFile="Assets/Raids/Mushy1.png"/>
-    <POI MapID="1149" xpos="199.235"  ypos="0.445"  zpos="-6.139"   GUID="XfoxDPhR60ODplqNmD3LNw==" type="HMP.W2_B1.c2.sc5.m3"                      iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="207.705" ypos="2.167"  zpos="14.863"  GUID="d/Jvf620fEaKO8NrH29EuQ==" type="HMP.W2_B1.c2.sc5.m1" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="200.222" ypos="1.171"  zpos="7.165"   GUID="Me/WfeiAukS3PRlcd6zgBg==" type="HMP.W2_B1.c2.sc5.m1" iconFile="Assets/Raids/Mushy2.png"/>
+    <POI xpos="211.215" ypos="0.943"  zpos="1.317"   GUID="xdRvR545Aku0F/s8m7fxJQ==" type="HMP.W2_B1.c2.sc5.m2" iconFile="Assets/Raids/Mushy1.png"/>
+    <POI xpos="199.235" ypos="0.445"  zpos="-6.139"  GUID="XfoxDPhR60ODplqNmD3LNw==" type="HMP.W2_B1.c2.sc5.m3" iconFile="Assets/Raids/Mushy1.png"/>
+    
     <!-- ========== Trio ========== -->
     <!-- Bosses -->
-    <POI MapID="1149" xpos="-1.953"   ypos="-0.132" zpos="-235.489" GUID="eoxxKScsskiX+qOPk1EYdQ==" type="HMP.W2_B2"                                iconFile="Assets/General/1.png"       iconSize="1.2" rotate="185,-3,115"/>
-    <POI MapID="1149" xpos="-0.567"   ypos="-0.619" zpos="-290.812" GUID="uF937Qyrt0qXElHSMUW5nw==" type="HMP.W2_B2"                                iconFile="Assets/General/2.png"       iconSize="1.2" rotate="180,0,45"/>
-    <POI MapID="1149" xpos="-32.935"  ypos="4.176"  zpos="-221.024" GUID="yrpc6HFBLUa1dwelKFK/vQ==" type="HMP.W2_B2"                                iconFile="Assets/General/3.png"       iconSize="1.2" rotate="162,0,225"/>
+    <POI xpos="-1.953"  ypos="-0.132" zpos="-235.489" GUID="eoxxKScsskiX+qOPk1EYdQ==" type="HMP.W2_B2"                             iconFile="Assets/General/1.png"   iconSize="1.2" rotate="185,-3,115"/>
+    <POI xpos="-0.567"  ypos="-0.619" zpos="-290.812" GUID="uF937Qyrt0qXElHSMUW5nw==" type="HMP.W2_B2"                             iconFile="Assets/General/2.png"   iconSize="1.2" rotate="180,0,45"/>
+    <POI xpos="-32.935" ypos="4.176"  zpos="-221.024" GUID="yrpc6HFBLUa1dwelKFK/vQ==" type="HMP.W2_B2"                             iconFile="Assets/General/3.png"   iconSize="1.2" rotate="162,0,225"/>
     <!-- Oils -->
-    <POI MapID="1149" xpos="-30.506"  ypos="2.374"  zpos="-238.025" GUID="/3CTOpcuskeYgQorlQ/0IQ==" type="HMP.W2_B2"    alpha="0.75" color="c2bd23" iconFile="Assets/General/dot.png"     iconSize="0.5" rotate="183,5,0"   script-filter="combatFade"/>
+    <POI xpos="-30.506" ypos="2.374"  zpos="-238.025" GUID="/3CTOpcuskeYgQorlQ/0IQ==" type="HMP.W2_B2" alpha="0.75" color="c2bd23" iconFile="Assets/General/dot.png" iconSize="0.5" rotate="183,5,0"    script-filter="combatFade"/>
     <!-- Beehive Stack -->
-    <POI MapID="1149" xpos="-16.434"  ypos="3.023"  zpos="-211.941" GUID="m4f94Wsn90GHWJhUjoVrnw==" type="HMP.W2_B2"    alpha="0.75" color="c2bd23" iconFile="Assets/General/dot.png"     iconSize="0.5" rotate="185,-1,0"  script-filter="combatFade"/>
+    <POI xpos="-16.434" ypos="3.023"  zpos="-211.941" GUID="m4f94Wsn90GHWJhUjoVrnw==" type="HMP.W2_B2" alpha="0.75" color="c2bd23" iconFile="Assets/General/dot.png" iconSize="0.5" rotate="185,-1,0"   script-filter="combatFade"/>
+    
     <!-- ========== Matthias ========== -->
     <!-- Boundary -->
-    <Trail trailData="Assets/Boundary/W2B3-Bound.trl" animSpeed="0" alpha="0.75"                      type="HMP.W2_B3.c1"                             texture="Assets/Boundary/RedLine.png"/>
+    <Trail trailData="Assets/Boundary/W2B3-Bound.trl" type="HMP.W2_B3.c1"/>
     <!-- Wells -->
-    <POI MapID="1149" xpos="-175.004" ypos="132.375" zpos="125.376" GUID="pCa90+bN6k2VQkym8Ova6w==" type="HMP.W2_B3.c2"                             iconFile="Assets/General/arrow.png"                  rotate-z="315"/>
-    <POI MapID="1149" xpos="-175.313" ypos="132.375" zpos="174.125" GUID="C4QcRORmNU+5rMn682ag9g==" type="HMP.W2_B3.c2"                             iconFile="Assets/General/circle.png"                 rotate-z="225"/>
-    <POI MapID="1149" xpos="-126.433" ypos="132.375" zpos="174.413" GUID="bAdGkZB4kkisSFhyPTn1bw==" type="HMP.W2_B3.c2"                             iconFile="Assets/General/heart.png"                  rotate-z="135"/>
-    <POI MapID="1149" xpos="-126.271" ypos="132.375" zpos="125.600" GUID="s6fhrG1hNkmW5cJJHZsbJg==" type="HMP.W2_B3.c2"                             iconFile="Assets/General/square.png"                 rotate-z="45"/>
+    <POI xpos="-175.004" ypos="132.375" zpos="125.376" GUID="pCa90+bN6k2VQkym8Ova6w==" type="HMP.W2_B3.c2" iconFile="Assets/General/arrow.png"  rotate-z="315"/>
+    <POI xpos="-175.313" ypos="132.375" zpos="174.125" GUID="C4QcRORmNU+5rMn682ag9g==" type="HMP.W2_B3.c2" iconFile="Assets/General/circle.png" rotate-z="225"/>
+    <POI xpos="-126.433" ypos="132.375" zpos="174.413" GUID="bAdGkZB4kkisSFhyPTn1bw==" type="HMP.W2_B3.c2" iconFile="Assets/General/heart.png"  rotate-z="135"/>
+    <POI xpos="-126.271" ypos="132.375" zpos="125.600" GUID="s6fhrG1hNkmW5cJJHZsbJg==" type="HMP.W2_B3.c2" iconFile="Assets/General/square.png" rotate-z="45"/>
   </POIs>
   
   
