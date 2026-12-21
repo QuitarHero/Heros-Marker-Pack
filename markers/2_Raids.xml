@@ -281,6 +281,7 @@
       <MarkerCategory name="c2" DisplayName="Wells"                               cull="CounterClockwise"                                                                    iconSize="0.5"   rotate-x="125"/>
     </MarkerCategory>
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Slothasor ========== -->
     <!-- Mushroom Numbers -->
@@ -354,105 +355,108 @@
   
   
 <!-- ======================================== STRONGHOLD OF THE FAITHFUL =================================================================================================================================================== -->
-  <MarkerCategory       name="HMP"   DisplayName="Hero's Pack">
-    <MarkerCategory     name="W3_B2" DisplayName="Keep Construct"               cull="CounterClockwise"          iconFile="Assets/General/dot.png" iconSize="0.5"   rotate-x="180" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory   name="c1"    DisplayName="Boundary"                                                      fadeFar="500"  fadeNear="375"     trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-      <MarkerCategory   name="c2"    DisplayName="Green Circles"   alpha="0.65" color="30cf5a"                   fadeFar="2500" fadeNear="2000"                     script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-      <MarkerCategory   name="c3"    DisplayName="Rifts"                        color="E44949" defaultToggle="0" fadeFar="2500" fadeNear="2000"/>
-      <MarkerCategory   name="c4"    DisplayName="1-orb Pull"                   color="a44de8" defaultToggle="0" fadeFar="2500" fadeNear="2000"/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="W3_B2" DisplayName="Keep Construct" cull="CounterClockwise" iconFile="Assets/General/dot.png" iconSize="0.5" MapID="1156" rotate-x="180">
+      <MarkerCategory name="c1" DisplayName="Boundary"      alpha="0.85" animSpeed="0"                                  fadeFar="500"  fadeNear="375"  texture="Assets/Boundary/RedLine.png" trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+      <MarkerCategory name="c2" DisplayName="Green Circles" alpha="0.65"               color="30cf5a"                   fadeFar="2500" fadeNear="2000"                                                        script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+      <MarkerCategory name="c3" DisplayName="Rifts"                                    color="E44949" defaultToggle="0" fadeFar="2500" fadeNear="2000"/>
+      <MarkerCategory name="c4" DisplayName="1-orb Pull"                               color="a44de8" defaultToggle="0" fadeFar="2500" fadeNear="2000"/>
     </MarkerCategory>
-      <MarkerCategory   name="W3_B3" DisplayName="Twisted Castle">
-        <MarkerCategory name="c1"    DisplayName="1st Button Skip"                                                                                                               mapVisibility="0" minimapVisibility="0"/>
-        <MarkerCategory name="c2"    DisplayName="U-Turn Button Skip"                                                                                                            mapVisibility="0" minimapVisibility="0"/>
-        <MarkerCategory name="c3"    DisplayName="Buttons"                      color="d600d6"                                                     iconSize="0.75"               mapDisplaySize="33"/>
-        <MarkerCategory name="c4"    DisplayName="Button Paths"                 color="d600d6" cull="CounterClockwise"                             iconSize="0.5"                mapVisibility="0" minimapVisibility="0"/>
+      <MarkerCategory name="W3_B3" DisplayName="Twisted Castle" MapID="1156">
+        <MarkerCategory name="c1" DisplayName="1st Button Skip" />
+        <MarkerCategory name="c2" DisplayName="U-Turn Button Skip"/>
+        <MarkerCategory name="c3" DisplayName="Buttons"            color="d600d6"                         iconSize="0.75" mapVisibility="1" minimapVisibility="1" mapDisplaySize="33"/>
+        <MarkerCategory name="c4" DisplayName="Button Paths"       color="d600d6" cull="CounterClockwise" iconSize="0.5"/>
       </MarkerCategory>
-    <MarkerCategory     name="W3_B4" DisplayName="Xera">
-      <MarkerCategory   name="c1"    DisplayName="Tanking Locations"            cull="CounterClockwise"          fadeFar="3000" fadeNear="2500"    iconSize="1"     rotate-x="90"  mapDisplaySize="20"/>
+    <MarkerCategory name="W3_B4" DisplayName="Xera" MapID="1156">
+      <MarkerCategory name="c1" DisplayName="Tanking Locations" cull="CounterClockwise" fadeFar="3000" fadeNear="2500" iconSize="1" rotate-x="90" mapDisplaySize="20"/>
     </MarkerCategory>
   </MarkerCategory>
+  
   <POIs>
     <!-- ========== Keep Construct ========== -->
     <!-- Boundary -->
-    <Trail trailData="Assets/Boundary/W3B2-Bound.trl" animSpeed="0" alpha="0.85"                      type="HMP.W3_B2.c1"                                texture="Assets/Boundary/RedLine.png"/>
+    <Trail trailData="Assets/Boundary/W3B2-Bound.trl" type="HMP.W3_B2.c1"/>
     <!-- Green Circles -->
-    <POI MapID="1156" xpos="-97.019"  ypos="148.556" zpos="255.827" GUID="fhaeyOkgC0SweDMNHtlWzg==" type="HMP.W3_B2.c2"/>
-    <POI MapID="1156" xpos="-97.019"  ypos="148.556" zpos="255.827" GUID="fhaeyOkgC0SweDMNHtlWzg==" type="HMP.W3_B2.c2" alpha="0.75" color="FFFFFF" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1156" xpos="-81.049"  ypos="148.556" zpos="228.662" GUID="1kMFZOLPCkS6JiJdIcz4YQ==" type="HMP.W3_B2.c2"/>
-    <POI MapID="1156" xpos="-81.049"  ypos="148.556" zpos="228.662" GUID="1kMFZOLPCkS6JiJdIcz4YQ==" type="HMP.W3_B2.c2" alpha="0.75" color="FFFFFF" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1156" xpos="-114.034" ypos="148.556" zpos="229.050" GUID="fg81J0pga0SNm4K8SUYn7Q==" type="HMP.W3_B2.c2"/>
-    <POI MapID="1156" xpos="-114.034" ypos="148.556" zpos="229.050" GUID="fg81J0pga0SNm4K8SUYn7Q==" type="HMP.W3_B2.c2" alpha="0.75" color="FFFFFF" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-97.019"  ypos="148.556" zpos="255.827" GUID="6mcCZmsn3UOR0Sf/Vy3MIw==" type="HMP.W3_B2.c2"/>
+    <POI xpos="-97.019"  ypos="148.556" zpos="255.827" GUID="zyDNL5xAAEOZ5KMK1LWJdg==" type="HMP.W3_B2.c2" alpha="0.75" color="FFFFFF" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-81.049"  ypos="148.556" zpos="228.662" GUID="jykTMWuCzkKVmu6AwWYjnQ==" type="HMP.W3_B2.c2"/>
+    <POI xpos="-81.049"  ypos="148.556" zpos="228.662" GUID="bIEOfNOQAkqO7T+vwxqcbg==" type="HMP.W3_B2.c2" alpha="0.75" color="FFFFFF" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-114.034" ypos="148.556" zpos="229.050" GUID="x8gfKa8eIUmlxt6L6OD+6Q==" type="HMP.W3_B2.c2"/>
+    <POI xpos="-114.034" ypos="148.556" zpos="229.050" GUID="nj5dXVkujEywk08Xm+oQRA==" type="HMP.W3_B2.c2" alpha="0.75" color="FFFFFF" iconFile="Assets/General/dot-border.png"/>
     <!-- Rifts -->
-    <POI MapID="1156" xpos="-109.084" ypos="148.551" zpos="251.514" GUID="4MohG8eTBU2qAk2/Ochs5w==" type="HMP.W3_B2.c3"/>
-    <POI MapID="1156" xpos="-115.513" ypos="148.551" zpos="229.142" GUID="Fn3ecIHlnE6OHuCgXAKqrg==" type="HMP.W3_B2.c3"/>
-    <POI MapID="1156" xpos="-85.908"  ypos="148.551" zpos="252.198" GUID="q1c3bnDY6E2y+VDUJPcDBw==" type="HMP.W3_B2.c3"/>
-    <POI MapID="1156" xpos="-80.100"  ypos="148.551" zpos="228.898" GUID="BHmRO53uKk+MazF3TBR3xw==" type="HMP.W3_B2.c3"/>
-    <POI MapID="1156" xpos="-97.631"  ypos="148.551" zpos="218.591" GUID="rk3s849nHUe9v3JTUBN1rA==" type="HMP.W3_B2.c3"/>
+    <POI xpos="-109.084" ypos="148.551" zpos="251.514" GUID="4MohG8eTBU2qAk2/Ochs5w==" type="HMP.W3_B2.c3"/>
+    <POI xpos="-115.513" ypos="148.551" zpos="229.142" GUID="Fn3ecIHlnE6OHuCgXAKqrg==" type="HMP.W3_B2.c3"/>
+    <POI xpos="-85.908"  ypos="148.551" zpos="252.198" GUID="q1c3bnDY6E2y+VDUJPcDBw==" type="HMP.W3_B2.c3"/>
+    <POI xpos="-80.100"  ypos="148.551" zpos="228.898" GUID="BHmRO53uKk+MazF3TBR3xw==" type="HMP.W3_B2.c3"/>
+    <POI xpos="-97.631"  ypos="148.551" zpos="218.591" GUID="rk3s849nHUe9v3JTUBN1rA==" type="HMP.W3_B2.c3"/>
     <!-- 1-Orb Pull -->
-    <POI MapID="1156" xpos="-107.558" ypos="148.552" zpos="249.637" GUID="3jkzHcJ96kaEueETxjSFEQ==" type="HMP.W3_B2.c4"/>
+    <POI xpos="-107.558" ypos="148.552" zpos="249.637" GUID="3jkzHcJ96kaEueETxjSFEQ==" type="HMP.W3_B2.c4"/>
+    
     <!-- ========== Twisted Castle ========== -->
     <!-- ===== First Button Skip ===== -->
     <!-- Elementalist -->
-    <POI MapID="1156" xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="eqVbCz9KWkSH8sqrlyHtTw==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/EleFGS3-2.png" iconSize="0.5"  rotate="170,5,60"    profession="elementalist"/>
-    <POI MapID="1156" xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="T9yS7b74PUqCenRTNuQnxA==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Ele-1y.png"    iconSize="0.5"                       profession="elementalist"/>
+    <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="eqVbCz9KWkSH8sqrlyHtTw==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/EleFGS3-2.png" iconSize="0.5"  rotate="170,5,60"    profession="elementalist"/>
+    <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="T9yS7b74PUqCenRTNuQnxA==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Ele-1y.png"    iconSize="0.5"                       profession="elementalist"/>
     <!-- Engineer -->
-    <POI MapID="1156" xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="YXzZFmwfjUeFCysmQHMQgQ==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/EngRB-2.png"   iconSize="0.5"  rotate="170,5,60"    profession="engineer"/>
-    <POI MapID="1156" xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="+3j8EPyPMUG1KuiJFaYKBQ==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Eng-1y.png"    iconSize="0.5"                       profession="engineer"/>
+    <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="YXzZFmwfjUeFCysmQHMQgQ==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/EngRB-2.png"   iconSize="0.5"  rotate="170,5,60"    profession="engineer"/>
+    <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="+3j8EPyPMUG1KuiJFaYKBQ==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Eng-1y.png"    iconSize="0.5"                       profession="engineer"/>
     <!-- Guardian -->
-    <POI MapID="1156" xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="AhmmG5t5MUSnZQMY3c3pjg==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/GrdGS3-2.png"  iconSize="0.5"  rotate="170,5,60"    profession="guardian"/>
-    <POI MapID="1156" xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="eVrg7wVKD06T/DJ6JWOA2Q==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Grd-1y.png"    iconSize="0.5"                       profession="guardian"/>
+    <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="AhmmG5t5MUSnZQMY3c3pjg==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/GrdGS3-2.png"  iconSize="0.5"  rotate="170,5,60"    profession="guardian"/>
+    <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="eVrg7wVKD06T/DJ6JWOA2Q==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Grd-1y.png"    iconSize="0.5"                       profession="guardian"/>
     <!-- Mesmer - Mirage -->
-    <POI MapID="1156" xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="WKnCPJUkSEOl6BlaPIvnNg==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/MirSw1-2.png"  iconSize="0.5"  rotate="170,5,60"    specialization="59"/>
-    <POI MapID="1156" xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="vWuQ6Vws/EKCxR9PASW3fQ==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Mir-1y.png"    iconSize="0.5"                       specialization="59"/>
+    <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="WKnCPJUkSEOl6BlaPIvnNg==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/MirSw1-2.png"  iconSize="0.5"  rotate="170,5,60"    specialization="59"/>
+    <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="vWuQ6Vws/EKCxR9PASW3fQ==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Mir-1y.png"    iconSize="0.5"                       specialization="59"/>
     <!-- Necromancer - Reaper -->
-    <POI MapID="1156" xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="kOQj9Reb+Uq6CP+w6njuLg==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/ReaSh2-2.png"  iconSize="0.5"  rotate="170,5,60"    specialization="34"/>
-    <POI MapID="1156" xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="P8esWOWdhUqGcGSG+VW+Gw==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Rea-1y.png"    iconSize="0.5"                       specialization="34"/>
+    <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="kOQj9Reb+Uq6CP+w6njuLg==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/ReaSh2-2.png"  iconSize="0.5"  rotate="170,5,60"    specialization="34"/>
+    <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="P8esWOWdhUqGcGSG+VW+Gw==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Rea-1y.png"    iconSize="0.5"                       specialization="34"/>
     <!-- Ranger -->
-    <POI MapID="1156" xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="j0Z+0s33wEu4lrA5HfjwTg==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/RgrSw2-2.png"  iconSize="0.5"  rotate="170,5,60"    specialization="8,25,30,32,33,55"/>
-    <POI MapID="1156" xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="TUJOW69vPEu/H+bSuRzRIg==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Rgr-1y.png"    iconSize="0.5"                       specialization="8,25,30,32,33,55"/>
+    <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="j0Z+0s33wEu4lrA5HfjwTg==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/RgrSw2-2.png"  iconSize="0.5"  rotate="170,5,60"    specialization="8,25,30,32,33,55"/>
+    <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="TUJOW69vPEu/H+bSuRzRIg==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/Rgr-1y.png"    iconSize="0.5"                       specialization="8,25,30,32,33,55"/>
     <!-- Ranger - Druid -->
-    <POI MapID="1156" xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="etVGRGedw0CFzF0VGR4gTQ==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DRSt3-2.png"   iconSize="0.5"  rotate="170,5,60"    specialization="5"/>
-    <POI MapID="1156" xpos="-26.707"  ypos="110.33"  zpos="81.131"  GUID="+4M1/nyQ7ECkacMqKVSu0w==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/DR-1y.png"     iconSize="0.4"                       specialization="5"/>
+    <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="etVGRGedw0CFzF0VGR4gTQ==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DRSt3-2.png"   iconSize="0.5"  rotate="170,5,60"    specialization="5"/>
+    <POI xpos="-26.707"  ypos="110.33"  zpos="81.131"  GUID="+4M1/nyQ7ECkacMqKVSu0w==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/DR-1y.png"     iconSize="0.4"                       specialization="5"/>
     <!-- Thief - Daredevil -->
-    <POI MapID="1156" xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="dkDU9UzK9EOotHADqfWHkQ==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DDdj-2.png"    iconSize="0.5"  rotate="170,5,60"    specialization="7"/>
-    <POI MapID="1156" xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="T9yS7b74PUqCenRTNuQnxA==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/DD-1y.png"     iconSize="0.5"                       specialization="7"/>
+    <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="dkDU9UzK9EOotHADqfWHkQ==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DDdj-2.png"    iconSize="0.5"  rotate="170,5,60"    specialization="7"/>
+    <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="T9yS7b74PUqCenRTNuQnxA==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/DD-1y.png"     iconSize="0.5"                       specialization="7"/>
     <!-- Warrior -->
-    <POI MapID="1156" xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="Lj1A21ERjkWfC1PVLv++FQ==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/WarSw2-2.png"  iconSize="0.5"  rotate="170,5,60"    profession="warrior"/>
-    <POI MapID="1156" xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="rY9FQOfSHkaW3JRGY1KV2w==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/War-1y.png"    iconSize="0.5"                       profession="warrior"/>
+    <POI xpos="-54.329"  ypos="119.956" zpos="92.315"  GUID="Lj1A21ERjkWfC1PVLv++FQ==" type="HMP.W3_B3.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/WarSw2-2.png"  iconSize="0.5"  rotate="170,5,60"    profession="warrior"/>
+    <POI xpos="-37.327"  ypos="94.002"  zpos="76.853"  GUID="rY9FQOfSHkaW3JRGY1KV2w==" type="HMP.W3_B3.c1" fadeFar="1850" fadeNear="1600" iconFile="Assets/Class/Normal/War-1y.png"    iconSize="0.5"                       profession="warrior"/>
     <!-- ===== U-Turn Button Skip ===== -->
-    <POI MapID="1156" xpos="-17.0224" ypos="192.607" zpos="-11.506" GUID="EIQxhMHA7Uq2uVQ0PJ752w==" type="HMP.W3_B3.c2" fadeFar="1500" fadeNear="1250" iconFile="Assets/Raids/raid1.png"            iconSize="0.15" rotate="55,0,0"      cull="Clockwise"/>
-    <POI MapID="1156" xpos="-19.2631" ypos="194.300" zpos="-9.3200" GUID="f68IIFt0bkOM77ABBC89kQ==" type="HMP.W3_B3.c2" fadeFar="1550" fadeNear="1300" iconFile="Assets/Raids/raid2.png"            iconSize="0.35" rotate="90,48,180"   cull="CounterClockwise"/>
-    <POI MapID="1156" xpos="-17.7385" ypos="192.615" zpos="-3.9039" GUID="PHf02FI4Q0KB3L/KnBYSeA==" type="HMP.W3_B3.c2" fadeFar="1500" fadeNear="1250" iconFile="Assets/Raids/raid2.png"            iconSize="0.65" rotate="180,0,223"   cull="CounterClockwise"/>
+    <POI xpos="-17.0224" ypos="192.607" zpos="-11.506" GUID="EIQxhMHA7Uq2uVQ0PJ752w==" type="HMP.W3_B3.c2" fadeFar="1500" fadeNear="1250" iconFile="Assets/Raids/raid1.png"            iconSize="0.15" rotate="55,0,0"      cull="Clockwise"/>
+    <POI xpos="-19.2631" ypos="194.300" zpos="-9.3200" GUID="f68IIFt0bkOM77ABBC89kQ==" type="HMP.W3_B3.c2" fadeFar="1550" fadeNear="1300" iconFile="Assets/Raids/raid2.png"            iconSize="0.35" rotate="90,48,180"   cull="CounterClockwise"/>
+    <POI xpos="-17.7385" ypos="192.615" zpos="-3.9039" GUID="PHf02FI4Q0KB3L/KnBYSeA==" type="HMP.W3_B3.c2" fadeFar="1500" fadeNear="1250" iconFile="Assets/Raids/raid2.png"            iconSize="0.65" rotate="180,0,223"   cull="CounterClockwise"/>
     <!-- ===== Buttons ===== -->
-    <POI MapID="1156" xpos="-27.900"  ypos="94.336"  zpos="74.211"  GUID="t0VldGp1GESAIL3ssiIKUg==" type="HMP.W3_B3.c3" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/1.png"                                                   tip-name="Opens door for '3' Button"/>
-    <POI MapID="1156" xpos="-03.053"  ypos="164.135" zpos="-57.326" GUID="vSfb/vVRzEGATQAGG49frA==" type="HMP.W3_B3.c3" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/2.png"                                                   tip-name="Opens door before final staircase"/>
-    <POI MapID="1156" xpos="-156.468" ypos="136.599" zpos="-65.795" GUID="H3eTIC2UEkyl5pf+mSYL5Q==" type="HMP.W3_B3.c3" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/3.png"                                                   tip-name="Opens U-Turn Door (5) Button"/>
-    <POI MapID="1156" xpos="-84.908"  ypos="137.374" zpos="-20.908" GUID="qYG1gAP260eMQotj3cMaPA==" type="HMP.W3_B3.c3" fadeFar="2500" fadeNear="2000" iconFile="Assets/General/4.png"                                                   tip-name="Opens second of two final doors"/>
-    <POI MapID="1156" xpos="-25.004"  ypos="190.441" zpos="31.264"  GUID="cYXiWIsxtkqw7oQgwQQCRw==" type="HMP.W3_B3.c3" fadeFar="3250" fadeNear="2750" iconFile="Assets/General/5.png"                                                   tip-name="Opens first of two final doors"/>
+    <POI xpos="-27.900"  ypos="94.336"  zpos="74.211"  GUID="t0VldGp1GESAIL3ssiIKUg==" type="HMP.W3_B3.c3" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/1.png"                                                   tip-name="Opens door for '3' Button"/>
+    <POI xpos="-03.053"  ypos="164.135" zpos="-57.326" GUID="vSfb/vVRzEGATQAGG49frA==" type="HMP.W3_B3.c3" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/2.png"                                                   tip-name="Opens door before final staircase"/>
+    <POI xpos="-156.468" ypos="136.599" zpos="-65.795" GUID="H3eTIC2UEkyl5pf+mSYL5Q==" type="HMP.W3_B3.c3" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/3.png"                                                   tip-name="Opens U-Turn Door (5) Button"/>
+    <POI xpos="-84.908"  ypos="137.374" zpos="-20.908" GUID="qYG1gAP260eMQotj3cMaPA==" type="HMP.W3_B3.c3" fadeFar="2500" fadeNear="2000" iconFile="Assets/General/4.png"                                                   tip-name="Opens second of two final doors"/>
+    <POI xpos="-25.004"  ypos="190.441" zpos="31.264"  GUID="cYXiWIsxtkqw7oQgwQQCRw==" type="HMP.W3_B3.c3" fadeFar="3250" fadeNear="2750" iconFile="Assets/General/5.png"                                                   tip-name="Opens first of two final doors"/>
     <!-- ===== Path ===== -->
-    <POI MapID="1156" xpos="-110.690" ypos="141.022" zpos="143.800" GUID="4K4zw9CiaEmk6tDCRzHzUg==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/1.png"                              rotate="90,0,314"/>
-    <POI MapID="1156" xpos="-68.403"  ypos="141.022" zpos="164.239" GUID="peUKcGILAUaKrNd1wWSnjA==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/2.png"                              rotate="90,0,129"/>
-    <POI MapID="1156" xpos="-68.403"  ypos="143.022" zpos="164.239" GUID="sX0So1xIw06sOVe/DTGGPQ==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/3.png"                              rotate="90,0,129"/>
-    <POI MapID="1156" xpos="-64.517"  ypos="141.022" zpos="159.358" GUID="PCWU9nxTwkOrQXCRIA6a+w==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/4.png"                              rotate="90,0,129"/>
-    <POI MapID="1156" xpos="-64.517"  ypos="143.022" zpos="159.358" GUID="I1s/Y8CRmUCvy+vrXxUAfQ==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/5.png"                              rotate="90,0,129"/>
-    <POI MapID="1156" xpos="-48.535"  ypos="122.146" zpos="107.354" GUID="fPFRYsy8x02t0LiUwndEhA==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/2.png"                              rotate="90,3,135"/>
-    <POI MapID="1156" xpos="-76.041"  ypos="123.175" zpos="80.371"  GUID="NQzwvsTD10OrfjeJtHDH0g==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/3.png"                              rotate="87,-5,315"/>
-    <POI MapID="1156" xpos="-76.041"  ypos="125.175" zpos="80.571"  GUID="VXhnAFvZxkWv7CF1byctvg==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/4.png"                              rotate="87,-5,315"/>
-    <POI MapID="1156" xpos="-82.510"  ypos="122.730" zpos="86.835"  GUID="SIC6u0kTNECzz5I0KbaDdQ==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/5.png"                              rotate="87,-5,315"/>    
-    <POI MapID="1156" xpos="-96.561"  ypos="192.244" zpos="-39.265" GUID="+fg+a9wzF0SLDlSLI4gf2w==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/5.png"                              rotate="90,-3,180"/>
-    <POI MapID="1156" xpos="-94.239"  ypos="189.900" zpos="-52.558" GUID="3XEqUsZs0UOCPneTyymtfQ==" type="HMP.W3_B3.c4" fadeFar="1500" fadeNear="1000" iconFile="Assets/General/MesP-1.png"                         rotate="180,-5,180"  profession="mesmer"/>
-    <POI MapID="1156" xpos="-106.872" ypos="136.531" zpos="-27.209" GUID="HrP/GT7ubU6EeLbHeB2mhw==" type="HMP.W3_B3.c4" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/MesP-2.png"                         rotate="180,0,180"   profession="mesmer"/>
-    <POI MapID="1156" xpos="-175.856" ypos="201.627" zpos="29.196"  GUID="EBJqJD8YJ06CFgykCTGJzg==" type="HMP.W3_B3.c4" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/5.png"                              rotate="90,0,0"/>
-    <POI MapID="1156" xpos="-177.504" ypos="201.730" zpos="-10.890" GUID="DbSwUSuAK0au7TUjxxkpMw==" type="HMP.W3_B3.c4" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/4.png"                              rotate="90,0,0"/>
+    <POI xpos="-110.690" ypos="141.022" zpos="143.800" GUID="4K4zw9CiaEmk6tDCRzHzUg==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/1.png"                              rotate="90,0,314"/>
+    <POI xpos="-68.403"  ypos="141.022" zpos="164.239" GUID="peUKcGILAUaKrNd1wWSnjA==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/2.png"                              rotate="90,0,129"/>
+    <POI xpos="-68.403"  ypos="143.022" zpos="164.239" GUID="sX0So1xIw06sOVe/DTGGPQ==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/3.png"                              rotate="90,0,129"/>
+    <POI xpos="-64.517"  ypos="141.022" zpos="159.358" GUID="PCWU9nxTwkOrQXCRIA6a+w==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/4.png"                              rotate="90,0,129"/>
+    <POI xpos="-64.517"  ypos="143.022" zpos="159.358" GUID="I1s/Y8CRmUCvy+vrXxUAfQ==" type="HMP.W3_B3.c4" fadeFar="2250" fadeNear="1750" iconFile="Assets/General/5.png"                              rotate="90,0,129"/>
+    <POI xpos="-48.535"  ypos="122.146" zpos="107.354" GUID="fPFRYsy8x02t0LiUwndEhA==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/2.png"                              rotate="90,3,135"/>
+    <POI xpos="-76.041"  ypos="123.175" zpos="80.371"  GUID="NQzwvsTD10OrfjeJtHDH0g==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/3.png"                              rotate="87,-5,315"/>
+    <POI xpos="-76.041"  ypos="125.175" zpos="80.571"  GUID="VXhnAFvZxkWv7CF1byctvg==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/4.png"                              rotate="87,-5,315"/>
+    <POI xpos="-82.510"  ypos="122.730" zpos="86.835"  GUID="SIC6u0kTNECzz5I0KbaDdQ==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/5.png"                              rotate="87,-5,315"/>    
+    <POI xpos="-96.561"  ypos="192.244" zpos="-39.265" GUID="+fg+a9wzF0SLDlSLI4gf2w==" type="HMP.W3_B3.c4" fadeFar="2000" fadeNear="1500" iconFile="Assets/General/5.png"                              rotate="90,-3,180"/>
+    <POI xpos="-94.239"  ypos="189.900" zpos="-52.558" GUID="3XEqUsZs0UOCPneTyymtfQ==" type="HMP.W3_B3.c4" fadeFar="1500" fadeNear="1000" iconFile="Assets/General/MesP-1.png"                         rotate="180,-5,180"  profession="mesmer"/>
+    <POI xpos="-106.872" ypos="136.531" zpos="-27.209" GUID="HrP/GT7ubU6EeLbHeB2mhw==" type="HMP.W3_B3.c4" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/MesP-2.png"                         rotate="180,0,180"   profession="mesmer"/>
+    <POI xpos="-175.856" ypos="201.627" zpos="29.196"  GUID="EBJqJD8YJ06CFgykCTGJzg==" type="HMP.W3_B3.c4" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/5.png"                              rotate="90,0,0"/>
+    <POI xpos="-177.504" ypos="201.730" zpos="-10.890" GUID="DbSwUSuAK0au7TUjxxkpMw==" type="HMP.W3_B3.c4" fadeFar="3000" fadeNear="2500" iconFile="Assets/General/4.png"                              rotate="90,0,0"/>
+    
     <!-- ========== Xera ========== -->
     <!-- Tank Markers (in-game) -->
-    <POI MapID="1156" xpos="-101.757" ypos="512.356" zpos="-80.51"  GUID="qgI+oAkQD0y//JFZYlBNaw==" type="HMP.W3_B4.c1" color="cfc9a9"                 iconFile="Assets/General/1.png"                              rotate-z="240"       minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1156" xpos="-64.367"  ypos="512.354" zpos="-58.505" GUID="e3TSFGqltESwLLN+jeAnfA==" type="HMP.W3_B4.c1" color="cfc9a9"                 iconFile="Assets/General/2.png"                              rotate-z="150"       minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1156" xpos="-55.524"  ypos="512.354" zpos="-92.326" GUID="sj40sryhwUiOQ2gCcaI1MQ==" type="HMP.W3_B4.c1" color="cfc9a9"                 iconFile="Assets/General/3.png"                              rotate-z="60"        minimapVisibility="0" mapVisibility="0"/>
+    <POI xpos="-101.757" ypos="512.356" zpos="-80.51"  GUID="qgI+oAkQD0y//JFZYlBNaw==" type="HMP.W3_B4.c1" color="cfc9a9" iconFile="Assets/General/1.png" rotate-z="240"/>
+    <POI xpos="-64.367"  ypos="512.354" zpos="-58.505" GUID="e3TSFGqltESwLLN+jeAnfA==" type="HMP.W3_B4.c1" color="cfc9a9" iconFile="Assets/General/2.png" rotate-z="150"/>
+    <POI xpos="-55.524"  ypos="512.354" zpos="-92.326" GUID="sj40sryhwUiOQ2gCcaI1MQ==" type="HMP.W3_B4.c1" color="cfc9a9" iconFile="Assets/General/3.png" rotate-z="60"/>
     <!-- Tank Markers (map/minimap) -->
-    <POI MapID="1156" xpos="-101.757" ypos="512.356" zpos="-80.51"  GUID="nePGWjqorE+3LYWj3Yjp2w==" type="HMP.W3_B4.c1" color="e368e3"                 iconFile="Assets/General/1.png"                              rotate-z="240"       inGameVisibility="0" tip-name="First P2 Tank Spot"/>
-    <POI MapID="1156" xpos="-64.367"  ypos="512.354" zpos="-58.505" GUID="8GBIy280XU6GBfJDdImdgA==" type="HMP.W3_B4.c1" color="e368e3"                 iconFile="Assets/General/2.png"                              rotate-z="150"       inGameVisibility="0" tip-name="Second P1 Tank Spot&#xA;Second P2 Tank Spot"/>
-    <POI MapID="1156" xpos="-55.524"  ypos="512.354" zpos="-92.326" GUID="ncleJTvNMUOSDvASc+6abA==" type="HMP.W3_B4.c1" color="e368e3"                 iconFile="Assets/General/3.png"                              rotate-z="60"        inGameVisibility="0" tip-name="First P1 Tank Spot&#xA;Third P2 Tank Spot"/>
+    <POI xpos="-101.757" ypos="512.356" zpos="-80.51"  GUID="nePGWjqorE+3LYWj3Yjp2w==" type="HMP.W3_B4.c1" color="e368e3" iconFile="Assets/General/1.png" rotate-z="240" inGameVisibility="0" minimapVisibility="1" mapVisibility="1" tip-name="First P2 Tank Spot"/>
+    <POI xpos="-64.367"  ypos="512.354" zpos="-58.505" GUID="8GBIy280XU6GBfJDdImdgA==" type="HMP.W3_B4.c1" color="e368e3" iconFile="Assets/General/2.png" rotate-z="150" inGameVisibility="0" minimapVisibility="1" mapVisibility="1" tip-name="Second P1 Tank Spot&#xA;Second P2 Tank Spot"/>
+    <POI xpos="-55.524"  ypos="512.354" zpos="-92.326" GUID="ncleJTvNMUOSDvASc+6abA==" type="HMP.W3_B4.c1" color="e368e3" iconFile="Assets/General/3.png" rotate-z="60"  inGameVisibility="0" minimapVisibility="1" mapVisibility="1" tip-name="First P1 Tank Spot&#xA;Third P2 Tank Spot"/>
   </POIs>
   
   
