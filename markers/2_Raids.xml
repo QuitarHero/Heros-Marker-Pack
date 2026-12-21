@@ -53,42 +53,49 @@
 
 
 <!-- ======================================== SPIRIT VALE ================================================================================================================================================================== -->
-  <MarkerCategory         name="HMP"   DisplayName="Hero's Pack">
-    <MarkerCategory       name="W1_B1" DisplayName="Vale Guardian">
-      <MarkerCategory     name="c1"    DisplayName="Boundary"                                                   fadeFar="550"  fadeNear="375"                                      trailScale="1.5"                minimapVisibility="0" mapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+  <MarkerCategory name="HMP"   DisplayName="Hero's Pack">
+    <MarkerCategory name="W1_B1" DisplayName="Vale Guardian" MapID="1062">
+      <MarkerCategory name="c1" DisplayName="Boundary" alpha="0.75" animSpeed="0" fadeFar="550" fadeNear="375" texture="Assets/Boundary/RedLine.png" trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
     </MarkerCategory>
-    <MarkerCategory       name="W1_B2" DisplayName="Spirit Run">
-      <MarkerCategory     name="c1"    DisplayName="Abandoned Outpost Skip"                                                                                                                                                          minimapVisibility="0" mapVisibility="0"/>
-      <MarkerCategory     name="c2"    DisplayName="Trigger Lines"                                              fadeFar="1500" fadeNear="1000"                                                                     minimapVisibility="0" mapVisibility="0"/>
-      <MarkerCategory     name="c3"    DisplayName="Pressure Plates"     color="e5ff00"  defaultToggle="0"                                     iconFile="Assets/General/dot.png"                                   mapDisplaySize="15"   inGameVisibility="0"/>
-      <MarkerCategory     name="c4"    DisplayName="Adrenal Shrooms"     autoTrigger="1"                        fadeFar="3000" fadeNear="2750" iconFile="Assets/General/empty.png"                                 minimapVisibility="0" mapVisibility="0" triggerRange="2.075" resetLength="30" tip-description="Only works if Lua Scripts are enabled"/>
+    <MarkerCategory name="W1_B2" DisplayName="Spirit Run" MapID="1062">
+      <MarkerCategory name="c1" DisplayName="Abandoned Outpost Skip"/>
+      <MarkerCategory name="c2" DisplayName="Trigger Lines"          alpha="0.75" animSpeed="0"                                                  fadeFar="1500" fadeNear="1000" texture="Assets/General/redtrail.png"/>
+      <MarkerCategory name="c3" DisplayName="Pressure Plates"                                                   color="e5ff00" defaultToggle="0"                                iconFile="Assets/General/dot.png"                                                         mapVisibility="1" minimapVisibility="1" mapDisplaySize="15" inGameVisibility="0"/>
+      <MarkerCategory name="c4" DisplayName="Adrenal Shrooms"                                   autoTrigger="1"                                  fadeFar="3000" fadeNear="2750" iconFile="Assets/General/empty.png" iconSize="1.25" resetLength="30" triggerRange="2.075" tip-description="Only works if Lua Scripts are enabled"/>
     </MarkerCategory>
-    <MarkerCategory       name="W1_B3" DisplayName="Gorseval"                                                                                                                                                                            mapVisibility="0">
-      <MarkerCategory     name="c1"    DisplayName="Boundary"                           cull="CounterClockwise" fadeFar="500"  fadeNear="375"                                      trailScale="1.5"                minimapVisibility="0"                   script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-      <MarkerCategory     name="c2"    DisplayName="Spirits">
-        <MarkerCategory   name="sc1"   DisplayName="Locations (in-game)" color="a6c4a1" cull="CounterClockwise" fadeFar="3500" fadeNear="3000" iconFile="Assets/General/dot.png"   iconSize="0.75"  rotate-x="180" minimapVisibility="0" mapVisibility="0">
-          <MarkerCategory name="s1" DisplayName="NW Spirit"/> <MarkerCategory name="s2" DisplayName="NE Spirit"/> <MarkerCategory name="s3" DisplayName="SE Spirit"/> <MarkerCategory name="s4" DisplayName="SW Spirit"/>
+    <MarkerCategory name="W1_B3" DisplayName="Gorseval" MapID="1062">
+      <MarkerCategory name="c1" DisplayName="Boundary" alpha="0.9" animSpeed="0" cull="CounterClockwise" fadeFar="500" fadeNear="375" texture="Assets/Boundary/RedLine.png" trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+      <MarkerCategory name="c2" DisplayName="Spirits">
+        <MarkerCategory name="sc1" DisplayName="Locations (in-game)" color="a6c4a1" cull="CounterClockwise" fadeFar="3500" fadeNear="3000" iconFile="Assets/General/dot.png" iconSize="0.75" rotate-x="180">
+          <MarkerCategory name="s1" DisplayName="NW Spirit"/>
+          <MarkerCategory name="s2" DisplayName="NE Spirit"/>
+          <MarkerCategory name="s3" DisplayName="SE Spirit"/>
+          <MarkerCategory name="s4" DisplayName="SW Spirit"/>
         </MarkerCategory>
-        <MarkerCategory   name="sc2"   DisplayName="Locations (minimap)" defaultToggle="0" iconFile="Assets/Raids/Spirits.png" inGameVisibility="0" mapVisibility="1">
-          <MarkerCategory name="s1" DisplayName="NW Spirit"/> <MarkerCategory name="s2" DisplayName="NE Spirit"/> <MarkerCategory name="s3" DisplayName="SE Spirit"/> <MarkerCategory name="s4" DisplayName="SW Spirit"/>
+        <MarkerCategory name="sc2" DisplayName="Locations (minimap)" defaultToggle="0" iconFile="Assets/Raids/Spirits.png" inGameVisibility="0" mapVisibility="1" minimapVisibility="1">
+          <MarkerCategory name="s1" DisplayName="NW Spirit"/>
+          <MarkerCategory name="s2" DisplayName="NE Spirit"/>
+          <MarkerCategory name="s3" DisplayName="SE Spirit"/>
+          <MarkerCategory name="s4" DisplayName="SW Spirit"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
-    <MarkerCategory       name="W1_B4" DisplayName="Sabetha">
-      <MarkerCategory     name="c1"    DisplayName="Boundary"   cull="CounterClockwise" fadeFar="500"  fadeNear="375"  trailScale="1.5"               minimapVisibility="0" mapVisibility="0"/>
-      <MarkerCategory     name="c2"    DisplayName="Directions"          color="ffedb8" fadeFar="2750" fadeNear="2250"                 rotate-x="90"  mapDisplaySize="30"/>
-      <MarkerCategory     name="c3"    DisplayName="Max Melee"                          fadeFar="250"  fadeNear="200"  trailScale="1.5"               minimapVisibility="0" mapVisibility="0"/>
-      <MarkerCategory     name="c4"   DisplayName="Compass">
-        <MarkerCategory   name="sc1"  DisplayName="Enable Preview" minimapVisibility="0" mapVisibility="0" tip-description="If enabled, displays a compass&#xA;preview before Sabetha's bridge.&#xA;• The compass switches&#xA;directions every 10 seconds.&#xA;• Allow the next marker to spawn&#xA;to see your custom changes.">
+    <MarkerCategory name="W1_B4" DisplayName="Sabetha" MapID="1062">
+      <MarkerCategory name="c1" DisplayName="Boundary"   alpha="0.75" animSpeed="0"                cull="CounterClockwise" fadeFar="500"  fadeNear="375"  texture="Assets/Boundary/RedLine.png" trailScale="1.5"/>
+      <MarkerCategory name="c2" DisplayName="Directions"                            color="ffedb8"                         fadeFar="2750" fadeNear="2250"                                       rotate-x="90"    mapVisibility="1" minimapVisibility="1" mapDisplaySize="30"/>
+      <MarkerCategory name="c3" DisplayName="Max Melee"  alpha="0.75" animSpeed="0"                                        fadeFar="250"  fadeNear="200"  texture="Assets/Boundary/RedLine.png" trailScale="1.5"/>
+      
+      <MarkerCategory name="c4" DisplayName="Compass">
+        <MarkerCategory name="sc1" DisplayName="Enable Preview" tip-description="If enabled, displays a compass&#xA;preview before Sabetha's bridge.&#xA;• The compass switches&#xA;directions every 10 seconds.&#xA;• Allow the next marker to spawn&#xA;to see your custom changes.">
           <MarkerCategory name="asc1" DisplayName="Welcome Message" tip-description="Displays the initial welcome message."/>
         </MarkerCategory>
-        <MarkerCategory   name="sc2"  DisplayName="Enable Compass"                               minimapVisibility="0" mapVisibility="0" tip-description="If enabled, displays the Sabetha&#xA;Compass while in combat."/>
-        <MarkerCategory   name="sc3"  DisplayName="Cannons" IsSeparator="1" InGameVisibility="0" minimapVisibility="0" mapVisibility="0" tip-description="Options that change when&#xA;compass markers brighten.">
+        <MarkerCategory name="sc2" DisplayName="Enable Compass" tip-description="If enabled, displays the Sabetha&#xA;Compass while in combat."/>
+        <MarkerCategory name="sc3" DisplayName="Cannons" IsSeparator="1" InGameVisibility="0" tip-description="Options that change when&#xA;compass markers brighten.">
           <MarkerCategory name="asc1" DisplayName="All Cannons" defaultToggle="1" tip-description="Brightens markers for the&#xA;last 4 seconds for all cannons.&#xA;(XX:55 - XX:51, XX:25 - XX:21)"/>
           <MarkerCategory name="asc2" DisplayName="1/3 Cannons" defaultToggle="0" tip-description="Brightens markers for the&#xA;last 6 seconds for 1/3 cannons.&#xA;(XX:57 - XX:51, XX:27 - XX:21)"/>
           <MarkerCategory name="asc3" DisplayName="2/4 Cannons" defaultToggle="0" tip-description="Brightens markers for the&#xA;last 6 seconds for 2/4 cannons.&#xA;(XX:57 - XX:51, XX:27 - XX:21)"/>
         </MarkerCategory>
-        <MarkerCategory   name="sc4" DisplayName="Display Options" IsSeparator="1" InGameVisibility="0" minimapVisibility="0" mapVisibility="0" tip-description="Options that change how&#xA;compass markers are displayed.">
+        <MarkerCategory name="sc4" DisplayName="Display Options" IsSeparator="1" InGameVisibility="0" tip-description="Options that change how&#xA;compass markers are displayed.">
           <MarkerCategory name="asc1" DisplayName="Countdown"         defaultToggle="1" tip-description="Dynamically displays a&#xA;countdown to the next cannon."/>
           <MarkerCategory name="asc2" DisplayName="Directions"        defaultToggle="0" tip-description="Displays the direction&#xA;of the next cannon."/>
           <MarkerCategory name="asc3" DisplayName="Numbers"           defaultToggle="0" tip-description="Displays the number&#xA;for the next cannon."/>
@@ -104,132 +111,137 @@
   </MarkerCategory>
   
   <POIs>
-    <!-- ========== VG's Boundary ========== -->
-    <Trail trailData="Assets/Boundary/W1B1-Bound.trl" animSpeed="0" alpha="0.75"                    type="HMP.W1_B1.c1"                                texture="Assets/Boundary/RedLine.png"/>
-    <!-- ========== SW Skip ========== -->
+    <!-- ========== Vale Guardian ========== -->
+    <!-- Boundary -->
+    <Trail trailData="Assets/Boundary/W1B1-Bound.trl" type="HMP.W1_B1.c1"/>
+    
+    <!-- ========== Spirit Woods ========== -->
+    <!-- ===== Abandoned Outpost Skip ===== -->
     <!-- Mesmer -->
-    <POI MapID="1062" xpos="-127.456" ypos="67.100" zpos="-420.086" GUID="HHgLEkJk9EGjZJ88sefs3Q==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.25" rotate="90,0,-45"   specialization="59"/>
-    <POI MapID="1062" xpos="-126.476" ypos="68.026" zpos="-408.575" GUID="3+rbwMnEPkWgnf1Z178l2g==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.4"  rotate="45,0,83"    specialization="59"/>
-    <POI MapID="1062" xpos="-098.713" ypos="67.651" zpos="-403.031" GUID="dfGPEGhY8E+rf6y9d8uMfQ==" type="HMP.W1_B2.c1" fadeFar="1750" fadeNear="1500" iconFile="Assets/Class/Normal/MirSw1-1.png"  iconSize="0.55" rotate="135,15,100" specialization="59"/>
-    <POI MapID="1062" xpos="-072.768" ypos="77.832" zpos="-435.116" GUID="6KOdRRwW/0yzRIweCmHXFw==" type="HMP.W1_B2.c1" fadeFar="1900" fadeNear="1750" iconFile="Assets/Class/Normal/MirJump-2.png" iconSize="0.35" rotate="90,35,55"   specialization="59"/>
-    <POI MapID="1062" xpos="-102.409" ypos="92.306" zpos="-447.787" GUID="csYKUmvMIUq/iaw4EMtoIA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.4"  rotate="85,0,-50"   specialization="59"/>
-    <POI MapID="1062" xpos="-123.918" ypos="85.785" zpos="-428.059" GUID="V7guHrTR302v1sxsDwXVuw==" type="HMP.W1_B2.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.25" rotate="110,0,140"  specialization="59"/>
-    <POI MapID="1062" xpos="-124.429" ypos="88.818" zpos="-422.896" GUID="nQLT2p05MU6Wj0C8Muos6Q==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1350" iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.25" rotate="125,0,270"  specialization="59"/>
-    <POI MapID="1062" xpos="-119.832" ypos="86.679" zpos="-392.791" GUID="Ei0Vbpo9k0edW46b/V3CZA==" type="HMP.W1_B2.c1" fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.5"                      specialization="59"/>
-    <POI MapID="1062" xpos="-118.088" ypos="77.829" zpos="-367.392" GUID="/w8x9WdxxEGXYjlYMDqNmw==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/Mir-1.png"     iconSize="0.5"                      specialization="59"/>
-    <POI MapID="1062" xpos="-131.938" ypos="69.587" zpos="-344.961" GUID="cbamHZaR5EaZGbQhX1jlZg==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/Mir-1.png"     iconSize="0.5"                      specialization="59"/>
-    <POI MapID="1062" xpos="-149.802" ypos="63.236" zpos="-339.373" GUID="aU1U2VKT50OkOn2qWFivEA==" type="HMP.W1_B2.c1" fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Normal/Mir-1.png"     iconSize="0.5"  rotate="135,0,270"  specialization="59"/>
-    <POI MapID="1062" xpos="-144.494" ypos="63.565" zpos="-298.878" GUID="PxDJXui+V0Cav5RLP951AA==" type="HMP.W1_B2.c1" fadeFar="1200" fadeNear="1050" iconFile="Assets/Class/Normal/MirSw1-1.png"  iconSize="0.4"  rotate="90,0,250"   specialization="59"/>
-    <POI MapID="1062" xpos="-126.290" ypos="39.724" zpos="-302.780" GUID="PMxMkPr1b06ESA0JhxhyTw==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/General/MesP-2.png"         iconSize="0.5"  rotate="175,0,260"  specialization="59"/>
-    <POI MapID="1062" xpos="-129.484" ypos="58.183" zpos="-266.982" GUID="DKyVQvAJZ0iQkgyp+ISFKQ==" type="HMP.W1_B2.c1" fadeFar="1750" fadeNear="1500" iconFile="Assets/General/MesP-1.png"         iconSize="0.5"  rotate="190,-10,50" specialization="59"/>
-    <POI MapID="1062" xpos="-204.820" ypos="54.392" zpos="-316.286" GUID="va7mQJkH5k2lNMnN80WoAg==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/General/MesP-1.png"         iconSize="0.5"  rotate="180,0,-70"  specialization="59"/>
+    <POI xpos="-127.456" ypos="67.100" zpos="-420.086" GUID="HHgLEkJk9EGjZJ88sefs3Q==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.25" rotate="90,0,-45"   specialization="59"/>
+    <POI xpos="-126.476" ypos="68.026" zpos="-408.575" GUID="3+rbwMnEPkWgnf1Z178l2g==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.4"  rotate="45,0,83"    specialization="59"/>
+    <POI xpos="-098.713" ypos="67.651" zpos="-403.031" GUID="dfGPEGhY8E+rf6y9d8uMfQ==" type="HMP.W1_B2.c1" fadeFar="1750" fadeNear="1500" iconFile="Assets/Class/Normal/MirSw1-1.png"  iconSize="0.55" rotate="135,15,100" specialization="59"/>
+    <POI xpos="-072.768" ypos="77.832" zpos="-435.116" GUID="6KOdRRwW/0yzRIweCmHXFw==" type="HMP.W1_B2.c1" fadeFar="1900" fadeNear="1750" iconFile="Assets/Class/Normal/MirJump-2.png" iconSize="0.35" rotate="90,35,55"   specialization="59"/>
+    <POI xpos="-102.409" ypos="92.306" zpos="-447.787" GUID="csYKUmvMIUq/iaw4EMtoIA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.4"  rotate="85,0,-50"   specialization="59"/>
+    <POI xpos="-123.918" ypos="85.785" zpos="-428.059" GUID="V7guHrTR302v1sxsDwXVuw==" type="HMP.W1_B2.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.25" rotate="110,0,140"  specialization="59"/>
+    <POI xpos="-124.429" ypos="88.818" zpos="-422.896" GUID="nQLT2p05MU6Wj0C8Muos6Q==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1350" iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.25" rotate="125,0,270"  specialization="59"/>
+    <POI xpos="-119.832" ypos="86.679" zpos="-392.791" GUID="Ei0Vbpo9k0edW46b/V3CZA==" type="HMP.W1_B2.c1" fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Normal/MirJump-1.png" iconSize="0.5"                      specialization="59"/>
+    <POI xpos="-118.088" ypos="77.829" zpos="-367.392" GUID="/w8x9WdxxEGXYjlYMDqNmw==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/Mir-1.png"     iconSize="0.5"                      specialization="59"/>
+    <POI xpos="-131.938" ypos="69.587" zpos="-344.961" GUID="cbamHZaR5EaZGbQhX1jlZg==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/Mir-1.png"     iconSize="0.5"                      specialization="59"/>
+    <POI xpos="-149.802" ypos="63.236" zpos="-339.373" GUID="aU1U2VKT50OkOn2qWFivEA==" type="HMP.W1_B2.c1" fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Normal/Mir-1.png"     iconSize="0.5"  rotate="135,0,270"  specialization="59"/>
+    <POI xpos="-144.494" ypos="63.565" zpos="-298.878" GUID="PxDJXui+V0Cav5RLP951AA==" type="HMP.W1_B2.c1" fadeFar="1200" fadeNear="1050" iconFile="Assets/Class/Normal/MirSw1-1.png"  iconSize="0.4"  rotate="90,0,250"   specialization="59"/>
+    <POI xpos="-126.290" ypos="39.724" zpos="-302.780" GUID="PMxMkPr1b06ESA0JhxhyTw==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/General/MesP-2.png"         iconSize="0.5"  rotate="175,0,260"  specialization="59"/>
+    <POI xpos="-129.484" ypos="58.183" zpos="-266.982" GUID="DKyVQvAJZ0iQkgyp+ISFKQ==" type="HMP.W1_B2.c1" fadeFar="1750" fadeNear="1500" iconFile="Assets/General/MesP-1.png"         iconSize="0.5"  rotate="190,-10,50" specialization="59"/>
+    <POI xpos="-204.820" ypos="54.392" zpos="-316.286" GUID="va7mQJkH5k2lNMnN80WoAg==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/General/MesP-1.png"         iconSize="0.5"  rotate="180,0,-70"  specialization="59"/>
     <!-- Thief -->
-    <POI MapID="1062" xpos="-127.456" ypos="67.100" zpos="-420.086" GUID="lMujjMb/xUm6hR/I6IFA1A==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.25" rotate="90,0,-45"   specialization="7"/>
-    <POI MapID="1062" xpos="-126.476" ypos="68.026" zpos="-408.575" GUID="Z4H2cWHtKkKeYsKJsrIk5w==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.4"  rotate="45,0,83"    specialization="7"/>
-    <POI MapID="1062" xpos="-098.713" ypos="67.651" zpos="-403.031" GUID="FuJw3QjaBE6+pLKTYkVGlw==" type="HMP.W1_B2.c1" fadeFar="1750" fadeNear="1500" iconFile="Assets/Class/Normal/DDSt5-1.png"   iconSize="0.55" rotate="135,15,100" specialization="7"/>
-    <POI MapID="1062" xpos="-072.768" ypos="77.832" zpos="-435.116" GUID="GDtalUKj00mhLRpB5bCRcA==" type="HMP.W1_B2.c1" fadeFar="1900" fadeNear="1750" iconFile="Assets/Class/Normal/DDJump-2.png"  iconSize="0.35" rotate="90,35,55"   specialization="7"/>
-    <POI MapID="1062" xpos="-102.409" ypos="92.306" zpos="-447.787" GUID="DC7JNNsHkEyBj0m8MIayXA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.4"  rotate="85,0,-50"   specialization="7"/>
-    <POI MapID="1062" xpos="-123.918" ypos="85.785" zpos="-428.059" GUID="mvQOUqFIykK0Ls6sfkUMiw==" type="HMP.W1_B2.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.25" rotate="110,0,140"  specialization="7"/>
-    <POI MapID="1062" xpos="-124.429" ypos="88.818" zpos="-422.896" GUID="CO3RCtHCOkW89o5+rcC2rA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1350" iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.25" rotate="125,0,270"  specialization="7"/>
-    <POI MapID="1062" xpos="-119.832" ypos="86.679" zpos="-392.791" GUID="VLjNbgOWnE20wN7xO0g9TQ==" type="HMP.W1_B2.c1" fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.5"                      specialization="7"/>
-    <POI MapID="1062" xpos="-118.088" ypos="77.829" zpos="-367.392" GUID="zTlzaPD4YUylRgBonubiJA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DD-1.png"      iconSize="0.5"                      specialization="7"/>
-    <POI MapID="1062" xpos="-131.938" ypos="69.587" zpos="-344.961" GUID="1QMRZ7wpbkakNrs41bxZcA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DD-1.png"      iconSize="0.5"                      specialization="7"/>
-    <POI MapID="1062" xpos="-149.802" ypos="63.236" zpos="-339.373" GUID="TtA1NM7r4kG5oqhU2O0WlQ==" type="HMP.W1_B2.c1" fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Normal/DD-1.png"      iconSize="0.5"  rotate="135,0,270"  specialization="7"/>
-    <POI MapID="1062" xpos="-144.494" ypos="63.565" zpos="-298.878" GUID="6ZnTCoOtU0qxAZXBF7KcxA==" type="HMP.W1_B2.c1" fadeFar="1200" fadeNear="1050" iconFile="Assets/Class/Normal/DDSt5-1.png"   iconSize="0.4"  rotate="90,0,250"   specialization="7"/>
-    <POI MapID="1062" xpos="-126.290" ypos="39.724" zpos="-302.780" GUID="9MaenBOMwkK2SS5Cb/uUwg==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/General/ThfP-2.png"         iconSize="0.5"  rotate="175,0,260"  specialization="7"/>
-    <POI MapID="1062" xpos="-129.484" ypos="58.183" zpos="-266.982" GUID="W+Jz4L9az0uoa7F9Zgj2Ww==" type="HMP.W1_B2.c1" fadeFar="1750" fadeNear="1500" iconFile="Assets/General/ThfP-1.png"         iconSize="0.5"  rotate="190,-10,50" specialization="7"/>
-    <POI MapID="1062" xpos="-204.820" ypos="54.392" zpos="-316.286" GUID="2nXhVDxSXUaeq8slB7gAgA==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/General/ThfP-1.png"         iconSize="0.5"  rotate="180,0,-70"  specialization="7"/>
-    <!-- ========== SR's Trigger Lines ========== -->
-    <Trail trailData="Assets/Raids/SR-TriggerLines.trl" animSpeed="0" alpha="0.75"                  type="HMP.W1_B2.c2"                                texture="Assets/General/redtrail.png"/>
-    <!-- ========== SW's Pressure Plate Locations ========== -->
-    <POI MapID="1062" xpos="-150.962" ypos="58.568" zpos="-64.9394" GUID="CkQiV00feEmEPFmICGLgbQ==" type="HMP.W1_B2.c3" tip-name="Under Stairs"/>
-    <POI MapID="1062" xpos="-102.302" ypos="72.907" zpos="-79.857"  GUID="syjSv37o/EC7kNQH9y6zlQ==" type="HMP.W1_B2.c3" tip-name="Inside the Pavilion"/>
-    <POI MapID="1062" xpos="-97.2017" ypos="80.331" zpos="-92.9916" GUID="DZIxkqbGVUaWiiP7WL61tA==" type="HMP.W1_B2.c3" tip-name="Jumping Puzzle"/>
-    <POI MapID="1062" xpos="-159.864" ypos="70.895" zpos="-142.444" GUID="TvS5MLCT2ESdSImZB0yeQA==" type="HMP.W1_B2.c3" tip-name="Past Tree Branch"/>
-    <POI MapID="1062" xpos="-106.714" ypos="61.115" zpos="-167.071" GUID="q88mHFFu/EGiG/QA92B6LA==" type="HMP.W1_B2.c3" tip-name="Graveyard"/>
-    <!-- ========== Adrenal Mushrooms ========== -->
-    <POI MapID="1062" xpos="-62.891"  ypos="35.601" zpos="-328.266" GUID="NIW2g7fU3EeVJUnFVGizFg==" type="HMP.W1_B2.c4" script-trigger="hmpCountdown"/>
-    <POI MapID="1062" xpos="-109.287" ypos="41.561" zpos="-355.871" GUID="FkJB4z9esE25iKSGifif9g==" type="HMP.W1_B2.c4" script-trigger="hmpCountdown"/>
+    <POI xpos="-127.456" ypos="67.100" zpos="-420.086" GUID="lMujjMb/xUm6hR/I6IFA1A==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.25" rotate="90,0,-45"   specialization="7"/>
+    <POI xpos="-126.476" ypos="68.026" zpos="-408.575" GUID="Z4H2cWHtKkKeYsKJsrIk5w==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.4"  rotate="45,0,83"    specialization="7"/>
+    <POI xpos="-098.713" ypos="67.651" zpos="-403.031" GUID="FuJw3QjaBE6+pLKTYkVGlw==" type="HMP.W1_B2.c1" fadeFar="1750" fadeNear="1500" iconFile="Assets/Class/Normal/DDSt5-1.png"   iconSize="0.55" rotate="135,15,100" specialization="7"/>
+    <POI xpos="-072.768" ypos="77.832" zpos="-435.116" GUID="GDtalUKj00mhLRpB5bCRcA==" type="HMP.W1_B2.c1" fadeFar="1900" fadeNear="1750" iconFile="Assets/Class/Normal/DDJump-2.png"  iconSize="0.35" rotate="90,35,55"   specialization="7"/>
+    <POI xpos="-102.409" ypos="92.306" zpos="-447.787" GUID="DC7JNNsHkEyBj0m8MIayXA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.4"  rotate="85,0,-50"   specialization="7"/>
+    <POI xpos="-123.918" ypos="85.785" zpos="-428.059" GUID="mvQOUqFIykK0Ls6sfkUMiw==" type="HMP.W1_B2.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.25" rotate="110,0,140"  specialization="7"/>
+    <POI xpos="-124.429" ypos="88.818" zpos="-422.896" GUID="CO3RCtHCOkW89o5+rcC2rA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1350" iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.25" rotate="125,0,270"  specialization="7"/>
+    <POI xpos="-119.832" ypos="86.679" zpos="-392.791" GUID="VLjNbgOWnE20wN7xO0g9TQ==" type="HMP.W1_B2.c1" fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Normal/DDJump-1.png"  iconSize="0.5"                      specialization="7"/>
+    <POI xpos="-118.088" ypos="77.829" zpos="-367.392" GUID="zTlzaPD4YUylRgBonubiJA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DD-1.png"      iconSize="0.5"                      specialization="7"/>
+    <POI xpos="-131.938" ypos="69.587" zpos="-344.961" GUID="1QMRZ7wpbkakNrs41bxZcA==" type="HMP.W1_B2.c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/Class/Normal/DD-1.png"      iconSize="0.5"                      specialization="7"/>
+    <POI xpos="-149.802" ypos="63.236" zpos="-339.373" GUID="TtA1NM7r4kG5oqhU2O0WlQ==" type="HMP.W1_B2.c1" fadeFar="1250" fadeNear="1000" iconFile="Assets/Class/Normal/DD-1.png"      iconSize="0.5"  rotate="135,0,270"  specialization="7"/>
+    <POI xpos="-144.494" ypos="63.565" zpos="-298.878" GUID="6ZnTCoOtU0qxAZXBF7KcxA==" type="HMP.W1_B2.c1" fadeFar="1200" fadeNear="1050" iconFile="Assets/Class/Normal/DDSt5-1.png"   iconSize="0.4"  rotate="90,0,250"   specialization="7"/>
+    <POI xpos="-126.290" ypos="39.724" zpos="-302.780" GUID="9MaenBOMwkK2SS5Cb/uUwg==" type="HMP.W1_B2.c1" fadeFar="650"  fadeNear="500"  iconFile="Assets/General/ThfP-2.png"         iconSize="0.5"  rotate="175,0,260"  specialization="7"/>
+    <POI xpos="-129.484" ypos="58.183" zpos="-266.982" GUID="W+Jz4L9az0uoa7F9Zgj2Ww==" type="HMP.W1_B2.c1" fadeFar="1750" fadeNear="1500" iconFile="Assets/General/ThfP-1.png"         iconSize="0.5"  rotate="190,-10,50" specialization="7"/>
+    <POI xpos="-204.820" ypos="54.392" zpos="-316.286" GUID="2nXhVDxSXUaeq8slB7gAgA==" type="HMP.W1_B2.c1" fadeFar="500"  fadeNear="350"  iconFile="Assets/General/ThfP-1.png"         iconSize="0.5"  rotate="180,0,-70"  specialization="7"/>
+    <!-- ===== SR's Trigger Lines ===== -->
+    <Trail trailData="Assets/Raids/SR-TriggerLines.trl" type="HMP.W1_B2.c2" />
+    <!-- ===== SW's Pressure Plate Locations ===== -->
+    <POI xpos="-150.962" ypos="58.568" zpos="-64.9394" GUID="CkQiV00feEmEPFmICGLgbQ==" type="HMP.W1_B2.c3" tip-name="Under Stairs"/>
+    <POI xpos="-102.302" ypos="72.907" zpos="-79.857"  GUID="syjSv37o/EC7kNQH9y6zlQ==" type="HMP.W1_B2.c3" tip-name="Inside the Pavilion"/>
+    <POI xpos="-97.2017" ypos="80.331" zpos="-92.9916" GUID="DZIxkqbGVUaWiiP7WL61tA==" type="HMP.W1_B2.c3" tip-name="Jumping Puzzle"/>
+    <POI xpos="-159.864" ypos="70.895" zpos="-142.444" GUID="TvS5MLCT2ESdSImZB0yeQA==" type="HMP.W1_B2.c3" tip-name="Past Tree Branch"/>
+    <POI xpos="-106.714" ypos="61.115" zpos="-167.071" GUID="q88mHFFu/EGiG/QA92B6LA==" type="HMP.W1_B2.c3" tip-name="Graveyard"/>
+    <!-- ===== Adrenal Mushrooms ===== -->
+    <POI xpos="-62.891"  ypos="35.601" zpos="-328.266" GUID="NIW2g7fU3EeVJUnFVGizFg==" type="HMP.W1_B2.c4" script-trigger="hmpCountdown"/>
+    <POI xpos="-109.287" ypos="41.561" zpos="-355.871" GUID="FkJB4z9esE25iKSGifif9g==" type="HMP.W1_B2.c4" script-trigger="hmpCountdown"/>
+    
     <!-- ========== Gorseval ========== -->
     <!-- Boundary -->
-    <Trail trailData="Assets/Boundary/W1B2-Bound.trl"   animSpeed="0" alpha="0.9"                   type="HMP.W1_B3.c1"                                texture="Assets/Boundary/RedLine.png"/>
+    <Trail trailData="Assets/Boundary/W1B2-Bound.trl" type="HMP.W1_B3.c1"/>
     <!-- Spirits (in-game) -->
-    <POI MapID="1062" xpos="21.407"   ypos="48.572" zpos="-92.894"  GUID="oEXylxHkdkWsf+eMfVVQIw==" type="HMP.W1_B3.c2.sc1.s1"                                                                                    rotate-z="220"/>
-    <POI MapID="1062" xpos="64.096"   ypos="48.908" zpos="-93.094"  GUID="hGFPtRl7OE6JGHcwC8F18Q==" type="HMP.W1_B3.c2.sc1.s2"                                                                                    rotate-z="135"/>
-    <POI MapID="1062" xpos="62.752"   ypos="48.868" zpos="-131.938" GUID="VVK/FtYXK0COctneNDDPqg==" type="HMP.W1_B3.c2.sc1.s3"/>
-    <POI MapID="1062" xpos="22.018"   ypos="48.618" zpos="-134.791" GUID="0grnFvQGQ0W1GJSM2wXfbA==" type="HMP.W1_B3.c2.sc1.s4"/>
+    <POI xpos="21.407" ypos="48.572" zpos="-92.894"  GUID="oEXylxHkdkWsf+eMfVVQIw==" type="HMP.W1_B3.c2.sc1.s1" rotate-z="220"/>
+    <POI xpos="64.096" ypos="48.908" zpos="-93.094"  GUID="hGFPtRl7OE6JGHcwC8F18Q==" type="HMP.W1_B3.c2.sc1.s2" rotate-z="135"/>
+    <POI xpos="62.752" ypos="48.868" zpos="-131.938" GUID="VVK/FtYXK0COctneNDDPqg==" type="HMP.W1_B3.c2.sc1.s3"/>
+    <POI xpos="22.018" ypos="48.618" zpos="-134.791" GUID="0grnFvQGQ0W1GJSM2wXfbA==" type="HMP.W1_B3.c2.sc1.s4"/>
     <!-- Spirits (minimap) -->
-    <POI MapID="1062" xpos="21.407"   ypos="48.572" zpos="-92.894"  GUID="laPRzd4fDEm62S+dF+oDig==" type="HMP.W1_B3.c2.sc2.s1"/>
-    <POI MapID="1062" xpos="64.096"   ypos="48.908" zpos="-93.094"  GUID="riG7FumyWEqUyf6Xvji4lg==" type="HMP.W1_B3.c2.sc2.s2"/>
-    <POI MapID="1062" xpos="62.752"   ypos="48.868" zpos="-131.938" GUID="kw0IjOs/m0GJDrp8nFXATA==" type="HMP.W1_B3.c2.sc2.s3"/>
-    <POI MapID="1062" xpos="22.018"   ypos="48.618" zpos="-134.791" GUID="GgmtF9j4hkWW/ws/T2La4w==" type="HMP.W1_B3.c2.sc2.s4"/>
+    <POI xpos="21.407" ypos="48.572" zpos="-92.894"  GUID="laPRzd4fDEm62S+dF+oDig==" type="HMP.W1_B3.c2.sc2.s1"/>
+    <POI xpos="64.096" ypos="48.908" zpos="-93.094"  GUID="riG7FumyWEqUyf6Xvji4lg==" type="HMP.W1_B3.c2.sc2.s2"/>
+    <POI xpos="62.752" ypos="48.868" zpos="-131.938" GUID="kw0IjOs/m0GJDrp8nFXATA==" type="HMP.W1_B3.c2.sc2.s3"/>
+    <POI xpos="22.018" ypos="48.618" zpos="-134.791" GUID="GgmtF9j4hkWW/ws/T2La4w==" type="HMP.W1_B3.c2.sc2.s4"/>
+    
     <!-- ========== Sabetha ========== -->
     <!-- Boundary -->
-    <Trail trailData="Assets/Boundary/W1B3-Bound.trl"   animSpeed="0" alpha="0.75"                  type="HMP.W1_B4.c1"                                texture="Assets/Boundary/RedLine.png"/>
+    <Trail trailData="Assets/Boundary/W1B3-Bound.trl" type="HMP.W1_B4.c1"/>
     <!-- Directions (in-game) -->
-    <POI MapID="1062" xpos="-133.137" ypos="62.740" zpos="52.152"   GUID="T08Wbp3oZ0KZ9KzU1Gnfqw==" type="HMP.W1_B4.c2" cull="CounterClockwise"        iconFile="Assets/General/s.png"                              rotate-z="-5"    minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1062" xpos="-97.847"  ypos="62.884" zpos="80.927"   GUID="7AZv3By300CwPslLkQaEnw==" type="HMP.W1_B4.c2" cull="CounterClockwise"        iconFile="Assets/General/e.png"                              rotate-z="85"    minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1062" xpos="-126.366" ypos="62.686" zpos="116.039"  GUID="xxtnBLbCIEuoxx5nBpDqSA==" type="HMP.W1_B4.c2" cull="CounterClockwise"        iconFile="Assets/General/n.png"                              rotate-z="175"   minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1062" xpos="-161.633" ypos="62.066" zpos="87.343"   GUID="+oNUkf6Qx0KK4u9MhYitew==" type="HMP.W1_B4.c2" cull="CounterClockwise"        iconFile="Assets/General/w.png"                              rotate-z="265"   minimapVisibility="0" mapVisibility="0"/>
+    <POI xpos="-133.137" ypos="62.740" zpos="52.152"  GUID="T08Wbp3oZ0KZ9KzU1Gnfqw==" type="HMP.W1_B4.c2" cull="CounterClockwise" iconFile="Assets/General/s.png" rotate-z="-5"/>
+    <POI xpos="-97.847"  ypos="62.884" zpos="80.927"  GUID="7AZv3By300CwPslLkQaEnw==" type="HMP.W1_B4.c2" cull="CounterClockwise" iconFile="Assets/General/e.png" rotate-z="85"/>
+    <POI xpos="-126.366" ypos="62.686" zpos="116.039" GUID="xxtnBLbCIEuoxx5nBpDqSA==" type="HMP.W1_B4.c2" cull="CounterClockwise" iconFile="Assets/General/n.png" rotate-z="175"/>
+    <POI xpos="-161.633" ypos="62.066" zpos="87.343"  GUID="+oNUkf6Qx0KK4u9MhYitew==" type="HMP.W1_B4.c2" cull="CounterClockwise" iconFile="Assets/General/w.png" rotate-z="265"/>
     <!-- Directions (minimap) -->
-    <POI MapID="1062" xpos="-133.137" ypos="62.740" zpos="44.152"   GUID="urlL3qNUp0e4M5lFb2gxyw==" type="HMP.W1_B4.c2"                                iconFile="Assets/General/s.png"                              tip-name="South" inGameVisibility="0"/>
-    <POI MapID="1062" xpos="-89.847"  ypos="62.884" zpos="82.927"   GUID="f6MqlZMqbk2wBTmty3lt1g==" type="HMP.W1_B4.c2"                                iconFile="Assets/General/e.png"                              tip-name="East"  inGameVisibility="0"/>
-    <POI MapID="1062" xpos="-127.366" ypos="62.686" zpos="126.039"  GUID="A9Fo/Z7wLE+m1uR5pxlHcw==" type="HMP.W1_B4.c2"                                iconFile="Assets/General/n.png"                              tip-name="North" inGameVisibility="0"/>
-    <POI MapID="1062" xpos="-171.633" ypos="62.066" zpos="88.843"   GUID="X2SbGwYOdUqy5ZTY69jvGA==" type="HMP.W1_B4.c2"                                iconFile="Assets/General/w.png"                              tip-name="West"  inGameVisibility="0"/>
+    <POI xpos="-133.137" ypos="62.740" zpos="44.152"  GUID="urlL3qNUp0e4M5lFb2gxyw==" type="HMP.W1_B4.c2"                         iconFile="Assets/General/s.png" tip-name="South" inGameVisibility="0" minimapVisibility="1" mapVisibility="1"/>
+    <POI xpos="-89.847"  ypos="62.884" zpos="82.927"  GUID="f6MqlZMqbk2wBTmty3lt1g==" type="HMP.W1_B4.c2"                         iconFile="Assets/General/e.png" tip-name="East"  inGameVisibility="0" minimapVisibility="1" mapVisibility="1"/>
+    <POI xpos="-127.366" ypos="62.686" zpos="126.039" GUID="A9Fo/Z7wLE+m1uR5pxlHcw==" type="HMP.W1_B4.c2"                         iconFile="Assets/General/n.png" tip-name="North" inGameVisibility="0" minimapVisibility="1" mapVisibility="1"/>
+    <POI xpos="-171.633" ypos="62.066" zpos="88.843"  GUID="X2SbGwYOdUqy5ZTY69jvGA==" type="HMP.W1_B4.c2"                         iconFile="Assets/General/w.png" tip-name="West"  inGameVisibility="0" minimapVisibility="1" mapVisibility="1"/>
     <!-- Max Melee -->
-    <Trail trailData="Assets/Raids/sab_maxMelee.trl"  animSpeed="0" alpha="0.75"                    type="HMP.W1_B4.c3"                                texture="Assets/Boundary/RedLine.png"/>
-    <!-- Compass -->
+    <Trail trailData="Assets/Raids/sab_maxMelee.trl" type="HMP.W1_B4.c3"/>
+    <!-- ===== Compass ===== -->
     <!-- ========== Preview Markers (S/W/N/E) ========== -->
-    <POI MapID="1062" xpos="-66.78357" ypos="71.77616" zpos="127.4491" GUID="GT3VUKr89U+Msx9YfNJNaw==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
-    <POI MapID="1062" xpos="-69.28357" ypos="71.77616" zpos="129.9491" GUID="0iY1SSvPvkGoFAIg+avQWg==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
-    <POI MapID="1062" xpos="-66.78357" ypos="71.77616" zpos="132.4491" GUID="tl98DbdmbUWh8llYRFbpmg==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
-    <POI MapID="1062" xpos="-64.28357" ypos="71.77616" zpos="129.9491" GUID="8mzJEKwipkagFud8qIUB1Q==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
-    <POI MapID="1062" xpos="-66.78357" ypos="71.77616" zpos="129.9491" GUID="eCsO398JUk+rc9YbJpR6hw==" type="HMP.W1_B4.c4.sc1.asc1" iconFile="Assets/Raids/W1B4_Preview.png" alpha="0.5" fadeFar="1400" fadeNear="1150" iconSize="1.5" InGameVisibility="1" script-filter="combatFade"/>
-    <POI MapID="1062" xpos="-66.78357" ypos="71.77616" zpos="129.9491" GUID="oqqBdrEeWEyIJ975djVarQ==" type="HMP.W1_B4.c4.sc1.asc1" iconFile="Assets/General/empty.png"      triggerRange="5" script-filter="combatFade" info="Welcome to Sabetha's Cannon Compass!&#xA;&#xA;You're currently looking at a preview version of the compass, which allows you to customize it before the real fight.&#xA;You can do this at the following category: Hero's Pack => Sabetha => Compass. Hover over the categories for more information.&#xA;&#xA;In combat, this compass will follow your character around, only show the relevant direction at a time, and brightens up when it's time to go/throw.&#xA;&#xA;Interact (&quot;F&quot; by default) to hide this message." hide="HMP.W1_B4.c4.sc1.asc1"/>
+    <POI xpos="-66.78357" ypos="71.77616" zpos="127.4491" GUID="GT3VUKr89U+Msx9YfNJNaw==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
+    <POI xpos="-69.28357" ypos="71.77616" zpos="129.9491" GUID="0iY1SSvPvkGoFAIg+avQWg==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
+    <POI xpos="-66.78357" ypos="71.77616" zpos="132.4491" GUID="tl98DbdmbUWh8llYRFbpmg==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
+    <POI xpos="-64.28357" ypos="71.77616" zpos="129.9491" GUID="8mzJEKwipkagFud8qIUB1Q==" type="HMP.W1_B4.c4.sc1"      iconFile="Assets/General/empty.png" ResetLength="10"/>
+    <POI xpos="-66.78357" ypos="71.77616" zpos="129.9491" GUID="eCsO398JUk+rc9YbJpR6hw==" type="HMP.W1_B4.c4.sc1.asc1" iconFile="Assets/Raids/W1B4_Preview.png" alpha="0.5" fadeFar="1400" fadeNear="1150" iconSize="1.5" InGameVisibility="1" script-filter="combatFade"/>
+    <POI xpos="-66.78357" ypos="71.77616" zpos="129.9491" GUID="oqqBdrEeWEyIJ975djVarQ==" type="HMP.W1_B4.c4.sc1.asc1" iconFile="Assets/General/empty.png"      triggerRange="5" script-filter="combatFade" info="Welcome to Sabetha's Cannon Compass!&#xA;&#xA;You're currently looking at a preview version of the compass, which allows you to customize it before the real fight.&#xA;You can do this at the following category: Hero's Pack => Sabetha => Compass. Hover over the categories for more information.&#xA;&#xA;In combat, this compass will follow your character around, only show the relevant direction at a time, and brightens up when it's time to go/throw.&#xA;&#xA;Interact (&quot;F&quot; by default) to hide this message." hide="HMP.W1_B4.c4.sc1.asc1"/>
     <!-- ========== Main Compass Markers ========== -->
-    <POI MapID="1062" GUID="YwAr9DYU/EmxPvCyW9u2hA==" type="HMP.W1_B4.c4.sc2"/>
-    <POI MapID="1062" GUID="jOsogTI0oEia68VMWeqb9Q==" type="HMP.W1_B4.c4.sc2"/>
-    <POI MapID="1062" GUID="lH6MPI5DDEO0AWEE9u2wkA==" type="HMP.W1_B4.c4.sc2"/>
-    <POI MapID="1062" GUID="j04Yp6UO2Euwtx7LupQ8CQ==" type="HMP.W1_B4.c4.sc2"/>
+    <POI GUID="YwAr9DYU/EmxPvCyW9u2hA==" type="HMP.W1_B4.c4.sc2"/>
+    <POI GUID="jOsogTI0oEia68VMWeqb9Q==" type="HMP.W1_B4.c4.sc2"/>
+    <POI GUID="lH6MPI5DDEO0AWEE9u2wkA==" type="HMP.W1_B4.c4.sc2"/>
+    <POI GUID="j04Yp6UO2Euwtx7LupQ8CQ==" type="HMP.W1_B4.c4.sc2"/>
     <!-- ========== Category Filler Markers (so the categories show up for the end-user) ========== -->
-    <POI MapID="1062" GUID="UT3VUKr89U+Msx9YfNJNaw==" type="HMP.W1_B4.c4.sc3.asc1"            InGameVisibility="0" iconFile="Assets/General/empty.png"/>
-    <POI MapID="1062" GUID="nq3OOYfC20qrfh25xtwV1A==" type="HMP.W1_B4.c4.sc3.asc2"            InGameVisibility="0"/>
-    <POI MapID="1062" GUID="Wlk+NWA8cESoWbfsxbQfFg==" type="HMP.W1_B4.c4.sc3.asc3"            InGameVisibility="0"/>
-    <POI MapID="1062" GUID="BEztjEiRmU+A5E1uOiW44g==" type="HMP.W1_B4.c4.sc4.asc1"            InGameVisibility="0"/>
-    <POI MapID="1062" GUID="6ar4EOM7LUSfw0SqBXkf/A==" type="HMP.W1_B4.c4.sc4.asc2"            InGameVisibility="0"/>
-    <POI MapID="1062" GUID="zzbkoGCOxEmMvWBsB19SuQ==" type="HMP.W1_B4.c4.sc4.asc3"            InGameVisibility="0"/>
-    <POI MapID="1062" GUID="ABFLegoQw0ygpzipO04/Ow==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr1" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="Avl7WnhPEU+AUDoKmNQ2DA==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr2" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="YUPWMNtDrEirAIdSUnUkZA==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr3" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="heavfEViukKspJunrUrdtg==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr4" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="f+sewiBVuESXJXE6LDJ9Vg==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr5" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="BgbqfCnM7UOnmYvbx2SBOg==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr6" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="nghAdjz1M0i5/2eldD23eQ==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr7" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="KdOIwblxh0SLHYcx6koZGg==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr8" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="iAHTihkijEy0skZlbV4ApQ==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr1" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="h+5+OS43AEmSPs8ZA2unig==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr2" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="PGT/LzjU1kmRGifUOpaijA==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr3" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="k8tGyRkMhE2jrc3NoTIfiw==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr4" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="GmTRLFL/WkKeNQ7aiFGFoQ==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr5" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="dw3VYBEYakWta2esOqwatQ==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr6" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="nTMfI/YHMkiiVtvyptUoNQ==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr7" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="CyRxJIpUoEiYSJlfjX2y8A==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr8" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="QprEdi3VY0Gx4hE+by/abw==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr1" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="g93D2zB7rUOwnPi5zjPFHA==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr2" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="t0q2Fe+Z20en32Lpt4xOUA==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr3" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="Yt+VH+UEbU2WdiDOBhdkPw==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr4" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="fGljr/TEhEqtsvcRaXiL2g==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr5" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="96n7BEvJuUib1J0hilY08w==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr6" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="aIieIn1HhkWnNabLyaiZSw==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr7" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="JVMFB6Fc7k2BMBdCWisgGA==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr8" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="pbOw4q8FOUKhiptNKwtjSQ==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr1" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="rt5B.s1mFE+s8NtA92nblA==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr2" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="blOuw22qd02S6bW09LXzLA==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr3" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="q+GWER3eu0ezIXQVkcuGgw==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr4" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="MHeERHkYGk+YtaP/OJBz1w==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr5" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="NDlAchkPeku0W7xHAppi9g==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr6" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="xXr4H54RO0Wke/RcTcpzSQ==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr7" InGameVisibility="0"/>
-    <POI MapID="1062" GUID="aqgQmw3o8UCEj2R2otghwQ==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr8" InGameVisibility="0"/>
+    <POI GUID="UT3VUKr89U+Msx9YfNJNaw==" type="HMP.W1_B4.c4.sc3.asc1" iconFile="Assets/General/empty.png"/>
+    <POI GUID="nq3OOYfC20qrfh25xtwV1A==" type="HMP.W1_B4.c4.sc3.asc2"/>
+    <POI GUID="Wlk+NWA8cESoWbfsxbQfFg==" type="HMP.W1_B4.c4.sc3.asc3"/>
+    <POI GUID="BEztjEiRmU+A5E1uOiW44g==" type="HMP.W1_B4.c4.sc4.asc1"/>
+    <POI GUID="6ar4EOM7LUSfw0SqBXkf/A==" type="HMP.W1_B4.c4.sc4.asc2"/>
+    <POI GUID="zzbkoGCOxEmMvWBsB19SuQ==" type="HMP.W1_B4.c4.sc4.asc3"/>
+    <POI GUID="ABFLegoQw0ygpzipO04/Ow==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr1"/>
+    <POI GUID="Avl7WnhPEU+AUDoKmNQ2DA==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr2"/>
+    <POI GUID="YUPWMNtDrEirAIdSUnUkZA==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr3"/>
+    <POI GUID="heavfEViukKspJunrUrdtg==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr4"/>
+    <POI GUID="f+sewiBVuESXJXE6LDJ9Vg==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr5"/>
+    <POI GUID="BgbqfCnM7UOnmYvbx2SBOg==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr6"/>
+    <POI GUID="nghAdjz1M0i5/2eldD23eQ==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr7"/>
+    <POI GUID="KdOIwblxh0SLHYcx6koZGg==" type="HMP.W1_B4.c4.sc4.asc4.dir1.cmdr8"/>
+    <POI GUID="iAHTihkijEy0skZlbV4ApQ==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr1"/>
+    <POI GUID="h+5+OS43AEmSPs8ZA2unig==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr2"/>
+    <POI GUID="PGT/LzjU1kmRGifUOpaijA==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr3"/>
+    <POI GUID="k8tGyRkMhE2jrc3NoTIfiw==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr4"/>
+    <POI GUID="GmTRLFL/WkKeNQ7aiFGFoQ==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr5"/>
+    <POI GUID="dw3VYBEYakWta2esOqwatQ==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr6"/>
+    <POI GUID="nTMfI/YHMkiiVtvyptUoNQ==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr7"/>
+    <POI GUID="CyRxJIpUoEiYSJlfjX2y8A==" type="HMP.W1_B4.c4.sc4.asc4.dir2.cmdr8"/>
+    <POI GUID="QprEdi3VY0Gx4hE+by/abw==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr1"/>
+    <POI GUID="g93D2zB7rUOwnPi5zjPFHA==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr2"/>
+    <POI GUID="t0q2Fe+Z20en32Lpt4xOUA==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr3"/>
+    <POI GUID="Yt+VH+UEbU2WdiDOBhdkPw==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr4"/>
+    <POI GUID="fGljr/TEhEqtsvcRaXiL2g==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr5"/>
+    <POI GUID="96n7BEvJuUib1J0hilY08w==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr6"/>
+    <POI GUID="aIieIn1HhkWnNabLyaiZSw==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr7"/>
+    <POI GUID="JVMFB6Fc7k2BMBdCWisgGA==" type="HMP.W1_B4.c4.sc4.asc4.dir3.cmdr8"/>
+    <POI GUID="pbOw4q8FOUKhiptNKwtjSQ==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr1"/>
+    <POI GUID="rt5B.s1mFE+s8NtA92nblA==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr2"/>
+    <POI GUID="blOuw22qd02S6bW09LXzLA==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr3"/>
+    <POI GUID="q+GWER3eu0ezIXQVkcuGgw==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr4"/>
+    <POI GUID="MHeERHkYGk+YtaP/OJBz1w==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr5"/>
+    <POI GUID="NDlAchkPeku0W7xHAppi9g==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr6"/>
+    <POI GUID="xXr4H54RO0Wke/RcTcpzSQ==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr7"/>
+    <POI GUID="aqgQmw3o8UCEj2R2otghwQ==" type="HMP.W1_B4.c4.sc4.asc4.dir4.cmdr8"/>
   </POIs>
   
   
