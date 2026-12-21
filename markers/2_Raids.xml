@@ -461,288 +461,293 @@
   
   
 <!-- ======================================== BASTION OF THE PENITENT ====================================================================================================================================================== -->
-  <MarkerCategory       name="HMP"   DisplayName="Hero's Pack">
-    <MarkerCategory     name="W4_B1" DisplayName="Cairn"                                            fadeFar="4000" fadeNear="3500"                                                                         mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory   name="c1"    DisplayName="Max Ranges">
-        <MarkerCategory name="sc1"   DisplayName="Max Melee"                                        fadeFar="225"  fadeNear="175"                                        trailScale="1.5"/>
-        <MarkerCategory name="sc2"   DisplayName="Max Agony Range"                defaultToggle="0" fadeFar="225"  fadeNear="175"                                        trailScale="1"                    tip-description="While within this radius, when Agony would be applied to a player, you are ineligible to get it."/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="W4_B1" DisplayName="Cairn" fadeFar="4000" fadeNear="3500" MapID="1188">
+      <MarkerCategory name="c1" DisplayName="Max Ranges" animSpeed="0" texture="Assets/Boundary/RedLine.png">
+        <MarkerCategory name="sc1" DisplayName="Max Melee"                                fadeFar="225"  fadeNear="175" trailScale="1.5"/>
+        <MarkerCategory name="sc2" DisplayName="Max Agony Range"        defaultToggle="0" fadeFar="225"  fadeNear="175" trailScale="1"   tip-description="While within this radius, when Agony would be applied to a player, you are ineligible to get it."/>
+        <MarkerCategory name="sc3" DisplayName="Min Meteor Swarm Range" defaultToggle="0" fadeFar="1000" fadeNear="950" trailScale="1"   tip-description="When within this range, you will not be knocked by Cairn's Meteor Swarm attack."/>
       </MarkerCategory>
-      <MarkerCategory   name="c2"    DisplayName="Green Locations" color="61cc2b" defaultToggle="0"                                heightOffset="-0.05" ypos="33.72"                                       script-filter="combatFade">
-        <MarkerCategory name="sc0"   DisplayName="Information"     IsSeparator="1"                                                                                                                         tip-description="• There are issues with pre-stacking on Slow Greens; strive to avoid doing so.&#xA;• If lua scripts are enabled, disappears on Combat Start&#xA;• Slow Greens: The set of 5 greens; 1 Big, 2 Medium, 2 Small.&#xA;• Tele Greens: The set of 5 greens that spawn as Cairn teleports around.&#xA;• Fast Greens: The set of 5-8 greens that spawn after Cairn's Orbital Sweep."/>
-        <MarkerCategory name="sc1" DisplayName="Starting Green"           defaultToggle="0" iconSize="3.172514" rotate-x="180"/>
+      <MarkerCategory name="c2" DisplayName="Green Locations" color="61cc2b" defaultToggle="0" heightOffset="-0.05" ypos="33.72" script-filter="combatFade">
+        <MarkerCategory name="sc0" DisplayName="Information"                                                         IsSeparator="1" tip-description="• There are issues with pre-stacking on Slow Greens; strive to avoid doing so.&#xA;• If lua scripts are enabled, disappears on Combat Start&#xA;• Slow Greens: The set of 5 greens; 1 Big, 2 Medium, 2 Small.&#xA;• Tele Greens: The set of 5 greens that spawn as Cairn teleports around.&#xA;• Fast Greens: The set of 5-8 greens that spawn after Cairn's Orbital Sweep."/>
+        <MarkerCategory name="sc1" DisplayName="Starting Green" defaultToggle="0" iconSize="3.172514" rotate-x="180"/>
         <MarkerCategory name="sc2" DisplayName="Soft-Phase 1 (100% - 75%)">
-          <MarkerCategory name="asc1" DisplayName="Slow Greens"                                                 rotate-x="180"/>
-          <MarkerCategory name="asc2" DisplayName="Tele Greens"           defaultToggle="0">
-            <MarkerCategory name="yasc1" DisplayName="Numbers"            color="FFFFFF"    iconSize="1.25"     heightOffset="1.25"/>
-            <MarkerCategory name="yasc2" DisplayName="Circles"                              iconSize="2.838267" rotate-x="180"/>
+          <MarkerCategory name="asc1" DisplayName="Slow Greens" rotate-x="180"/>
+          <MarkerCategory name="asc2" DisplayName="Tele Greens" defaultToggle="0">
+            <MarkerCategory name="yasc1" DisplayName="Numbers" color="FFFFFF" heightOffset="1.25" iconSize="1.25"/>
+            <MarkerCategory name="yasc2" DisplayName="Circles"                                    iconSize="2.838267" rotate-x="180"/>
           </MarkerCategory>
-          <MarkerCategory name="asc3" DisplayName="Fast Greens"           defaultToggle="0" iconSize="4.643542" rotate-x="180"/>
+          <MarkerCategory name="asc3" DisplayName="Fast Greens" defaultToggle="0" iconSize="4.643542" rotate-x="180"/>
         </MarkerCategory>
         <MarkerCategory name="sc3" DisplayName="Soft-Phase 2 (75% - 50%)" defaultToggle="0">
-          <MarkerCategory name="asc1" DisplayName="Slow Greens"                                                 rotate-x="180"/>
-          <MarkerCategory name="asc2" DisplayName="Tele Greens"           defaultToggle="0">
-            <MarkerCategory name="yasc1" DisplayName="Numbers"            color="FFFFFF"    iconSize="1.25"     heightOffset="1.25"/>
-            <MarkerCategory name="yasc2" DisplayName="Circles"                              iconSize="2.838267" rotate-x="180"/>
+          <MarkerCategory name="asc1" DisplayName="Slow Greens" rotate-x="180"/>
+          <MarkerCategory name="asc2" DisplayName="Tele Greens" defaultToggle="0">
+            <MarkerCategory name="yasc1" DisplayName="Numbers" color="FFFFFF"heightOffset="1.25" iconSize="1.25"/>
+            <MarkerCategory name="yasc2" DisplayName="Circles"                                   iconSize="2.838267" rotate-x="180"/>
           </MarkerCategory>
-          <MarkerCategory name="asc3" DisplayName="Fast Greens"           defaultToggle="0" iconSize="4.643542" rotate-x="180"/>
+          <MarkerCategory name="asc3" DisplayName="Fast Greens" defaultToggle="0" iconSize="4.643542" rotate-x="180"/>
         </MarkerCategory>
         <MarkerCategory name="sc4" DisplayName="Soft-Phase 3 (50% - 25%)" defaultToggle="0">
-          <MarkerCategory name="asc1" DisplayName="Slow Greens"                                                 rotate-x="180"/>
-          <MarkerCategory name="asc2" DisplayName="Tele Greens"           defaultToggle="0">
-            <MarkerCategory name="yasc1" DisplayName="Numbers"            color="FFFFFF"    iconSize="1.25"     heightOffset="1.25"/>
-            <MarkerCategory name="yasc2" DisplayName="Circles"                              iconSize="2.838267" rotate-x="180"/>
+          <MarkerCategory name="asc1" DisplayName="Slow Greens" rotate-x="180"/>
+          <MarkerCategory name="asc2" DisplayName="Tele Greens" defaultToggle="0">
+            <MarkerCategory name="yasc1" DisplayName="Numbers" color="FFFFFF" heightOffset="1.25" iconSize="1.25"/>
+            <MarkerCategory name="yasc2" DisplayName="Circles"                                    iconSize="2.838267" rotate-x="180"/>
           </MarkerCategory>
-          <MarkerCategory name="asc3" DisplayName="Fast Greens"           defaultToggle="0" iconSize="4.643542" rotate-x="180"/>
+          <MarkerCategory name="asc3" DisplayName="Fast Greens" defaultToggle="0" iconSize="4.643542" rotate-x="180"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5" DisplayName="Soft-Phase 4 (25% - 0%)"  defaultToggle="0">
-          <MarkerCategory name="asc1" DisplayName="Slow Greens"                                                 rotate-x="180"/>
-          <MarkerCategory name="asc2" DisplayName="Tele Greens"           defaultToggle="0">
-            <MarkerCategory name="yasc1" DisplayName="Numbers"            color="FFFFFF"    iconSize="1.25"     heightOffset="1.25"/>
-            <MarkerCategory name="yasc2" DisplayName="Circles"                              iconSize="2.838267" rotate-x="180"/>
+        <MarkerCategory name="sc5" DisplayName="Soft-Phase 4 (25% - 0%)" defaultToggle="0">
+          <MarkerCategory name="asc1" DisplayName="Slow Greens" rotate-x="180"/>
+          <MarkerCategory name="asc2" DisplayName="Tele Greens" defaultToggle="0">
+            <MarkerCategory name="yasc1" DisplayName="Numbers" color="FFFFFF" heightOffset="1.25" iconSize="1.25"/>
+            <MarkerCategory name="yasc2" DisplayName="Circles"                                    iconSize="2.838267" rotate-x="180"/>
           </MarkerCategory>
-          <MarkerCategory name="asc3" DisplayName="Fast Greens"           defaultToggle="0" iconSize="4.643542" rotate-x="180"/>
+          <MarkerCategory name="asc3" DisplayName="Fast Greens" defaultToggle="0" iconSize="4.643542" rotate-x="180"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
-    <MarkerCategory     name="W4_B3" DisplayName="Samarog">
-      <MarkerCategory   name="c1"    DisplayName="Boundary"                                         fadeFar="600"  fadeNear="525"                                        trailScale="1.5"                  mapVisibility="0" minimapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-      <MarkerCategory   name="c2"    DisplayName="Door"               cull="CounterClockwise"       fadeFar="1500" fadeNear="1250" iconFile="Assets/Raids/TrueSight.png" iconSize="0.25"                   mapDisplaySize="12"/>
-      <MarkerCategory   name="c3"    DisplayName="CM Spear Locations" alpha="0.9" defaultToggle="0" fadeFar="3500" fadeNear="3250">
-        <MarkerCategory name="sc1"   DisplayName="Numbers"                                                                                                               iconSize="1.25"/>
-        <MarkerCategory name="sc2"   DisplayName="AoE's"              color="deac50"                                                                                     iconSize="8.15"  rotate-x="180"   mapVisibility="0" minimapVisibility="0"/>
+    <MarkerCategory name="W4_B3" DisplayName="Samarog" MapID="1188">
+      <MarkerCategory name="c1" DisplayName="Boundary" alpha="1" animSpeed="0"                         fadeFar="600"  fadeNear="525"  texture="Assets/Boundary/RedLine.png" trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+      <MarkerCategory name="c2" DisplayName="Door"                             cull="CounterClockwise" fadeFar="1500" fadeNear="1250" iconFile="Assets/Raids/TrueSight.png" iconSize="0.25"  mapVisibility="1" minimapVisibility="1" mapDisplaySize="12" tip-name="Rubble for Door Key"/>
+      <MarkerCategory name="c3" DisplayName="CM Spear Locations" alpha="0.9" defaultToggle="0" fadeFar="3500" fadeNear="3250">
+        <MarkerCategory name="sc1" DisplayName="Numbers"                iconSize="1.25"                mapVisibility="1" minimapVisibility="1"/>
+        <MarkerCategory name="sc2" DisplayName="AoE's"   color="deac50" iconSize="8.15" rotate-x="180"/>
       </MarkerCategory>
     </MarkerCategory>
-    <MarkerCategory     name="W4_B4" DisplayName="Deimos">
-      <MarkerCategory   name="c1"    Displayname="Boundary"           cull="CounterClockwise"       fadeFar="500"  fadeNear="375"                                        trailScale="1.5"                  mapVisibility="0" minimapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start">
+    <MarkerCategory name="W4_B4" DisplayName="Deimos" MapID="1188">
+      <MarkerCategory name="c1" Displayname="Boundary" alpha="1" animSpeed="0" cull="CounterClockwise" fadeFar="500" fadeNear="375" texture="Assets/Boundary/RedLine.png" trailScale="1.5" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start">
       </MarkerCategory>
     </MarkerCategory>
   </MarkerCategory>
+  
   <POIs>
-    <!-- ==================== Cairn ==================== -->
+    <!-- ============================== Cairn ============================== -->
     <!-- Max Ranges -->
-    <Trail trailData="Assets/Raids/cairn_maxMelee.trl"     animSpeed="0" alpha="0.75"                      type="HMP.W4_B1.c1.sc1" texture="Assets/Boundary/RedLine.png"/>
-    <Trail trailData="Assets/Raids/w4b1_maxAgonyRange.trl" animSpeed="0" alpha="0.85"                      type="HMP.W4_B1.c1.sc2" texture="Assets/Boundary/RedLine.png"/>
-    <!-- Green Positions -->
+    <Trail trailData="Assets/Raids/cairn_maxMelee.trl"       alpha="0.75" type="HMP.W4_B1.c1.sc1"/>
+    <Trail trailData="Assets/Raids/w4b1_maxAgonyRange.trl"   alpha="0.85" type="HMP.W4_B1.c1.sc2"/>
+    <Trail trailData="Assets/Raids/cairn_minMeteorSwarm.trl" alpha="0.85" type="HMP.W4_B1.c1.sc3"/>
+    <!-- ========== Green Positions ========== -->
     <!-- Marker for Separator -->
-    <POI MapID="1188" xpos="0" ypos="0" zpos="0" GUID="2eP0rDU4+0Sj0LxHVWZTIg==" type="HMP.W4_B1.c2.sc0" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <!-- ~~~~~ IN-GAME ~~~~~ -->
+    <POI GUID="2eP0rDU4+0Sj0LxHVWZTIg==" type="HMP.W4_B1.c2.sc0" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <!-- ===== IN-GAME ===== -->
     <!-- Start -->
-    <POI MapID="1188" xpos="370.466" zpos="60.458" type="HMP.W4_B1.c2.sc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="370.466" zpos="60.458" type="HMP.W4_B1.c2.sc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="370.466" zpos="60.458" type="HMP.W4_B1.c2.sc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="370.466" zpos="60.458" type="HMP.W4_B1.c2.sc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
     <!-- P1 - Slow Greens (Big / Medium / Medium / Small / Small)-->
-    <POI MapID="1188" xpos="359.163" zpos="59.055" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="4.631591"/>
-    <POI MapID="1188" xpos="359.163" zpos="59.055" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="4.631591"/>
-    <POI MapID="1188" xpos="350.667" zpos="55.9"   type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="350.667" zpos="55.9"   type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="356.052" zpos="37.097" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="356.052" zpos="37.097" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="365.496" zpos="42.753" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
-    <POI MapID="1188" xpos="365.496" zpos="42.753" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
-    <POI MapID="1188" xpos="368.597" zpos="58.575" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
-    <POI MapID="1188" xpos="368.597" zpos="58.575" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
+    <POI xpos="359.163" zpos="59.055" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="4.631591"/>
+    <POI xpos="359.163" zpos="59.055" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="4.631591"/>
+    <POI xpos="350.667" zpos="55.9"   type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
+    <POI xpos="350.667" zpos="55.9"   type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
+    <POI xpos="356.052" zpos="37.097" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
+    <POI xpos="356.052" zpos="37.097" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
+    <POI xpos="365.496" zpos="42.753" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
+    <POI xpos="365.496" zpos="42.753" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
+    <POI xpos="368.597" zpos="58.575" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
+    <POI xpos="368.597" zpos="58.575" type="HMP.W4_B1.c2.sc2.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
     <!-- P1 - Tele Greens -->
-    <POI MapID="1188" xpos="364.134" zpos="27.397" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/1.png"/>
-    <POI MapID="1188" xpos="387.136" zpos="53.691" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/2.png"/>
-    <POI MapID="1188" xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/3.png"/>
-    <POI MapID="1188" xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/4.png"/>
-    <POI MapID="1188" xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/5.png"/>
-    <POI MapID="1188" xpos="364.134" zpos="27.397" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="364.134" zpos="27.397" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="387.136" zpos="53.691" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="387.136" zpos="53.691" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="364.134" zpos="27.397" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/1.png"/>
+    <POI xpos="387.136" zpos="53.691" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/2.png"/>
+    <POI xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/3.png"/>
+    <POI xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/4.png"/>
+    <POI xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc2.asc2.yasc1"              iconFile="Assets/Numbers/5.png"/>
+    <POI xpos="364.134" zpos="27.397" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="364.134" zpos="27.397" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="387.136" zpos="53.691" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="387.136" zpos="53.691" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc2.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
     <!-- P1 - Fast Greens -->
-    <POI MapID="1188" xpos="375.59"  zpos="72.59"  type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="375.59"  zpos="72.59"  type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="349.864" zpos="72.988" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="349.864" zpos="72.988" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="376.829" zpos="54.064" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="376.829" zpos="54.064" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="388.109" zpos="42.99"  type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="388.109" zpos="42.99"  type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="364.584" zpos="21.911" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="364.584" zpos="21.911" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="361.587" zpos="32.262" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="361.587" zpos="32.262" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="341.83"  zpos="32.523" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="341.83"  zpos="32.523" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="349.824" zpos="54.881" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="349.824" zpos="54.881" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="375.59"  zpos="72.59"  type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="375.59"  zpos="72.59"  type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="349.864" zpos="72.988" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="349.864" zpos="72.988" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="376.829" zpos="54.064" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="376.829" zpos="54.064" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="388.109" zpos="42.99"  type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="388.109" zpos="42.99"  type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="364.584" zpos="21.911" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="364.584" zpos="21.911" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="361.587" zpos="32.262" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="361.587" zpos="32.262" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="341.83"  zpos="32.523" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="341.83"  zpos="32.523" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="349.824" zpos="54.881" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="349.824" zpos="54.881" type="HMP.W4_B1.c2.sc2.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
     <!-- P2 - Slow Greens (Big / Medium / Medium / Small / Small) -->
-    <POI MapID="1188" xpos="371.63"  zpos="43.175" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="4.631591"/>
-    <POI MapID="1188" xpos="371.63"  zpos="43.175" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="4.631591"/>
-    <POI MapID="1188" xpos="360.497" zpos="59.181" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="360.497" zpos="59.181" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="382.298" zpos="61.193" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="382.298" zpos="61.193" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="348.427" zpos="46.911" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
-    <POI MapID="1188" xpos="348.427" zpos="46.911" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
-    <POI MapID="1188" xpos="360.738" zpos="34.612" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
-    <POI MapID="1188" xpos="360.738" zpos="34.612" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
+    <POI xpos="371.63"  zpos="43.175" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="4.631591"/>
+    <POI xpos="371.63"  zpos="43.175" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="4.631591"/>
+    <POI xpos="360.497" zpos="59.181" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
+    <POI xpos="360.497" zpos="59.181" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
+    <POI xpos="382.298" zpos="61.193" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
+    <POI xpos="382.298" zpos="61.193" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
+    <POI xpos="348.427" zpos="46.911" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
+    <POI xpos="348.427" zpos="46.911" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
+    <POI xpos="360.738" zpos="34.612" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
+    <POI xpos="360.738" zpos="34.612" type="HMP.W4_B1.c2.sc3.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
     <!-- P2 - Tele Greens -->
-    <POI MapID="1188" xpos="391.574" zpos="63.726" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/1.png"/>
-    <POI MapID="1188" xpos="375.927" zpos="79.138" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/2.png"/>
-    <POI MapID="1188" xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/3.png"/>
-    <POI MapID="1188" xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/4.png"/>
-    <POI MapID="1188" xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/5.png"/>
-    <POI MapID="1188" xpos="391.574" zpos="63.726" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="391.574" zpos="63.726" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="375.927" zpos="79.138" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="375.927" zpos="79.138" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="391.574" zpos="63.726" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/1.png"/>
+    <POI xpos="375.927" zpos="79.138" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/2.png"/>
+    <POI xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/3.png"/>
+    <POI xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/4.png"/>
+    <POI xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc3.asc2.yasc1"              iconFile="Assets/Numbers/5.png"/>
+    <POI xpos="391.574" zpos="63.726" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="391.574" zpos="63.726" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="375.927" zpos="79.138" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="375.927" zpos="79.138" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="363.967" zpos="78.203" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="340.106" zpos="52.561" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="364.591" zpos="51.167" type="HMP.W4_B1.c2.sc3.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
     <!-- P2 - Fast Greens -->
-    <POI MapID="1188" xpos="355.579" zpos="40.38"  type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="355.579" zpos="40.38"  type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="363.677" zpos="34.769" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="363.677" zpos="34.769" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="352.526" zpos="53.364" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="352.526" zpos="53.364" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="370.632" zpos="37.336" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="370.632" zpos="37.336" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="363.106" zpos="66.413" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="363.106" zpos="66.413" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="382.76"  zpos="67.363" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="382.76"  zpos="67.363" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="395.038" zpos="51.147" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="395.038" zpos="51.147" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="355.579" zpos="40.38"  type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="355.579" zpos="40.38"  type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="363.677" zpos="34.769" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="363.677" zpos="34.769" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="352.526" zpos="53.364" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="352.526" zpos="53.364" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="370.632" zpos="37.336" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="370.632" zpos="37.336" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="363.106" zpos="66.413" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="363.106" zpos="66.413" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="382.76"  zpos="67.363" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="382.76"  zpos="67.363" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="395.038" zpos="51.147" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="395.038" zpos="51.147" type="HMP.W4_B1.c2.sc3.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
     <!-- P3 - Slow Greens (Big / Medium / Medium / Small / Small) -->
-    <POI MapID="1188" xpos="360.093" zpos="29.186" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="4.631591"/>
-    <POI MapID="1188" xpos="360.093" zpos="29.186" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="4.631591"/>
-    <POI MapID="1188" xpos="377.947" zpos="70.691" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="377.947" zpos="70.691" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="353.835" zpos="65.678" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="353.835" zpos="65.678" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="343.174" zpos="43.344" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
-    <POI MapID="1188" xpos="343.174" zpos="43.344" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
-    <POI MapID="1188" xpos="391.203" zpos="50.452" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
-    <POI MapID="1188" xpos="391.203" zpos="50.452" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
+    <POI xpos="360.093" zpos="29.186" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="4.631591"/>
+    <POI xpos="360.093" zpos="29.186" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="4.631591"/>
+    <POI xpos="377.947" zpos="70.691" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
+    <POI xpos="377.947" zpos="70.691" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
+    <POI xpos="353.835" zpos="65.678" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
+    <POI xpos="353.835" zpos="65.678" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
+    <POI xpos="343.174" zpos="43.344" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
+    <POI xpos="343.174" zpos="43.344" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
+    <POI xpos="391.203" zpos="50.452" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
+    <POI xpos="391.203" zpos="50.452" type="HMP.W4_B1.c2.sc4.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
     <!-- P3 - Tele Greens -->
-    <POI MapID="1188" xpos="379.384" zpos="50.926" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/1.png"/>
-    <POI MapID="1188" xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/2.png"/>
-    <POI MapID="1188" xpos="367.871" zpos="24.918" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/3.png"/>
-    <POI MapID="1188" xpos="344.688" zpos="59.966" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/4.png"/>
-    <POI MapID="1188" xpos="388.292" zpos="69.557" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/5.png"/>
-    <POI MapID="1188" xpos="379.384" zpos="50.926" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="379.384" zpos="50.926" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="367.871" zpos="24.918" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="367.871" zpos="24.918" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="344.688" zpos="59.966" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="344.688" zpos="59.966" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="388.292" zpos="69.557" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="388.292" zpos="69.557" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="379.384" zpos="50.926" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/1.png"/>
+    <POI xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/2.png"/>
+    <POI xpos="367.871" zpos="24.918" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/3.png"/>
+    <POI xpos="344.688" zpos="59.966" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/4.png"/>
+    <POI xpos="388.292" zpos="69.557" type="HMP.W4_B1.c2.sc4.asc2.yasc1"              iconFile="Assets/Numbers/5.png"/>
+    <POI xpos="379.384" zpos="50.926" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="379.384" zpos="50.926" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="367.871" zpos="24.918" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="367.871" zpos="24.918" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="344.688" zpos="59.966" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="344.688" zpos="59.966" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="388.292" zpos="69.557" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="388.292" zpos="69.557" type="HMP.W4_B1.c2.sc4.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
     <!-- P3 - Fast Greens -->
-    <POI MapID="1188" xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="382.397" zpos="51.304" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="382.397" zpos="51.304" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="381.62"  zpos="33.685" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="381.62"  zpos="33.685" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="364.723" zpos="67.044" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="364.723" zpos="67.044" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="348.13"  zpos="51.171" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="348.13"  zpos="51.171" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="349.623" zpos="67.565" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="349.623" zpos="67.565" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="381.203" zpos="68.066" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="382.397" zpos="51.304" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="382.397" zpos="51.304" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="381.62"  zpos="33.685" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="381.62"  zpos="33.685" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="364.723" zpos="67.044" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="364.723" zpos="67.044" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="348.13"  zpos="51.171" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="348.13"  zpos="51.171" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="349.623" zpos="67.565" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="349.623" zpos="67.565" type="HMP.W4_B1.c2.sc4.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
     <!-- P4 - Slow Greens (Big / Medium / Medium / Small / Small) -->
-    <POI MapID="1188" xpos="351.46"  zpos="77.419" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="4.631591"/>
-    <POI MapID="1188" xpos="351.46"  zpos="77.419" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="4.631591"/>
-    <POI MapID="1188" xpos="379.189" zpos="57.493" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="379.189" zpos="57.493" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="370.39"  zpos="22.503" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="370.39"  zpos="22.503" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
-    <POI MapID="1188" xpos="387.802" zpos="71.052" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
-    <POI MapID="1188" xpos="387.802" zpos="71.052" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
-    <POI MapID="1188" xpos="390.52"  zpos="53.084" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
-    <POI MapID="1188" xpos="390.52"  zpos="53.084" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
+    <POI xpos="351.46"  zpos="77.419" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="4.631591"/>
+    <POI xpos="351.46"  zpos="77.419" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="4.631591"/>
+    <POI xpos="379.189" zpos="57.493" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
+    <POI xpos="379.189" zpos="57.493" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
+    <POI xpos="370.39"  zpos="22.503" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="2.1012163"/>
+    <POI xpos="370.39"  zpos="22.503" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="2.1012163"/>
+    <POI xpos="387.802" zpos="71.052" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
+    <POI xpos="387.802" zpos="71.052" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
+    <POI xpos="390.52"  zpos="53.084" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png" iconSize="1.432651"/>
+    <POI xpos="390.52"  zpos="53.084" type="HMP.W4_B1.c2.sc5.asc1" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"       iconSize="1.432651"/>
     <!-- P4 - Tele Greens -->
-    <POI MapID="1188" xpos="370.317" zpos="58.362" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/1.png"/>
-    <POI MapID="1188" xpos="386.057" zpos="34.298" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/2.png"/>
-    <POI MapID="1188" xpos="361.005" zpos="79.228" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/3.png"/>
-    <POI MapID="1188" xpos="376.994" zpos="47.497" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/4.png"/>
-    <POI MapID="1188" xpos="345.275" zpos="36.414" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/5.png"/>
-    <POI MapID="1188" xpos="370.317" zpos="58.362" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="370.317" zpos="58.362" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="386.057" zpos="34.298" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="386.057" zpos="34.298" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="376.994" zpos="47.497" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="376.994" zpos="47.497" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="361.005" zpos="79.228" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="361.005" zpos="79.228" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="345.275" zpos="36.414" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="345.275" zpos="36.414" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="370.317" zpos="58.362" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/1.png"/>
+    <POI xpos="386.057" zpos="34.298" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/2.png"/>
+    <POI xpos="361.005" zpos="79.228" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/3.png"/>
+    <POI xpos="376.994" zpos="47.497" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/4.png"/>
+    <POI xpos="345.275" zpos="36.414" type="HMP.W4_B1.c2.sc5.asc2.yasc1"              iconFile="Assets/Numbers/5.png"/>
+    <POI xpos="370.317" zpos="58.362" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="370.317" zpos="58.362" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="386.057" zpos="34.298" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="386.057" zpos="34.298" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="376.994" zpos="47.497" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="376.994" zpos="47.497" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="361.005" zpos="79.228" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="361.005" zpos="79.228" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="345.275" zpos="36.414" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="345.275" zpos="36.414" type="HMP.W4_B1.c2.sc5.asc2.yasc2" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
     <!-- P4 - Fast Greens -->
-    <POI MapID="1188" xpos="343.89"  zpos="52.751" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="343.89"  zpos="52.751" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="334.589" zpos="50.996" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="334.589" zpos="50.996" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="385.303" zpos="72.632" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="385.303" zpos="72.632" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="363.354" zpos="81.231" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="363.354" zpos="81.231" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="387.101" zpos="51.111" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
-    <POI MapID="1188" xpos="387.101" zpos="51.111" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
-    <!-- ==================== Samarog ==================== -->
+    <POI xpos="343.89"  zpos="52.751" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="343.89"  zpos="52.751" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="334.589" zpos="50.996" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="334.589" zpos="50.996" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="385.303" zpos="72.632" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="385.303" zpos="72.632" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="363.354" zpos="81.231" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="363.354" zpos="81.231" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="387.101" zpos="51.111" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.35" iconFile="Assets/Shapes/CircleFill.png"/>
+    <POI xpos="387.101" zpos="51.111" type="HMP.W4_B1.c2.sc5.asc3" alpha="0.9"  iconFile="Assets/Shapes/Orb5.png"/>
+    
+    <!-- ============================== Samarog ============================== -->
     <!-- Boundary -->
-    <Trail trailData="Assets/Boundary/W4B3-Bound.trl"  animSpeed="0" alpha="1"                         type="HMP.W4_B3.c1"     texture="Assets/Boundary/RedLine.png"/>
+    <Trail trailData="Assets/Boundary/W4B3-Bound.trl" type="HMP.W4_B3.c1"/>
     <!-- Door -->
-    <POI MapID="1188" xpos="101.351"  ypos="105.300" zpos="115.941" GUID="AJnnDYZUAEGXGxOx3Zqchg==" type="HMP.W4_B3.c2"                                     rotate="155,0,50"  tip-name="Rubble for Door Key"/>
-    <POI MapID="1188" xpos="57.325"   ypos="97.480"  zpos="53.245"  GUID="qZr3hbBj4U2M8eDHAVUo4Q==" type="HMP.W4_B3.c2"                                     rotate="120,0,-25" tip-name="Rubble for Door Key"/>
-    <POI MapID="1188" xpos="22.747"   ypos="111.443" zpos="103.244" GUID="RvtVRF00I02rBTNZVVAE/Q==" type="HMP.W4_B3.c2"                                     rotate="120,0,235" tip-name="Rubble for Door Key"/>
-    <POI MapID="1188" xpos="-11.344"  ypos="120.690" zpos="87.571"  GUID="Fr/eTEAoO06UgxlWr6JrWg==" type="HMP.W4_B3.c2"                                     rotate="160,0,72"  tip-name="Rubble for Door Key"/>
-    <!-- Samarog CM Spear Locations -->
+    <POI xpos="101.351" ypos="105.300" zpos="115.941" GUID="AJnnDYZUAEGXGxOx3Zqchg==" type="HMP.W4_B3.c2" rotate="155,0,50"/>
+    <POI xpos="57.325"  ypos="97.480"  zpos="53.245"  GUID="qZr3hbBj4U2M8eDHAVUo4Q==" type="HMP.W4_B3.c2" rotate="120,0,-25"/>
+    <POI xpos="22.747"  ypos="111.443" zpos="103.244" GUID="RvtVRF00I02rBTNZVVAE/Q==" type="HMP.W4_B3.c2" rotate="120,0,235"/>
+    <POI xpos="-11.344" ypos="120.690" zpos="87.571"  GUID="Fr/eTEAoO06UgxlWr6JrWg==" type="HMP.W4_B3.c2" rotate="160,0,72"/>
+    <!-- ========== Samarog CM Spear Locations ========== -->
     <!-- Spawn Order -->
-    <POI MapID="1188" xpos="-99.9579" ypos="129.039" zpos="88.3492" GUID="dIaeOfdzWECZ/QSzaxrwCA==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/1.png"/>
-    <POI MapID="1188" xpos="-100.077" ypos="129.039" zpos="68.0541" GUID="CZXBNoEqV0S0feDWl3a2cg==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/2.png"/>
-    <POI MapID="1188" xpos="-100.291" ypos="129.039" zpos="47.5306" GUID="gcd+XEVsXE6NFrXQ1qtysQ==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/3.png"/>
-    <POI MapID="1188" xpos="-81.6473" ypos="129.039" zpos="48.7055" GUID="YODJWNUj90+e8w+7roGsVg==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/4.png"/>
-    <POI MapID="1188" xpos="-80.8687" ypos="129.039" zpos="68.2828" GUID="B/fNMt018kek46/5asurSA==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/5.png"/>
-    <POI MapID="1188" xpos="-80.1187" ypos="129.039" zpos="87.1555" GUID="khddqMxi1UuZrVBNx+U9Hg==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/6.png"/>
-    <POI MapID="1188" xpos="-79.5845" ypos="129.039" zpos="106.197" GUID="sDXEHXbAVUeKZt6fpUGGlQ==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/7.png"/>
-    <POI MapID="1188" xpos="-99.0345" ypos="129.039" zpos="108.038" GUID="63Ox2DZ8aUeLEPM9jDdMbQ==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/8.png"/>
-    <POI MapID="1188" xpos="-118.275" ypos="129.039" zpos="108.482" GUID="lrsAnfNGAkySqcHSz0xMLw==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/9.png"/>
-    <POI MapID="1188" xpos="-119.001" ypos="129.039" zpos="88.5207" GUID="ORDUMRW/zU2GdRw86KoLHg==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/10.png"/>
-    <POI MapID="1188" xpos="-119.412" ypos="129.039" zpos="67.7453" GUID="ZE1ggr7V8EyGNyWfjNfPpw==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/11.png"/>
-    <POI MapID="1188" xpos="-119.615" ypos="129.039" zpos="46.3155" GUID="03arLwFQS0Gvzx4eqxLyBQ==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/12.png"/>
+    <POI xpos="-99.9579" ypos="129.039" zpos="88.3492" GUID="dIaeOfdzWECZ/QSzaxrwCA==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/1.png"/>
+    <POI xpos="-100.077" ypos="129.039" zpos="68.0541" GUID="CZXBNoEqV0S0feDWl3a2cg==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/2.png"/>
+    <POI xpos="-100.291" ypos="129.039" zpos="47.5306" GUID="gcd+XEVsXE6NFrXQ1qtysQ==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/3.png"/>
+    <POI xpos="-81.6473" ypos="129.039" zpos="48.7055" GUID="YODJWNUj90+e8w+7roGsVg==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/4.png"/>
+    <POI xpos="-80.8687" ypos="129.039" zpos="68.2828" GUID="B/fNMt018kek46/5asurSA==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/5.png"/>
+    <POI xpos="-80.1187" ypos="129.039" zpos="87.1555" GUID="khddqMxi1UuZrVBNx+U9Hg==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/6.png"/>
+    <POI xpos="-79.5845" ypos="129.039" zpos="106.197" GUID="sDXEHXbAVUeKZt6fpUGGlQ==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/7.png"/>
+    <POI xpos="-99.0345" ypos="129.039" zpos="108.038" GUID="63Ox2DZ8aUeLEPM9jDdMbQ==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/8.png"/>
+    <POI xpos="-118.275" ypos="129.039" zpos="108.482" GUID="lrsAnfNGAkySqcHSz0xMLw==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/9.png"/>
+    <POI xpos="-119.001" ypos="129.039" zpos="88.5207" GUID="ORDUMRW/zU2GdRw86KoLHg==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/10.png"/>
+    <POI xpos="-119.412" ypos="129.039" zpos="67.7453" GUID="ZE1ggr7V8EyGNyWfjNfPpw==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/11.png"/>
+    <POI xpos="-119.615" ypos="129.039" zpos="46.3155" GUID="03arLwFQS0Gvzx4eqxLyBQ==" type="HMP.W4_B3.c3.sc1" iconFile="Assets/General/12.png"/>
     <!-- Border -->
-    <POI MapID="1188" xpos="-99.9579" ypos="127.839" zpos="88.3492" GUID="jmrcyovmyU+nx2KAnF9nMw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-100.077" ypos="127.839" zpos="68.0541" GUID="nl4F8ILtGUKtEq7eZNkViQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-100.291" ypos="127.839" zpos="47.5306" GUID="WkI+MHXpbkWCHSIe9+YqCg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-81.6473" ypos="127.839" zpos="48.7055" GUID="DIeedDcNwkeRLBSZDobvOQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-80.8687" ypos="127.839" zpos="68.2828" GUID="TzASD+QyGEeLYxX2PiAQDg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-80.1187" ypos="127.839" zpos="87.1555" GUID="7BQjyKXR7UC/1uhu47ppWw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-79.5845" ypos="127.839" zpos="106.197" GUID="fN+0p4kBmkKrMI7L230MVw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-99.0345" ypos="127.839" zpos="108.038" GUID="XVnhrtC2Mk+u48+2LyWDtA==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-118.275" ypos="127.839" zpos="108.482" GUID="0lBCrVHCb0eHty5L9YJViQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-119.001" ypos="127.839" zpos="88.5207" GUID="CbsPmOH8206p0/PCRrqWLQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-119.412" ypos="127.839" zpos="67.7453" GUID="VxdhRq38ukey80+/oO8auQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
-    <POI MapID="1188" xpos="-119.615" ypos="127.839" zpos="46.3155" GUID="9wOZXQt3+kG6MeGAf9TUJA==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-99.9579" ypos="127.839" zpos="88.3492" GUID="jmrcyovmyU+nx2KAnF9nMw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-100.077" ypos="127.839" zpos="68.0541" GUID="nl4F8ILtGUKtEq7eZNkViQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-100.291" ypos="127.839" zpos="47.5306" GUID="WkI+MHXpbkWCHSIe9+YqCg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-81.6473" ypos="127.839" zpos="48.7055" GUID="DIeedDcNwkeRLBSZDobvOQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-80.8687" ypos="127.839" zpos="68.2828" GUID="TzASD+QyGEeLYxX2PiAQDg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-80.1187" ypos="127.839" zpos="87.1555" GUID="7BQjyKXR7UC/1uhu47ppWw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-79.5845" ypos="127.839" zpos="106.197" GUID="fN+0p4kBmkKrMI7L230MVw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-99.0345" ypos="127.839" zpos="108.038" GUID="XVnhrtC2Mk+u48+2LyWDtA==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-118.275" ypos="127.839" zpos="108.482" GUID="0lBCrVHCb0eHty5L9YJViQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-119.001" ypos="127.839" zpos="88.5207" GUID="CbsPmOH8206p0/PCRrqWLQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-119.412" ypos="127.839" zpos="67.7453" GUID="VxdhRq38ukey80+/oO8auQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
+    <POI xpos="-119.615" ypos="127.839" zpos="46.3155" GUID="9wOZXQt3+kG6MeGAf9TUJA==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/Orb5.png"/>
     <!-- AoE Fill -->
-    <POI MapID="1188" xpos="-99.9579" ypos="127.839" zpos="88.3492" GUID="netZc5xfvkm/CPDq3mI6aw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-100.077" ypos="127.839" zpos="68.0541" GUID="CojBwb6cqEexKD51A+aafw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-100.291" ypos="127.839" zpos="47.5306" GUID="Qb3PdevwdkWDsey1V+7eZg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-81.6473" ypos="127.839" zpos="48.7055" GUID="5mvwSJBVxkmKqSLzensrNw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-80.8687" ypos="127.839" zpos="68.2828" GUID="zMP3apjZX0yhLAiF3duhNA==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-80.1187" ypos="127.839" zpos="87.1555" GUID="zJiPzBPqxESBtAbq+nR56g==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-79.5845" ypos="127.839" zpos="106.197" GUID="OohAowoMV0i4gaTCfBWadg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-99.0345" ypos="127.839" zpos="108.038" GUID="nfy5TA5e10e0hVkUcijzsQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-118.275" ypos="127.839" zpos="108.482" GUID="BuzFEyymAkGBb9n/bs+urg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-119.001" ypos="127.839" zpos="88.5207" GUID="3WT7d8OiRUS6P42HHpdKpA==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-119.412" ypos="127.839" zpos="67.7453" GUID="n4eb60mv0Eu3Y1ZkX/1ZLg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <POI MapID="1188" xpos="-119.615" ypos="127.839" zpos="46.3155" GUID="cYQWf37OckS/loYzE3PBwg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
-    <!-- ==================== Deimos ==================== -->
-    <Trail trailData="Assets/Boundary/W4B4-Bound.trl" alpha="1" animSpeed="0"                         type="HMP.W4_B4.c1"     texture="Assets/Boundary/RedLine.png"/>
+    <POI xpos="-99.9579" ypos="127.839" zpos="88.3492" GUID="netZc5xfvkm/CPDq3mI6aw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-100.077" ypos="127.839" zpos="68.0541" GUID="CojBwb6cqEexKD51A+aafw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-100.291" ypos="127.839" zpos="47.5306" GUID="Qb3PdevwdkWDsey1V+7eZg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-81.6473" ypos="127.839" zpos="48.7055" GUID="5mvwSJBVxkmKqSLzensrNw==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-80.8687" ypos="127.839" zpos="68.2828" GUID="zMP3apjZX0yhLAiF3duhNA==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-80.1187" ypos="127.839" zpos="87.1555" GUID="zJiPzBPqxESBtAbq+nR56g==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-79.5845" ypos="127.839" zpos="106.197" GUID="OohAowoMV0i4gaTCfBWadg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-99.0345" ypos="127.839" zpos="108.038" GUID="nfy5TA5e10e0hVkUcijzsQ==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-118.275" ypos="127.839" zpos="108.482" GUID="BuzFEyymAkGBb9n/bs+urg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-119.001" ypos="127.839" zpos="88.5207" GUID="3WT7d8OiRUS6P42HHpdKpA==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-119.412" ypos="127.839" zpos="67.7453" GUID="n4eb60mv0Eu3Y1ZkX/1ZLg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    <POI xpos="-119.615" ypos="127.839" zpos="46.3155" GUID="cYQWf37OckS/loYzE3PBwg==" type="HMP.W4_B3.c3.sc2" iconFile="Assets/Shapes/CircleFill.png" alpha="0.35"/>
+    
+    <!-- ============================== Deimos ============================== -->
+    <Trail trailData="Assets/Boundary/W4B4-Bound.trl" type="HMP.W4_B4.c1"/>
   </POIs>
   
   
