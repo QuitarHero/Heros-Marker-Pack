@@ -756,39 +756,43 @@
   
   
 <!-- ======================================== HALL OF CHAINS =============================================================================================================================================================== -->
-  <MarkerCategory       name="HMP"   DisplayName="Hero's Pack">
-    <MarkerCategory     name="W5_B1" DisplayName="Soulless Horror">
-      <MarkerCategory   name="c1"    DisplayName="Directions"                      cull="CounterClockwise" color="aabf9f"    fadeFar="4000" fadeNear="3750" iconSize="1"    rotate-x="90"      mapVisibility="0" minimapVisibility="0"/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="W5_B1" DisplayName="Soulless Horror" MapID="1264">
+      <MarkerCategory name="c1" DisplayName="Directions" cull="CounterClockwise" color="aabf9f" fadeFar="4000" fadeNear="3750" iconSize="1" rotate-x="90"/>
     </MarkerCategory>
-      <MarkerCategory   name="W5_B3" DisplayName="Statues"                                                                iconFile="Assets/General/dot.png"                                    mapVisibility="0" minimapVisibility="0">
-        <MarkerCategory name="c1"    DisplayName="Broken King"        alpha="0.9"  cull="CounterClockwise" defaultToggle="0" fadeFar="3500" fadeNear="3000" iconSize="0.75" rotate="180,0,0"   script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
-        <MarkerCategory name="c2"    DisplayName="Statue of Darkness" alpha="0.75" cull="CounterClockwise" color="dbc339"    fadeFar="3000" fadeNear="2800" iconSize="0.5"  rotate="180,0,-15" script-filter="heightFade"/>
+      <MarkerCategory name="W5_B3" DisplayName="Statues" iconFile="Assets/General/dot.png" MapID="1264">
+        <MarkerCategory name="c1" DisplayName="Broken King"        alpha="0.9"                 cull="CounterClockwise" defaultToggle="0" fadeFar="3500" fadeNear="3000" iconSize="0.75" rotate="180,0,0"   script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start"/>
+        <MarkerCategory name="c2" DisplayName="Statue of Darkness" alpha="0.75" color="dbc339" cull="CounterClockwise"                   fadeFar="3000" fadeNear="2800" iconSize="0.5"  rotate="180,0,-15" script-filter="heightFade"/>
       </MarkerCategory>
-    <MarkerCategory     name="W5_B4" DisplayName="Dhuum"                                                                                                                                       mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory   name="c1"    DisplayName="Death AoE"                                                                 fadeFar="2000" fadeNear="1650" isWall="true"/>
+    <MarkerCategory name="W5_B4" DisplayName="Dhuum" MapID="1264">
+      <MarkerCategory name="c1" DisplayName="Death AoE" alpha="1" animSpeed="0" fadeFar="2000" fadeNear="1650" isWall="true" texture="Assets/General/Death.png"/>
     </MarkerCategory>
   </MarkerCategory>
+  
   <POIs>
-    <!-- ========== Soulless Horror ========== -->
-    <POI MapID="1264" xpos="-268.952" ypos="20.681"  zpos="-15.802" GUID="KkCg/91R+U2uVX0lZM7IdQ==" type="HMP.W5_B1.c1" iconFile="Assets/General/s.png"/>
-    <POI MapID="1264" xpos="-269.824" ypos="20.683"  zpos="59.729"  GUID="2nPxFpzFKkyaEAeMg2fe1A==" type="HMP.W5_B1.c1" iconFile="Assets/General/n.png"    rotate-z="180"/>
-    <POI MapID="1264" xpos="-231.84"  ypos="20.682"  zpos="22.065"  GUID="04Fgp4HwD0Gaz7EMzx4kkQ==" type="HMP.W5_B1.c1" iconFile="Assets/General/e.png"    rotate-z="90"/>
-    <POI MapID="1264" xpos="-307.302" ypos="20.683"  zpos="21.762"  GUID="OaTwG+Q68EuVapv8voRtJw==" type="HMP.W5_B1.c1" iconFile="Assets/General/w.png"    rotate-z="-90"/>
+    <!-- ============================== Soulless Horror ============================== -->
+    <POI xpos="-268.952" ypos="20.681" zpos="-15.802" GUID="KkCg/91R+U2uVX0lZM7IdQ==" type="HMP.W5_B1.c1" iconFile="Assets/General/s.png"/>
+    <POI xpos="-269.824" ypos="20.683" zpos="59.729"  GUID="2nPxFpzFKkyaEAeMg2fe1A==" type="HMP.W5_B1.c1" iconFile="Assets/General/n.png" rotate-z="180"/>
+    <POI xpos="-231.84"  ypos="20.682" zpos="22.065"  GUID="04Fgp4HwD0Gaz7EMzx4kkQ==" type="HMP.W5_B1.c1" iconFile="Assets/General/e.png" rotate-z="90"/>
+    <POI xpos="-307.302" ypos="20.683" zpos="21.762"  GUID="OaTwG+Q68EuVapv8voRtJw==" type="HMP.W5_B1.c1" iconFile="Assets/General/w.png" rotate-z="-90"/>
+    
+    <!-- ============================== Statues of Grenth ============================== -->
     <!-- ========== Broken King ========== -->
-    <POI MapID="1264" xpos="119.032"  ypos="110.522" zpos="227.378" GUID="grZaI9v0MU+2ftEMaR5ZAA==" type="HMP.W5_B3.c1"/>
-    <POI MapID="1264" xpos="103.172"  ypos="109.405" zpos="221.664" GUID="V0pqQq3PXU2g511ppq7GzQ==" type="HMP.W5_B3.c1"/>
-    <POI MapID="1264" xpos="096.177"  ypos="109.165" zpos="206.310" GUID="x/R2NZ1eWU6rfKFDG+6kyw==" type="HMP.W5_B3.c1"/>
-    <POI MapID="1264" xpos="102.190"  ypos="109.777" zpos="190.563" GUID="b0Su2JArSEKwYNLwP2FN2A==" type="HMP.W5_B3.c1"/>
-    <POI MapID="1264" xpos="117.302"  ypos="110.909" zpos="183.694" GUID="wuFmB4ZMN026H5MrpXuwFw==" type="HMP.W5_B3.c1"/>
-    <POI MapID="1264" xpos="133.497"  ypos="110.478" zpos="189.629" GUID="Z8HUuYDJ7U6AL++dfJdSKg==" type="HMP.W5_B3.c1"/>
-    <POI MapID="1264" xpos="140.330"  ypos="110.215" zpos="206.008" GUID="Y5a565leIESsmYtpeMdbHw==" type="HMP.W5_B3.c1"/>
-    <POI MapID="1264" xpos="134.913"  ypos="110.467" zpos="220.439" GUID="z43HtXN4FU6EOx7ATCHK0w==" type="HMP.W5_B3.c1"/>
+    <POI xpos="119.032" ypos="110.522" zpos="227.378" GUID="grZaI9v0MU+2ftEMaR5ZAA==" type="HMP.W5_B3.c1"/>
+    <POI xpos="103.172" ypos="109.405" zpos="221.664" GUID="V0pqQq3PXU2g511ppq7GzQ==" type="HMP.W5_B3.c1"/>
+    <POI xpos="096.177" ypos="109.165" zpos="206.310" GUID="x/R2NZ1eWU6rfKFDG+6kyw==" type="HMP.W5_B3.c1"/>
+    <POI xpos="102.190" ypos="109.777" zpos="190.563" GUID="b0Su2JArSEKwYNLwP2FN2A==" type="HMP.W5_B3.c1"/>
+    <POI xpos="117.302" ypos="110.909" zpos="183.694" GUID="wuFmB4ZMN026H5MrpXuwFw==" type="HMP.W5_B3.c1"/>
+    <POI xpos="133.497" ypos="110.478" zpos="189.629" GUID="Z8HUuYDJ7U6AL++dfJdSKg==" type="HMP.W5_B3.c1"/>
+    <POI xpos="140.330" ypos="110.215" zpos="206.008" GUID="Y5a565leIESsmYtpeMdbHw==" type="HMP.W5_B3.c1"/>
+    <POI xpos="134.913" ypos="110.467" zpos="220.439" GUID="z43HtXN4FU6EOx7ATCHK0w==" type="HMP.W5_B3.c1"/>
     <!-- ========== Statue of Darkness ========== -->
-    <POI MapID="1264" xpos="344.051"  ypos="97.308"  zpos="28.717"  GUID="d9Wqmji74kWQJgU1iMVDNQ==" type="HMP.W5_B3.c2"/>
-    <POI MapID="1264" xpos="364.521"  ypos="97.308"  zpos="24.811"  GUID="bVntJ42H6keMS4NQ4QrYDQ==" type="HMP.W5_B3.c2"/>
-    <POI MapID="1264" xpos="384.933"  ypos="97.308"  zpos="20.685"  GUID="jDkcSZokJUSzaTgg/4Bk9g==" type="HMP.W5_B3.c2"/>
-    <!-- ========== Dhuum  ========== -->
-    <Trail trailData="Assets/Raids/Dhuum-AoE.trl" animSpeed="0" alpha="1"                           type="HMP.W5_B4.c1" texture="Assets/General/Death.png"/>
+    <POI xpos="344.051" ypos="97.308" zpos="28.717" GUID="d9Wqmji74kWQJgU1iMVDNQ==" type="HMP.W5_B3.c2"/>
+    <POI xpos="364.521" ypos="97.308" zpos="24.811" GUID="bVntJ42H6keMS4NQ4QrYDQ==" type="HMP.W5_B3.c2"/>
+    <POI xpos="384.933" ypos="97.308" zpos="20.685" GUID="jDkcSZokJUSzaTgg/4Bk9g==" type="HMP.W5_B3.c2"/>
+    
+    <!-- ============================== Dhuum ============================== -->
+    <Trail trailData="Assets/Raids/Dhuum-AoE.trl" type="HMP.W5_B4.c1"/>
   </POIs>
   
   
