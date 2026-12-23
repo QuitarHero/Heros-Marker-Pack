@@ -1171,178 +1171,181 @@
   
 <!-- ========================================= THE COSMIC OBSERVATORY (DAGDA) ==================================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="StrB12_c1" DisplayName="Max Melee"        fadeFar="650" fadeNear="600"                                                                                                                minimapVisibility="0" mapVisibility="0"/>
-    <MarkerCategory name="StrB12_c2" DisplayName="Tormented Spawns" alpha="0.55" color="bdbdbd" cull="CounterClockwise" heightOffset="-0.05" iconFile="Assets/General/dot.png" iconSize="0.5" rotate-x="180"    minimapVisibility="0" mapVisibility="0"/>
-    <MarkerCategory name="StrB12_c3" DisplayName="Slaying"                                      cull="CounterClockwise"                                                        iconSize="2.1" rotate="90,0,122" minimapVisibility="0" mapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start&#xA;Slaying:&#xA;• Sharp Stone&#xA;• Force&#xA;• Impact / Night"/>
+    <MarkerCategory name="StrB12_c1" DisplayName="Max Melee"        alpha="0.5"  animSpeed="0"                                        fadeFar="650" fadeNear="600"                      texture="Assets/Boundary/RedLine2.png"                MapID="1515"/>
+    <MarkerCategory name="StrB12_c2" DisplayName="Tormented Spawns" alpha="0.55"               color="bdbdbd" cull="CounterClockwise"                              heightOffset="-0.05" iconFile="Assets/General/dot.png"      iconSize="0.5" MapID="1515" rotate-x="180"/>
+    
+    <MarkerCategory name="StrB12_c3" DisplayName="Slaying" cull="CounterClockwise" iconSize="2.1" MapID="1515" rotate="90,0,122" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start&#xA;Slaying:&#xA;• Sharp Stone&#xA;• Force&#xA;• Impact / Night"/>
   </MarkerCategory>
   
   <POIs>
-    <!-- Max Melee -->
-    <Trail trailData="Assets/Strikes/StrB12-atkRange_max.trl" alpha="0.5" animSpeed="0"           type="HMP.StrB12_c1"              texture="Assets/Boundary/RedLine2.png"/>
-    <!-- Tormented Spawns -->
-    <POI MapID="1515" xpos="-12.163" ypos="151.436" zpos="5.814"  GUID="xjnscEf9PUq30Zl16OSI8Q==" type="HMP.StrB12_c2"/>
-    <POI MapID="1515" xpos="6.590"   ypos="151.436" zpos="-2.939" GUID="Ro2zxceJxkqw1gsvV74NHQ==" type="HMP.StrB12_c2"/>
-    <POI MapID="1515" xpos="22.376"  ypos="151.436" zpos="1.543"  GUID="eYMObWXOWU+SW/tQSr6Cpg==" type="HMP.StrB12_c2"/>
-    <POI MapID="1515" xpos="32.276"  ypos="151.436" zpos="23.262" GUID="8FDFsB6xG0q52//Zssf2AQ==" type="HMP.StrB12_c2"/>
-    <POI MapID="1515" xpos="22.626"  ypos="151.436" zpos="46.119" GUID="M6HhhfLexEOOs5sUrbExUw==" type="HMP.StrB12_c2"/>
-    <POI MapID="1515" xpos="-4.230"  ypos="151.436" zpos="47.893" GUID="hCk3AYUyeEeeWB9dZXHcsA==" type="HMP.StrB12_c2"/>
-    <POI MapID="1515" xpos="-20.695" ypos="151.436" zpos="26.636" GUID="Ogc7xx+LHkuyPjocPHFcwA==" type="HMP.StrB12_c2"/>
-    <POI MapID="1515" xpos="-12.163" ypos="151.436" zpos="5.814"  GUID="sYB/SjGEM02PgatBSxgX3g==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1515" xpos="6.590"   ypos="151.436" zpos="-2.939" GUID="hnbpO0O/qkeUuGOLfL0rYg==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1515" xpos="22.376"  ypos="151.436" zpos="1.543"  GUID="owKtyam7JkW6gphGA+eKDg==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1515" xpos="32.276"  ypos="151.436" zpos="23.262" GUID="lMW2iMA3Hk6zgLyjDr5iGA==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1515" xpos="22.626"  ypos="151.436" zpos="46.119" GUID="2o/t/lfZBkiCWRjQrzjtIg==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1515" xpos="-4.230"  ypos="151.436" zpos="47.893" GUID="Ya7crexQIU+nLwzt2EWBFw==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
-    <POI MapID="1515" xpos="-20.695" ypos="151.436" zpos="26.636" GUID="DOoI+mANBUyl/UBH32ykCg==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
-    <!-- Slaying -->
-    <POI MapID="1515" xpos="-24.651" ypos="148.732" zpos="3.6214" GUID="uI0t67EPuke3KvkSeOoDvA==" type="HMP.StrB12_c3"              iconFile="Assets/Strikes/Slaying/TCO-D.png" schedule="0 25 0/2 * * *" schedule-duration="80"/>
-    <POI MapID="1515" xpos="-24.651" ypos="134.732" zpos="3.6214" GUID="vI0t67EPuke3KvkSeOoDvA==" type="HMP.StrB12_c3"              iconFile="Assets/Strikes/Slaying/EodBG.png" schedule="0 25 0/2 * * *" schedule-duration="80" heightOffset="15.5"/>
-    <POI MapID="1515" xpos="-24.651" ypos="148.732" zpos="3.6214" GUID="Io1gV5RBzEmZME9cG0PpsQ==" type="HMP.StrB12_c3"              iconFile="Assets/Strikes/Slaying/TCO-N.png" schedule="0 45 1/2 * * *" schedule-duration="40"/>
-    <POI MapID="1515" xpos="-24.651" ypos="134.732" zpos="3.6214" GUID="Jo1gV5RBzEmZME9cG0PpsQ==" type="HMP.StrB12_c3"              iconFile="Assets/Strikes/Slaying/EodBG.png" schedule="0 45 1/2 * * *" schedule-duration="40" heightOffset="15.5"/>
+    <!-- ========== Max Melee ========== -->
+    <Trail trailData="Assets/Strikes/StrB12-atkRange_max.trl" type="HMP.StrB12_c1"/>
+    <!-- ========== Tormented Spawns ========== -->
+    <POI xpos="-12.163" ypos="151.436" zpos="5.814"  GUID="xjnscEf9PUq30Zl16OSI8Q==" type="HMP.StrB12_c2"/>
+    <POI xpos="6.590"   ypos="151.436" zpos="-2.939" GUID="Ro2zxceJxkqw1gsvV74NHQ==" type="HMP.StrB12_c2"/>
+    <POI xpos="22.376"  ypos="151.436" zpos="1.543"  GUID="eYMObWXOWU+SW/tQSr6Cpg==" type="HMP.StrB12_c2"/>
+    <POI xpos="32.276"  ypos="151.436" zpos="23.262" GUID="8FDFsB6xG0q52//Zssf2AQ==" type="HMP.StrB12_c2"/>
+    <POI xpos="22.626"  ypos="151.436" zpos="46.119" GUID="M6HhhfLexEOOs5sUrbExUw==" type="HMP.StrB12_c2"/>
+    <POI xpos="-4.230"  ypos="151.436" zpos="47.893" GUID="hCk3AYUyeEeeWB9dZXHcsA==" type="HMP.StrB12_c2"/>
+    <POI xpos="-20.695" ypos="151.436" zpos="26.636" GUID="Ogc7xx+LHkuyPjocPHFcwA==" type="HMP.StrB12_c2"/>
+    <POI xpos="-12.163" ypos="151.436" zpos="5.814"  GUID="sYB/SjGEM02PgatBSxgX3g==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="6.590"   ypos="151.436" zpos="-2.939" GUID="hnbpO0O/qkeUuGOLfL0rYg==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="22.376"  ypos="151.436" zpos="1.543"  GUID="owKtyam7JkW6gphGA+eKDg==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="32.276"  ypos="151.436" zpos="23.262" GUID="lMW2iMA3Hk6zgLyjDr5iGA==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="22.626"  ypos="151.436" zpos="46.119" GUID="2o/t/lfZBkiCWRjQrzjtIg==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-4.230"  ypos="151.436" zpos="47.893" GUID="Ya7crexQIU+nLwzt2EWBFw==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-20.695" ypos="151.436" zpos="26.636" GUID="DOoI+mANBUyl/UBH32ykCg==" type="HMP.StrB12_c2" alpha="0.75" iconFile="Assets/General/dot-border.png"/>
+    
+    <!-- ========== Slaying ========== -->
+    <POI xpos="-24.651" ypos="148.732" zpos="3.6214" GUID="VrFnvIriWE2J8dXWy1gTZA==" type="HMP.StrB12_c3" iconFile="Assets/Strikes/Slaying/TCO-D.png" schedule="0 25 0/2 * * *" schedule-duration="80"/>
+    <POI xpos="-24.651" ypos="134.732" zpos="3.6214" GUID="AAOkgd1LtUe64Sv32xqgVA==" type="HMP.StrB12_c3" iconFile="Assets/Strikes/Slaying/EodBG.png" schedule="0 25 0/2 * * *" schedule-duration="80" heightOffset="15.5"/>
+    <POI xpos="-24.651" ypos="148.732" zpos="3.6214" GUID="VM6g1mas9kiap/DIAYNEfA==" type="HMP.StrB12_c3" iconFile="Assets/Strikes/Slaying/TCO-N.png" schedule="0 45 1/2 * * *" schedule-duration="40"/>
+    <POI xpos="-24.651" ypos="134.732" zpos="3.6214" GUID="RjxesgPFvUi4Iau3lqou0w==" type="HMP.StrB12_c3" iconFile="Assets/Strikes/Slaying/EodBG.png" schedule="0 45 1/2 * * *" schedule-duration="40" heightOffset="15.5"/>
   </POIs>
   
 <!-- ========================================= THE TEMPLE OF FEBE (CERUS) ==================================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="StrB13_c1" DisplayName="Max Melee" minimapVisibility="0" mapVisibility="0"/>
-    <MarkerCategory name="StrB13_c2" DisplayName="Embodiment Positions" iconFile="Assets/General/dot.png" iconSize="0.75" rotate-x="180" tip-description="Hover-over these markers&#xA;on the minimap/map to&#xA;know their embodiments.&#xA;If lua scripts are enabled,&#xA;disappears on Combat Start">
-      <MarkerCategory name="sc1" DisplayName="Despair"  mapDisplaySize="15" tip-name="Despair"/>
-      <MarkerCategory name="sc2" DisplayName="Envy"     mapDisplaySize="15" tip-name="Envy"/>
-      <MarkerCategory name="sc3" DisplayName="Gluttony" mapDisplaySize="15" tip-name="Gluttony"/>
-      <MarkerCategory name="sc4" DisplayName="Malice"   mapDisplaySize="15" tip-name="Malice"/>
-      <MarkerCategory name="sc5" DisplayName="Rage"     mapDisplaySize="15" tip-name="Rage"/>
-      <MarkerCategory name="sc6" DisplayName="Regret"   mapDisplaySize="15" tip-name="Regret"/>
+    <MarkerCategory name="StrB13_c1" DisplayName="Max Melee"            alpha="0.65" animSpeed="0" texture="Assets/Boundary/RedLine.png"                 MapID="1520"/>
+    <MarkerCategory name="StrB13_c2" DisplayName="Embodiment Positions"                            iconFile="Assets/General/dot.png"     iconSize="0.75" MapID="1520" rotate-x="180" mapVisibility="1" minimapVisibility="1" mapDisplaySize="15" tip-description="Hover-over these markers&#xA;on the minimap/map to&#xA;know their embodiments.&#xA;If lua scripts are enabled,&#xA;disappears on Combat Start">
+      <MarkerCategory name="sc1" DisplayName="Despair"  tip-name="Despair"/>
+      <MarkerCategory name="sc2" DisplayName="Envy"     tip-name="Envy"/>
+      <MarkerCategory name="sc3" DisplayName="Gluttony" tip-name="Gluttony"/>
+      <MarkerCategory name="sc4" DisplayName="Malice"   tip-name="Malice"/>
+      <MarkerCategory name="sc5" DisplayName="Rage"     tip-name="Rage"/>
+      <MarkerCategory name="sc6" DisplayName="Regret"   tip-name="Regret"/>
     </MarkerCategory>
-    <MarkerCategory name="StrB13_c3" DisplayName="Malicious Shadow Long Walk" defaultToggle="0" fadeFar="10000" fadeNear="9975">
-      <MarkerCategory name="sc1"     DisplayName="South East"/>
-      <MarkerCategory name="sc2"     DisplayName="North East"/>
+    <MarkerCategory name="StrB13_c3" DisplayName="Malicious Shadow Long Walk" alpha="1" animSpeed="0" defaultToggle="0" fadeFar="10000" fadeNear="9975" texture="Assets/Boundary/RedLine.png" trailScale="1" MapID="1520">
+      <MarkerCategory name="sc1" DisplayName="South East"/>
+      <MarkerCategory name="sc2" DisplayName="North East"/>
     </MarkerCategory>
-    <MarkerCategory name="StrB13_c4" DisplayName="Slaying" cull="CounterClockwise" fadeFar="1500" fadeNear="1350" iconSize="1.46" rotate="105,0,90" minimapVisibility="0" mapVisibility="0" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start&#xA;Slaying:&#xA;• Sharp Stone&#xA;• Force&#xA;• Impact"/>
-    <MarkerCategory name="StrB13_c90" DisplayName="Despair Pool Adventure" fadeFar="3000" fadeNear="2750" minimapVisibility="0" mapVisibility="0">
-      <MarkerCategory name="sc1"      DisplayName="Enable Script"/>
-      <MarkerCategory name="sc2"      DisplayName="Adventure Board" IsSeparator="1" rotate="90,0,270" triggerRange="5" cull="CounterClockwise">
-        <MarkerCategory name="info"   DisplayName="Information Tab">
+    
+    <MarkerCategory name="StrB13_c90" DisplayName="Despair Pool Adventure" fadeFar="3000" fadeNear="2750" MapID="1520">
+      <MarkerCategory name="sc1" DisplayName="Enable Script"                   alpha="0.5" autoTrigger="0"                         iconSize="1.5" triggerRange="5"/>
+      <MarkerCategory name="sc2" DisplayName="Adventure Board" IsSeparator="1"                             cull="CounterClockwise"                triggerRange="5" rotate="90,0,270">
+        <MarkerCategory name="info" DisplayName="Information Tab">
           <MarkerCategory name="asc1" DisplayName="Board" isHidden="1"/>
           <MarkerCategory name="asc2" DisplayName="Text"  isHidden="1"/>
         </MarkerCategory>
-        <MarkerCategory name="curr"   DisplayName="Current Tab" defaultToggle="0">
+        <MarkerCategory name="curr" DisplayName="Current Tab" defaultToggle="0">
           <MarkerCategory name="asc1" DisplayName="Board" isHidden="1"/>
           <MarkerCategory name="asc2" DisplayName="Text"  isHidden="1"/>
         </MarkerCategory>
-        <MarkerCategory name="hist"   DisplayName="History Tab" defaultToggle="0">
+        <MarkerCategory name="hist" DisplayName="History Tab" defaultToggle="0">
           <MarkerCategory name="asc1" DisplayName="Board" isHidden="1"/>
           <MarkerCategory name="asc2" DisplayName="Text"  isHidden="1"/>
         </MarkerCategory>
       </MarkerCategory>
-      <MarkerCategory name="sc3"   DisplayName="Amount of Pools" IsSeparator="1" tip-description="Only have 1 enabled at a time.">
-        <MarkerCategory name="1"   DisplayName="1 - One"/>
-        <MarkerCategory name="2"   DisplayName="2 - Two"   defaultToggle="0"/>
-        <MarkerCategory name="3"   DisplayName="3 - Three" defaultToggle="0"/>
-        <MarkerCategory name="4"   DisplayName="4 - Four"  defaultToggle="0"/>
-        <MarkerCategory name="5"   DisplayName="5 - Five"  defaultToggle="0"/>
-        <MarkerCategory name="6"   DisplayName="6 - Six"   defaultToggle="0"/>
-        <MarkerCategory name="7"   DisplayName="7 - Seven" defaultToggle="0"/>
-        <MarkerCategory name="8"   DisplayName="8 - Eight" defaultToggle="0"/>
-        <MarkerCategory name="9"   DisplayName="9 - Nine"  defaultToggle="0"/>
-        <MarkerCategory name="10"  DisplayName="10 - Ten"  defaultToggle="0"/>
+      <MarkerCategory name="sc3" DisplayName="Amount of Pools" IsSeparator="1" tip-description="Only have 1 enabled at a time.">
+        <MarkerCategory name="1"  DisplayName="1 - One"/>
+        <MarkerCategory name="2"  DisplayName="2 - Two"   defaultToggle="0"/>
+        <MarkerCategory name="3"  DisplayName="3 - Three" defaultToggle="0"/>
+        <MarkerCategory name="4"  DisplayName="4 - Four"  defaultToggle="0"/>
+        <MarkerCategory name="5"  DisplayName="5 - Five"  defaultToggle="0"/>
+        <MarkerCategory name="6"  DisplayName="6 - Six"   defaultToggle="0"/>
+        <MarkerCategory name="7"  DisplayName="7 - Seven" defaultToggle="0"/>
+        <MarkerCategory name="8"  DisplayName="8 - Eight" defaultToggle="0"/>
+        <MarkerCategory name="9"  DisplayName="9 - Nine"  defaultToggle="0"/>
+        <MarkerCategory name="10" DisplayName="10 - Ten"  defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="sc4"      DisplayName="Empowered?" IsSeparator="1" tip-description="Only have 1 enabled at a time.">
-        <MarkerCategory name="asc1"   DisplayName="No"/>
-        <MarkerCategory name="asc2"   DisplayName="Yes" defaultToggle="0"/>
+      <MarkerCategory name="sc4" DisplayName="Empowered?" IsSeparator="1" tip-description="Only have 1 enabled at a time.">
+        <MarkerCategory name="asc1" DisplayName="No"/>
+        <MarkerCategory name="asc2" DisplayName="Yes" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="sc5"      DisplayName="Error Info" IsSeparator="1">
-        <MarkerCategory name="asc1"   DisplayName="Position Dots"/>
-        <MarkerCategory name="asc2"   DisplayName="Circle"/>
+      <MarkerCategory name="sc5" DisplayName="Error Info" IsSeparator="1">
+        <MarkerCategory name="asc1" DisplayName="Position Dots"/>
+        <MarkerCategory name="asc2" DisplayName="Circle"/>
       </MarkerCategory>
-      <MarkerCategory name="sc6"      DisplayName="Latency" IsSeparator="1">
-        <MarkerCategory name="asc1"   DisplayName="Ping"     IsSeparator="1" tip-description="Can also be known as: Lag.&#xA;This refers to how 'early' the&#xA;Despair Pool hits you in it's animation.&#xA;Pick the option that best fits your ping.">
-          <MarkerCategory name="1"    DisplayName="50ms"/>
-          <MarkerCategory name="2"    DisplayName="100ms"  defaultToggle="0"/>
-          <MarkerCategory name="3"    DisplayName="150ms"  defaultToggle="0"/>
-          <MarkerCategory name="4"    DisplayName="200ms"  defaultToggle="0"/>
-          <MarkerCategory name="5"    DisplayName="250ms"  defaultToggle="0"/>
-          <MarkerCategory name="6"    DisplayName="300ms"  defaultToggle="0"/>
-          <MarkerCategory name="7"    DisplayName="350ms"  defaultToggle="0"/>
-          <MarkerCategory name="8"    DisplayName="400ms"  defaultToggle="0"/>
-          <MarkerCategory name="9"    DisplayName="450ms"  defaultToggle="0"/>
-          <MarkerCategory name="10"   DisplayName="500ms"  defaultToggle="0"/>
-          <MarkerCategory name="11"   DisplayName="550ms+" defaultToggle="0" tip-description="Random ping between 550ms - 950ms."/>
+      <MarkerCategory name="sc6" DisplayName="Latency" IsSeparator="1">
+        <MarkerCategory name="asc1" DisplayName="Ping" IsSeparator="1" tip-description="Can also be known as: Lag.&#xA;This refers to how 'early' the&#xA;Despair Pool hits you in it's animation.&#xA;Pick the option that best fits your ping.">
+          <MarkerCategory name="1"  DisplayName="50ms"/>
+          <MarkerCategory name="2"  DisplayName="100ms"  defaultToggle="0"/>
+          <MarkerCategory name="3"  DisplayName="150ms"  defaultToggle="0"/>
+          <MarkerCategory name="4"  DisplayName="200ms"  defaultToggle="0"/>
+          <MarkerCategory name="5"  DisplayName="250ms"  defaultToggle="0"/>
+          <MarkerCategory name="6"  DisplayName="300ms"  defaultToggle="0"/>
+          <MarkerCategory name="7"  DisplayName="350ms"  defaultToggle="0"/>
+          <MarkerCategory name="8"  DisplayName="400ms"  defaultToggle="0"/>
+          <MarkerCategory name="9"  DisplayName="450ms"  defaultToggle="0"/>
+          <MarkerCategory name="10" DisplayName="500ms"  defaultToggle="0"/>
+          <MarkerCategory name="11" DisplayName="550ms+" defaultToggle="0" tip-description="Random ping between 550ms - 950ms."/>
         </MarkerCategory>
-        <MarkerCategory name="asc2"   DisplayName="Lag Spike" IsSeparator="1" tip-description="Can also be known as: Throttle.&#xA;This refers to how the game 'stops in time'&#xA;and everything becomes desynced.&#xA;After this time period, everything&#xA;jarringly speeds up back to real time.&#xA;The options represent the chance a Lag Spike&#xA;(a cumulative freeze of 1s) will happen every second.">
-          <MarkerCategory name="1"    DisplayName="0%"/>
-          <MarkerCategory name="2"    DisplayName="1%"  defaultToggle="0"/>
-          <MarkerCategory name="3"    DisplayName="2%"  defaultToggle="0"/>
-          <MarkerCategory name="4"    DisplayName="5%"  defaultToggle="0"/>
-          <MarkerCategory name="5"    DisplayName="10%" defaultToggle="0" tip-description="This is a fun option,&#xA;not to be taken too seriously.&#xA;Enable at your own insanity."/>
+        <MarkerCategory name="asc2" DisplayName="Lag Spike" IsSeparator="1" tip-description="Can also be known as: Throttle.&#xA;This refers to how the game 'stops in time'&#xA;and everything becomes desynced.&#xA;After this time period, everything&#xA;jarringly speeds up back to real time.&#xA;The options represent the chance a Lag Spike&#xA;(a cumulative freeze of 1s) will happen every second.">
+          <MarkerCategory name="1" DisplayName="0%"/>
+          <MarkerCategory name="2" DisplayName="1%"  defaultToggle="0"/>
+          <MarkerCategory name="3" DisplayName="2%"  defaultToggle="0"/>
+          <MarkerCategory name="4" DisplayName="5%"  defaultToggle="0"/>
+          <MarkerCategory name="5" DisplayName="10%" defaultToggle="0" tip-description="This is a fun option,&#xA;not to be taken too seriously.&#xA;Enable at your own insanity."/>
         </MarkerCategory>
       </MarkerCategory>
-      <MarkerCategory name="sc99"     DisplayName="Pools" isHidden="1" heightOffset="-0.05"/>
+      <MarkerCategory name="sc99" DisplayName="Pools" isHidden="1" heightOffset="-0.05"/>
     </MarkerCategory>
+    
+    <MarkerCategory name="StrB13_sy" DisplayName="Slaying" cull="CounterClockwise" fadeFar="1500" fadeNear="1350" iconSize="1.46" MapID="1520" rotate="105,0,90" script-filter="combatFade" tip-description="If lua scripts are enabled,&#xA;disappears on Combat Start&#xA;Slaying:&#xA;• Sharp Stone&#xA;• Force&#xA;• Impact"/>
   </MarkerCategory>
   
   <POIs>
-    <!-- Max Melee -->
-    <Trail trailData="Assets/Strikes/StrB13-atkRange.trl" alpha="0.65" animSpeed="0"                type="HMP.StrB13_c1"     texture="Assets/Boundary/RedLine.png"/>
-    <!-- Embodiment Positions -->
-    <POI MapID="1520" xpos="-12.494" ypos="177.1"   zpos="-86.695"  GUID="LXEMfrQ0/kqT2zAjwFTGGg==" type="HMP.StrB13_c2.sc1" tip-description=""/>
-    <POI MapID="1520" xpos="9.706"   ypos="177.1"   zpos="-122.673" GUID="erXTteh0DE+Gj7701INu0w==" type="HMP.StrB13_c2.sc2" tip-description=""/>
-    <POI MapID="1520" xpos="-20.545" ypos="177.1"   zpos="-102.980" GUID="9tovlMpwaUuKAJyO6F2KPg==" type="HMP.StrB13_c2.sc3" tip-description=""/>
-    <POI MapID="1520" xpos="-11.331" ypos="177.1"   zpos="-121.739" GUID="XlOqrOrGuk6qtPh/Ln8lGA==" type="HMP.StrB13_c2.sc4" tip-description=""/>
-    <POI MapID="1520" xpos="11.718"  ypos="177.1"   zpos="-85.983"  GUID="u8q+0b/3LUaWiH6JlVsVPQ==" type="HMP.StrB13_c2.sc5" tip-description=""/>
-    <POI MapID="1520" xpos="22.859"  ypos="177.1"   zpos="-103.363" GUID="+PYP5yVA60qOT1L4kkOt1w==" type="HMP.StrB13_c2.sc6" tip-description=""/>
-    <!-- Long Walk Areas -->
-    <Trail trailData="Assets/Strikes/StrB13_SE-longwalk.trl" texture="Assets/Boundary/RedLine.png" trailScale="1" alpha="1" animSpeed="0" type="HMP.StrB13_c3.sc1"/>
-    <Trail trailData="Assets/Strikes/StrB13-NE-longwalk.trl" texture="Assets/Boundary/RedLine.png" trailScale="1" alpha="1" animSpeed="0" type="HMP.StrB13_c3.sc2"/>
-    <!-- Slaying -->
-    <POI MapID="1520" xpos="11.600"  ypos="206.063" zpos="-214.424" GUID="SFJvKLq8pUSrbei6oPUyKw==" type="HMP.StrB13_c4"     iconFile="Assets/Strikes/Slaying/Febe.png"/>
-    <POI MapID="1520" xpos="11.600"  ypos="192.063" zpos="-214.424" GUID="TFJvKLq8pUSrbei6oPUyKw==" type="HMP.StrB13_c4"     iconFile="Assets/Strikes/Slaying/EodBG.png" heightOffset="15.5"/>
+    <!-- ========== Max Melee ========== -->
+    <Trail trailData="Assets/Strikes/StrB13-atkRange.trl" type="HMP.StrB13_c1"/>
+    <!-- ========== Embodiment Positions ========== -->
+    <POI xpos="-12.494" ypos="177.1" zpos="-86.695"  GUID="LXEMfrQ0/kqT2zAjwFTGGg==" type="HMP.StrB13_c2.sc1" tip-description=""/>
+    <POI xpos="9.706"   ypos="177.1" zpos="-122.673" GUID="erXTteh0DE+Gj7701INu0w==" type="HMP.StrB13_c2.sc2" tip-description=""/>
+    <POI xpos="-20.545" ypos="177.1" zpos="-102.980" GUID="9tovlMpwaUuKAJyO6F2KPg==" type="HMP.StrB13_c2.sc3" tip-description=""/>
+    <POI xpos="-11.331" ypos="177.1" zpos="-121.739" GUID="XlOqrOrGuk6qtPh/Ln8lGA==" type="HMP.StrB13_c2.sc4" tip-description=""/>
+    <POI xpos="11.718"  ypos="177.1" zpos="-85.983"  GUID="u8q+0b/3LUaWiH6JlVsVPQ==" type="HMP.StrB13_c2.sc5" tip-description=""/>
+    <POI xpos="22.859"  ypos="177.1" zpos="-103.363" GUID="+PYP5yVA60qOT1L4kkOt1w==" type="HMP.StrB13_c2.sc6" tip-description=""/>
+    <!-- ========== Long Walk Areas ========== -->
+    <Trail trailData="Assets/Strikes/StrB13_SE-longwalk.trl" type="HMP.StrB13_c3.sc1"/>
+    <Trail trailData="Assets/Strikes/StrB13-NE-longwalk.trl" type="HMP.StrB13_c3.sc2"/>
     
-    <!-- ========== Despair Pool Adventure ========== -->
-    <!-- Minimap Marker -->
-    <POI MapID="1520" xpos="-14.0683" ypos="208.34"   zpos="-225.954"  GUID="zcrtjfTr9EG7sUMxTtO91g==" type="HMP.StrB13_c90"               iconFile="Assets/Strikes/DP_Adventure/961365.png"    inGameVisibility="0" minimapVisibility="1" mapVisibility="1" MapDisplaySize="24" tip-name="Despair Pool Dodging" tip-description="Disabled until Lua Scripts are enabled."/>
-    <!-- Trigger Markers -->
-    <POI MapID="1520" xpos="-6.52568" ypos="205.6108" zpos="-231.7983" GUID="2WSjZ55ZTEGiblHUjfkh+A==" type="HMP.StrB13_c90.sc1"           iconFile="Assets/Strikes/DP_Adventure/Spawn.png"     iconSize="1.5" alpha="0.5" triggerRange="5" autoTrigger="0" script-trigger="StartPoolPractice"/>
-    <POI MapID="1520" xpos="0"        ypos="0"        zpos="0"         GUID="Gdotxh/ZiEWBO9d6+120uQ==" type="HMP.StrB13_c90.sc1"           iconFile="Assets/Strikes/DP_Adventure/Reset.png"     iconSize="1.5" alpha="0.5" triggerRange="5" autoTrigger="0" script-trigger="RedisplayPoolPractice" inGameVisibility="0"/>
-    <!-- Adventure Board -->
-    <POI MapID="1520" xpos="-14.0683" ypos="194.34"   zpos="-225.954"  GUID="Bv/AYrc49kKNX3+zMDmsGA==" type="HMP.StrB13_c90.sc2"           iconFile="Assets/Strikes/DP_Adventure/MainBoard.png" iconSize="4"   heightOffset="15.5"/>
-    <POI MapID="1520" xpos="-14.0683" ypos="208.34"   zpos="-225.954"  GUID="AIXi+iWpDkaVTjX78CIx5Q==" type="HMP.StrB13_c90.sc2.info"      iconFile="Assets/General/empty.png"                                 show="HMP.StrB13_c90.sc2.curr" hide="HMP.StrB13_c90.sc2.info"/>
-    <POI MapID="1520" xpos="-14.0683" ypos="194.34"   zpos="-225.954"  GUID="lIXi+iWpDkaVTjX78CIx5Q==" type="HMP.StrB13_c90.sc2.info.asc1" iconFile="Assets/Strikes/DP_Adventure/Board1.png"    iconSize="4"   heightOffset="15.5"/>
-    <POI MapID="1520" xpos="-14.0683" ypos="208.34"   zpos="-225.954"  GUID="Ay7txJK2iE+cCfd8xbNgOw==" type="HMP.StrB13_c90.sc2.curr"      iconFile="Assets/General/empty.png"                                 show="HMP.StrB13_c90.sc2.hist" hide="HMP.StrB13_c90.sc2.curr"/>
-    <POI MapID="1520" xpos="-14.0683" ypos="194.34"   zpos="-225.954"  GUID="ry7txJK2iE+cCfd8xbNgOw==" type="HMP.StrB13_c90.sc2.curr.asc1" iconFile="Assets/Strikes/DP_Adventure/Board2.png"    iconSize="4"   heightOffset="15.5"/>
-    <POI MapID="1520" xpos="-14.0683" ypos="208.34"   zpos="-225.954"  GUID="AXUo3DC8MUe0SEvb1W9E+Q==" type="HMP.StrB13_c90.sc2.hist"      iconFile="Assets/General/empty.png"                                 show="HMP.StrB13_c90.sc2.info" hide="HMP.StrB13_c90.sc2.hist"/>
-    <POI MapID="1520" xpos="-14.0683" ypos="194.34"   zpos="-225.954"  GUID="RXUo3DC8MUe0SEvb1W9E+Q==" type="HMP.StrB13_c90.sc2.hist.asc1" iconFile="Assets/Strikes/DP_Adventure/Board3.png"    iconSize="4"   heightOffset="15.5"/>
-    <!-- A large list of empty markers solely for categories to show up to the end-user -->
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="CPbhxOEGe0muvPPQEeM5Hw==" type="HMP.StrB13_c90.sc3.1"    inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="1/SxOrxQ9U60I8jy59DEoA==" type="HMP.StrB13_c90.sc3.2"    inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="IpfyAUgftkCesVyN68n/1g==" type="HMP.StrB13_c90.sc3.3"    inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="23SrFpLGY0WLx792T8B6Hg==" type="HMP.StrB13_c90.sc3.4"    inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="1CttHPhu5EyJS3dI1GOuDg==" type="HMP.StrB13_c90.sc3.5"    inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="MIRglxooDEC3nDfxFKyHGw==" type="HMP.StrB13_c90.sc3.6"    inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="vMIc8Fm4fUydbgoVV4NlzA==" type="HMP.StrB13_c90.sc3.7"    inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="uKVECHaCA0SxkPaB4G/fLA==" type="HMP.StrB13_c90.sc3.8"    inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="Xy5dC3qCREu/jN9Zdk9TAg==" type="HMP.StrB13_c90.sc3.9"    inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="Wy8ITnE0NEaz9OSw0Fy53g==" type="HMP.StrB13_c90.sc3.10"   inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="Z4tcfje0AUGf7PR4PV0PaA==" type="HMP.StrB13_c90.sc4.asc1" inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="m6WsUM465EiMVizyjvLAcQ==" type="HMP.StrB13_c90.sc4.asc2" inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="HmPEwQW3FkquU4xOnpMn1w==" type="HMP.StrB13_c90.sc5.asc1" inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="xP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc5.asc2" inGameVisibility="0"/>
+    <!-- ============================== Despair Pool Adventure ============================== -->
+    <!-- ========== Minimap Marker ========== -->
+    <POI xpos="-14.0683" ypos="208.34"   zpos="-225.954"  GUID="zcrtjfTr9EG7sUMxTtO91g==" type="HMP.StrB13_c90" iconFile="Assets/Strikes/DP_Adventure/961365.png" inGameVisibility="0" minimapVisibility="1" mapVisibility="1" MapDisplaySize="24" tip-name="Despair Pool Dodging" tip-description="Disabled until Lua Scripts are enabled."/>
+    <!-- ========== Trigger Markers ========== -->
+    <POI xpos="-6.52568" ypos="205.6108" zpos="-231.7983" GUID="2WSjZ55ZTEGiblHUjfkh+A==" type="HMP.StrB13_c90.sc1" iconFile="Assets/Strikes/DP_Adventure/Spawn.png" script-trigger="StartPoolPractice"/>
+                                                     <POI GUID="Gdotxh/ZiEWBO9d6+120uQ==" type="HMP.StrB13_c90.sc1" iconFile="Assets/Strikes/DP_Adventure/Reset.png" script-trigger="RedisplayPoolPractice" inGameVisibility="0"/>
+    <!--==========  Adventure Board ========== -->
+    <POI xpos="-14.0683" ypos="194.34" zpos="-225.954" GUID="7HB0Q9p1qUO/kb42cm9+rA==" type="HMP.StrB13_c90.sc2"           heightOffset="15.5" iconFile="Assets/Strikes/DP_Adventure/MainBoard.png" iconSize="4"/>
+    <POI xpos="-14.0683" ypos="208.34" zpos="-225.954" GUID="oLcVhNq4aE6wEkHzX+gIIA==" type="HMP.StrB13_c90.sc2.info"                          iconFile="Assets/General/empty.png"                               show="HMP.StrB13_c90.sc2.curr" hide="HMP.StrB13_c90.sc2.info"/>
+    <POI xpos="-14.0683" ypos="194.34" zpos="-225.954" GUID="GlKQ37qDH0mddmPg8T8Syg==" type="HMP.StrB13_c90.sc2.info.asc1" heightOffset="15.5" iconFile="Assets/Strikes/DP_Adventure/Board1.png"    iconSize="4"/>
+    <POI xpos="-14.0683" ypos="208.34" zpos="-225.954" GUID="p6dbxjxNuk2P+0PisIF7zg==" type="HMP.StrB13_c90.sc2.curr"                          iconFile="Assets/General/empty.png"                               show="HMP.StrB13_c90.sc2.hist" hide="HMP.StrB13_c90.sc2.curr"/>
+    <POI xpos="-14.0683" ypos="194.34" zpos="-225.954" GUID="8JC4M/zPDkCMRaA7cfQ8qg==" type="HMP.StrB13_c90.sc2.curr.asc1" heightOffset="15.5" iconFile="Assets/Strikes/DP_Adventure/Board2.png"    iconSize="4"/>
+    <POI xpos="-14.0683" ypos="208.34" zpos="-225.954" GUID="8nt3NKQ+k0me7SUb4w+YzQ==" type="HMP.StrB13_c90.sc2.hist"                          iconFile="Assets/General/empty.png"                               show="HMP.StrB13_c90.sc2.info" hide="HMP.StrB13_c90.sc2.hist"/>
+    <POI xpos="-14.0683" ypos="194.34" zpos="-225.954" GUID="jAcdCI50uU+PDp9hWfZH2w==" type="HMP.StrB13_c90.sc2.hist.asc1" heightOffset="15.5" iconFile="Assets/Strikes/DP_Adventure/Board3.png"    iconSize="4"/>
+    <!-- ========== A large list of empty markers solely for categories to show up to the end-user ========== -->
+    <POI GUID="T8kycS66+EmK0h+5kKmYtw==" type="HMP.StrB13_c90.sc3.1"       inGameVisibility="0"/>
+    <POI GUID="9xJjx8NsU0+g2JP/IYkLHg==" type="HMP.StrB13_c90.sc3.2"       inGameVisibility="0"/>
+    <POI GUID="c54nQ67iyUqjbmEW9qDcxA==" type="HMP.StrB13_c90.sc3.3"       inGameVisibility="0"/>
+    <POI GUID="nYpumIFQs0OlCs+RW8x4HQ==" type="HMP.StrB13_c90.sc3.4"       inGameVisibility="0"/>
+    <POI GUID="OZYnwr9qbE6i4vZBrBHNYw==" type="HMP.StrB13_c90.sc3.5"       inGameVisibility="0"/>
+    <POI GUID="J9R/St5vfkWRlrTlkKcUjw==" type="HMP.StrB13_c90.sc3.6"       inGameVisibility="0"/>
+    <POI GUID="CDobXJa7uk265Jt4OnNDOg==" type="HMP.StrB13_c90.sc3.7"       inGameVisibility="0"/>
+    <POI GUID="Xcq8PckaKEq/ebn7cB9Bag==" type="HMP.StrB13_c90.sc3.8"       inGameVisibility="0"/>
+    <POI GUID="Jf+L3h7TTUO+aNocT3pdMw==" type="HMP.StrB13_c90.sc3.9"       inGameVisibility="0"/>
+    <POI GUID="HtQBCXDHDk62YHzP44W+fg==" type="HMP.StrB13_c90.sc3.10"      inGameVisibility="0"/>
+    <POI GUID="C1fyujg7AkmD3RnAeXJddg==" type="HMP.StrB13_c90.sc4.asc1"    inGameVisibility="0"/>
+    <POI GUID="vWuAb1LzTUSYjeygKkB81A==" type="HMP.StrB13_c90.sc4.asc2"    inGameVisibility="0"/>
+    <POI GUID="GaGFDe2ySk+gQjT3keYTWA==" type="HMP.StrB13_c90.sc5.asc1"    inGameVisibility="0"/>
+    <POI GUID="nSXMwd1WVES9HnJzNRclCw==" type="HMP.StrB13_c90.sc5.asc2"    inGameVisibility="0"/>
+    <POI GUID="LA08bbDS10GOT2kSNHco0A==" type="HMP.StrB13_c90.sc6.asc1.1"  inGameVisibility="0"/>
+    <POI GUID="YRcvF1TXwEmsrUxm8oRZ+g==" type="HMP.StrB13_c90.sc6.asc1.2"  inGameVisibility="0"/>
+    <POI GUID="fp3YvTrifUaTHypn4EG0WQ==" type="HMP.StrB13_c90.sc6.asc1.3"  inGameVisibility="0"/>
+    <POI GUID="y2CyFxHWR0abtbaQVATtkw==" type="HMP.StrB13_c90.sc6.asc1.4"  inGameVisibility="0"/>
+    <POI GUID="DGLVQBSrr0idnFugJ8pGMQ==" type="HMP.StrB13_c90.sc6.asc1.5"  inGameVisibility="0"/>
+    <POI GUID="275nxbxqdUuPRuRVuphcig==" type="HMP.StrB13_c90.sc6.asc1.6"  inGameVisibility="0"/>
+    <POI GUID="HcZCOa0Vd0Ctbl2PWG28Iw==" type="HMP.StrB13_c90.sc6.asc1.7"  inGameVisibility="0"/>
+    <POI GUID="pS4Re8O2q0SkeRZCa4Upcw==" type="HMP.StrB13_c90.sc6.asc1.8"  inGameVisibility="0"/>
+    <POI GUID="Iuf6zNVBBku80UcQ2V/w1Q==" type="HMP.StrB13_c90.sc6.asc1.9"  inGameVisibility="0"/>
+    <POI GUID="PYEtbwAszUeQMQOcDZefww==" type="HMP.StrB13_c90.sc6.asc1.10" inGameVisibility="0"/>
+    <POI GUID="KB37qkRMKU2Jd7Xw/uVC9Q==" type="HMP.StrB13_c90.sc6.asc1.11" inGameVisibility="0"/>
+    <POI GUID="s//1kcpjrUCeRF3bRfguBQ==" type="HMP.StrB13_c90.sc6.asc2.1"  inGameVisibility="0"/>
+    <POI GUID="50V2P1Rl4ki5x6SjaIZSRw==" type="HMP.StrB13_c90.sc6.asc2.2"  inGameVisibility="0"/>
+    <POI GUID="x9xcRG3vu0OwQFoedhoaYA==" type="HMP.StrB13_c90.sc6.asc2.3"  inGameVisibility="0"/>
+    <POI GUID="AJwW7nJWDUO8lQLxolXYtw==" type="HMP.StrB13_c90.sc6.asc2.4"  inGameVisibility="0"/>
+    <POI GUID="PLKEoBpL+kWyfHSlNHScew==" type="HMP.StrB13_c90.sc6.asc2.5"  inGameVisibility="0"/>
     
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="aP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.1"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="bP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.2"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="cP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.3"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="dP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.4"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="eP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.5"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="fP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.6"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="gP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.7"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="hP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.8"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="iP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.9"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="jP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.10" inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="kP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc1.11" inGameVisibility="0"/>
-    
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="hP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc2.1"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="iP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc2.2"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="jP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc2.3"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="kP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc2.4"  inGameVisibility="0"/>
-    <POI MapID="1520" xpos="0" ypos="0" zpos="0" GUID="kP0ha4KahUOS7ozTeNAyzg==" type="HMP.StrB13_c90.sc6.asc2.5"  inGameVisibility="0"/>
+    <!-- ========== Slaying ========== -->
+    <POI xpos="11.600" ypos="206.063" zpos="-214.424" GUID="Nunv7FwX5E2hP2WNorr4hw==" type="HMP.StrB13_c4" iconFile="Assets/Strikes/Slaying/Febe.png"/>
+    <POI xpos="11.600" ypos="192.063" zpos="-214.424" GUID="AErG5cQFbESJ4mINCyIWdQ==" type="HMP.StrB13_c4" iconFile="Assets/Strikes/Slaying/EodBG.png" heightOffset="15.5"/>
   </POIs>
   
 <!-- ========================================= GUARDIAN'S GLADE (KELA, SENESCHAL OF WAVES) ==================================================================================================================================================================== -->
