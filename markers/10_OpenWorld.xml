@@ -1,90 +1,90 @@
 <OverlayData>
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
     <MarkerCategory name="openWorld" DisplayName="Open World">
-      <MarkerCategory name="route"   DisplayName="Gathering Route" fadeFar="3750" fadeNear="3550">
-        <MarkerCategory name="1550_M" DisplayName="Markers"       defaultToggle="0" minimapVisibility="0" mapVisibility="0"/>
-        <MarkerCategory name="1550_T" DisplayName="Trails"        defaultToggle="0" texture="Assets/OpenWorld/trail.png" alpha="1" animSpeed="0" trailScale="0.75"/>
-        <MarkerCategory name="1554_M" DisplayName="Markers"       defaultToggle="0" minimapVisibility="0" mapVisibility="0"/>
-        <MarkerCategory name="1554_T" DisplayName="Trails"        defaultToggle="0" texture="Assets/OpenWorld/trail.png" alpha="1" animSpeed="0" trailScale="0.75"/>
+      <MarkerCategory name="route" DisplayName="Gathering Route" fadeFar="3750" fadeNear="3550">
+        <MarkerCategory name="1550_M" DisplayName="Markers"                         defaultToggle="0" iconSize="0.6" MapID="1550"/>
+        <MarkerCategory name="1550_T" DisplayName="Trails"  alpha="1" animSpeed="0" defaultToggle="0"                MapID="1554" texture="Assets/OpenWorld/trail.png" trailScale="0.75" mapVisibility="1" minimapVisibility="1"/>
+        <MarkerCategory name="1554_M" DisplayName="Markers"                         defaultToggle="0"                MapID="1550"/>
+        <MarkerCategory name="1554_T" DisplayName="Trails"  alpha="1" animSpeed="0" defaultToggle="0"                MapID="1554" texture="Assets/OpenWorld/trail.png" trailScale="0.75" mapVisibility="1" minimapVisibility="1"/>
       </MarkerCategory>
-      <MarkerCategory name="hearts"      DisplayName="Repeatable Hearts" fadeFar="4000" fadeNear="3750" animSpeed="0">
-        <MarkerCategory name="1550_CU_1" DisplayName="Coursing Upland"/>
-        <MarkerCategory name="1550_HD_1" DisplayName="Harvest Den"/>
-        <MarkerCategory name="1550_AV_1" DisplayName="Autumn's Vale"/>
-        <MarkerCategory name="1555_EH_1" DisplayName="Echoing Hills - Supply Crates" alpha="1" iconFile="Assets/OpenWorld/Hearts/Supply Crate1.png" iconSize="0.75" behavior="7" triggerRange="6"/>
-        <MarkerCategory name="1555_EH_2" DisplayName="Echoing Hills - Fires"         alpha="1" iconFile="Assets/OpenWorld/Hearts/Fire1.png"         iconSize="0.75" behavior="1" triggerRange="6" autoTrigger="1"/>
+      <MarkerCategory name="hearts" DisplayName="Repeatable Hearts" animSpeed="0" fadeFar="4000" fadeNear="3750">
+        <MarkerCategory name="1550_CU_1" DisplayName="Coursing Upland" MapID="1550"/>
+        <MarkerCategory name="1550_HD_1" DisplayName="Harvest Den"     MapID="1550"/>
+        <MarkerCategory name="1550_AV_1" DisplayName="Autumn's Vale"   MapID="1550"/>
+        <MarkerCategory name="1554_EH_1" DisplayName="Echoing Hills - Supply Crates" alpha="1" behavior="7" iconFile="Assets/OpenWorld/Hearts/Supply Crate1.png" iconSize="0.75" MapID="1554" triggerRange="6"/>
+        <MarkerCategory name="1554_EH_2" DisplayName="Echoing Hills - Fires"         alpha="1" behavior="1" iconFile="Assets/OpenWorld/Hearts/Fire1.png"         iconSize="0.75" MapID="1554" triggerRange="6" autoTrigger="1"/>
       </MarkerCategory>
-      <MarkerCategory name="chestFarm"    DisplayName="Open World Chests"  autoTrigger="0" behavior="1" fadeFar="4000" fadeNear="3750" heightOffset="2.5" iconSize="1" triggerRange="15" miniMapVisibility="0" mapVisibility="0">
+      <MarkerCategory name="chestFarm" DisplayName="Open World Chests" autoTrigger="0" behavior="0" fadeFar="4000" fadeNear="3750" heightOffset="2.5" iconSize="1" triggerRange="15">
         <MarkerCategory name="kodanCache" DisplayName="Major Kodan Caches" iconFile="Assets/OpenWorld/102438.png"/>
       </MarkerCategory>
       <MarkerCategory name="others" DisplayName="Misc. Features">
-        <MarkerCategory name="1550_1" DisplayName="Champ. Valraven Heart Credit Boundary"/>
+        <MarkerCategory name="1550_1" DisplayName="Champ. Valraven Heart Credit Boundary" MapID="1550" mapVisibility="1" minimapVisibility="1"/>
       </MarkerCategory>
     </MarkerCategory>
   </MarkerCategory>
   
   <POIs>
-    <!-- ========== Lowland Shore Gathering & Heart Route ========== -->
-    <!-- Start of Gathering & Heart Trail -->
-    <POI MapID="1550" xpos="-124.237"  ypos="89.3864"  zpos="191.034"   GUID="Ag+F9EZWuUm3wbT1K+qJnQ==" type="HMP.openWorld.route"  iconFile="Assets/OpenWorld/1550-Lowland_Shore/Start Board.png"  cull="CounterClockwise" iconSize="2.5" rotate="110,0,39"       minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="-124.237"  ypos="89.3864"  zpos="191.034"   GUID="ZTyFHdwDOkmKbjHl4h7AQw==" type="HMP.openWorld.route"  iconFile="Assets/General/empty.png"                        triggerRange="20" autoTrigger="0" show="HMP.openWorld.route.1550_M" minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="-124.237"  ypos="89.3864"  zpos="191.034"   GUID="kZfk50KAr0GKi86NmoaMyg==" type="HMP.openWorld.route"  iconFile="Assets/General/empty.png"                        triggerRange="20" autoTrigger="0" show="HMP.openWorld.route.1550_T" minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="-124.237"  ypos="89.3864"  zpos="191.034"   GUID="aEw8/4ed00mb3Q6T9tqIQQ==" type="HMP.openWorld.route"  iconFile="Assets/OpenWorld/WarclawRouteStart.png"          MapDisplaySize="36" tip-description="Warclaw Gathering Route Start" inGameVisibility="0"/>
-    <!-- End of Gathering & Heart Trail -->
-    <POI MapID="1550" xpos="-293.03"   ypos="184.4105" zpos="398.569"   GUID="tcaMAmUvFEuL+f7SggeeIw==" type="HMP.openWorld.route"  iconFile="Assets/OpenWorld/1550-Lowland_Shore/Finish Board.png" cull="CounterClockwise" fadeFar="2500" fadeNear="2250" iconSize="3" rotate="110,0,210" minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="-292.0076" ypos="187.6271" zpos="386.2437"  GUID="W3JuB2Z2DkOB06qsF7UBtQ==" type="HMP.openWorld.route"  iconFile="Assets/General/empty.png"                        triggerRange="25" autoTrigger="1" hide="HMP.openWorld.route.1550_M" minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="-292.0076" ypos="187.6271" zpos="386.2437"  GUID="7cvOqy39X0uztoGmKdcJ1Q==" type="HMP.openWorld.route"  iconFile="Assets/General/empty.png"                        triggerRange="25" autoTrigger="1" hide="HMP.openWorld.route.1550_T" minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="-292.0076" ypos="187.6271" zpos="386.2437"  GUID="biTorVREUkqNxiqL3dj3ng==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/WarclawRouteEnd.png"      MapDisplaySize="50" tip-description="Warclaw Gathering Route End"   inGameVisibility="0"  minimapVisibility="1" mapVisibility="1"/>
-    <!-- Markers -->
-    <POI MapID="1550" xpos="-173.7054" ypos="104.8463" zpos="429.763"   GUID="oEPDl9A0mUim9bxVhvaECw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-252.042"  ypos="59.54998" zpos="363.6621"  GUID="hXJg/MQE6EKHdEOl/qu1jg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-674.8351" ypos="-1.05664" zpos="25.29995"  GUID="5xB86Q77dkWLMPwTDQDN1Q==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-727.9618" ypos="51.41932" zpos="131.3295"  GUID="SHKVej3ciUKrbR+bLVWJVQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-875.5693" ypos="17.53835" zpos="409.7798"  GUID="yxI2s4/ZekqhP38s07UO3w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-821.1011" ypos="196.8791" zpos="78.92155"  GUID="csomIPkhw0+oLAXTFQuw0g==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-913.0573" ypos="201.0059" zpos="-37.27134" GUID="gtnktm/eJk+2wYDoqx6l/A==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-854.9667" ypos="270.8542" zpos="-248.7164" GUID="N8Uo6ATZg0elm3mKJAhDxg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-930.8725" ypos="305.1329" zpos="-172.7726" GUID="PMXM1egT7k+F/vfg09LjHQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-531.7877" ypos="219.624"  zpos="-426.7549" GUID="VPvepk6gTkWIisbdG1/3xw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-175.4736" ypos="320.5435" zpos="-653.4155" GUID="fSHdSB6UgkW5pfhrSbsBCw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-183.5844" ypos="329.3335" zpos="-598.5789" GUID="uNo4reMgLEWZL8WO3mQWbg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-114.8968" ypos="307.3383" zpos="-427.8708" GUID="qju3AWN6IEC6h0oT3BnvBg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>    
-    <POI MapID="1550" xpos="53.50064"  ypos="317.6493" zpos="-289.2057" GUID="8F/We+f0Bk2wMxtqvYrR/w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.75"/>
-    <POI MapID="1550" xpos="145.315"   ypos="307.971"  zpos="-263.4212" GUID="QCRG7l4Wr0OTK+Ek9ZY/jw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="233.9034"  ypos="335.4587" zpos="-618.9069" GUID="Z48+f8YMCkKUJgY/lyllBw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="259.0598"  ypos="355.2732" zpos="-607.6824" GUID="fMg3Ov2dn0qWKoHMETp8AA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump4.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="327.3322"  ypos="335.2744" zpos="-483.738"  GUID="8//sVJoLNEKrnm/keaYZjQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.75"/>
-    <POI MapID="1550" xpos="974.0302"  ypos="373.0391" zpos="-162.0208" GUID="SyUGqeW3eUeC/riiYJX9OQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="981.8862"  ypos="396.5466" zpos="-106.1713" GUID="GGG/lB2LGE+zTeSGEU/vkQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="979.705"   ypos="399.9419" zpos="-102.8356" GUID="ltgqg+pWrkygE/v68L2giA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="718.0446"  ypos="301.3614" zpos="-314.6111" GUID="w4HsuB0YKka1fHYKzNr4mg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="328.3654"  ypos="333.7544" zpos="-192.8944" GUID="NwmIB6jVLkK16afJnybKDQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="275.3078"  ypos="307.7824" zpos="-178.4607" GUID="wlmDOvMXzEa+uaWefWQINw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="296.0081"  ypos="301.7047" zpos="35.64528"  GUID="34WyMYEjmEGnwLAakVB7sA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="162.2515"  ypos="309.0089" zpos="-43.4235"  GUID="wo3h+YQjxkivmnrXM1bGcQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="674.8533"  ypos="329.0411" zpos="28.47759"  GUID="zg4+aC5kMEOUC7+YuG7Drg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="1007.75"   ypos="351.6519" zpos="265.9713"  GUID="SaFhg8ES10C5LgRWs7LqzA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="549.308"   ypos="132.0244" zpos="242.9249"  GUID="jZJoHP0NrUCJd3h2XhlHow==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump4.png"      iconSize="0.75"/>
-    <POI MapID="1550" xpos="495.5201"  ypos="146.5299" zpos="371.0464"  GUID="2W2SPKxsaUyWQZz1v9br7A==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="568.3525"  ypos="4.722465" zpos="462.9936"  GUID="miNpASRkyEqooLhAf+IKxg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="353.0325"  ypos="141.0814" zpos="325.7162"  GUID="XWfuBec1Z0OWyhtqSuO+0g==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="273.2016"  ypos="107.5873" zpos="353.8518"  GUID="0Mi9mn5VcUCPa6VZzQzneQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="278.6809"  ypos="95.26222" zpos="397.0569"  GUID="iSkWXDKs9ECwLVLM/udQKw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="131.1908"  ypos="176.7223" zpos="318.5695"  GUID="TFymtIepPUamr7kPjmC30w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="55.64094"  ypos="9.209183" zpos="389.031"   GUID="O+me/4x2PUuW2YuwsImR+w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="103.5309"  ypos="128.21"   zpos="348.3466"  GUID="qLb7UhGO7Ee2YZ4G6yzKaQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="130.0539"  ypos="197.1819" zpos="187.161"   GUID="pMkYET2ZvUGKfEX77HK/IA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="67.08691"  ypos="150.9809" zpos="188.3384"  GUID="a9UvoYRwfE6z931fNr+Z4w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="39.08701"  ypos="236.1799" zpos="-116.1823" GUID="GqBDDX/6NE+yrLeUkExoYQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/GlideBoost.png" iconSize="1" alpha="0.75"/>
-    <POI MapID="1550" xpos="-199.0991" ypos="227.8019" zpos="-95.34748" GUID="A55cDHhKUU6CodLT0kfZfA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.6"/>
-    <POI MapID="1550" xpos="-265.7378" ypos="51.786"   zpos="-59.85251" GUID="Wr4kx0cibkG0Kkqi2PDptA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/GlideBoost.png" iconSize="0.6"/>
-    <POI MapID="1550" xpos="-346.125"  ypos="98.79375" zpos="-30.56369" GUID="3T240afdekOkpRki5flzrQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"      iconSize="0.6"/>
+<!-- ============================== Lowland Shore Gathering & Heart Route ============================== -->
+    <!-- ========== Start of Gathering & Heart Trail ========== -->
+    <POI xpos="-124.237" ypos="89.3864" zpos="191.034" GUID="Ag+F9EZWuUm3wbT1K+qJnQ==" type="HMP.openWorld.route" iconFile="Assets/OpenWorld/1550-Lowland_Shore/Start Board.png"                 cull="CounterClockwise" iconSize="2.5" rotate="110,0,39"/>
+    <POI xpos="-124.237" ypos="89.3864" zpos="191.034" GUID="ZTyFHdwDOkmKbjHl4h7AQw==" type="HMP.openWorld.route" iconFile="Assets/General/empty.png"                            autoTrigger="0"                                                          triggerRange="20" show="HMP.openWorld.route.1550_M"/>
+    <POI xpos="-124.237" ypos="89.3864" zpos="191.034" GUID="kZfk50KAr0GKi86NmoaMyg==" type="HMP.openWorld.route" iconFile="Assets/General/empty.png"                            autoTrigger="0"                                                          triggerRange="20" show="HMP.openWorld.route.1550_T"/>
+    <POI xpos="-124.237" ypos="89.3864" zpos="191.034" GUID="aEw8/4ed00mb3Q6T9tqIQQ==" type="HMP.openWorld.route" iconFile="Assets/OpenWorld/WarclawRouteStart.png"                                                                                       tip-description="Warclaw Gathering Route Start" inGameVisibility="0" mapVisibility="1" minimapVisibility="1" MapDisplaySize="36"/>
+    <!-- ========== End of Gathering & Heart Trail ========== -->
+    <POI xpos="-293.03"   ypos="184.4105" zpos="398.569"  GUID="tcaMAmUvFEuL+f7SggeeIw==" type="HMP.openWorld.route"        iconFile="Assets/OpenWorld/1550-Lowland_Shore/Finish Board.png"                 cull="CounterClockwise" fadeFar="2500" fadeNear="2250" iconSize="3" rotate="110,0,210"/>
+    <POI xpos="-292.0076" ypos="187.6271" zpos="386.2437" GUID="W3JuB2Z2DkOB06qsF7UBtQ==" type="HMP.openWorld.route"        iconFile="Assets/General/empty.png"                             autoTrigger="1"                                                                                        triggerRange="25" hide="HMP.openWorld.route.1550_M"/>
+    <POI xpos="-292.0076" ypos="187.6271" zpos="386.2437" GUID="7cvOqy39X0uztoGmKdcJ1Q==" type="HMP.openWorld.route"        iconFile="Assets/General/empty.png"                             autoTrigger="1"                                                                                        triggerRange="25" hide="HMP.openWorld.route.1550_T"/>
+    <POI xpos="-292.0076" ypos="187.6271" zpos="386.2437" GUID="biTorVREUkqNxiqL3dj3ng==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/WarclawRouteEnd.png"                                                                                                                        tip-description="Warclaw Gathering Route End"       inGameVisibility="0" mapVisibility="1" minimapVisibility="1" MapDisplaySize="50"/>
+    <!-- ========== Markers ========== -->
+    <POI xpos="-173.7054" ypos="104.8463" zpos="429.763"   GUID="oEPDl9A0mUim9bxVhvaECw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="-252.042"  ypos="59.54998" zpos="363.6621"  GUID="hXJg/MQE6EKHdEOl/qu1jg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="-674.8351" ypos="-1.05664" zpos="25.29995"  GUID="5xB86Q77dkWLMPwTDQDN1Q==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="-727.9618" ypos="51.41932" zpos="131.3295"  GUID="SHKVej3ciUKrbR+bLVWJVQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="-875.5693" ypos="17.53835" zpos="409.7798"  GUID="yxI2s4/ZekqhP38s07UO3w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="-821.1011" ypos="196.8791" zpos="78.92155"  GUID="csomIPkhw0+oLAXTFQuw0g==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="-913.0573" ypos="201.0059" zpos="-37.27134" GUID="gtnktm/eJk+2wYDoqx6l/A==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="-854.9667" ypos="270.8542" zpos="-248.7164" GUID="N8Uo6ATZg0elm3mKJAhDxg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="-930.8725" ypos="305.1329" zpos="-172.7726" GUID="PMXM1egT7k+F/vfg09LjHQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="-531.7877" ypos="219.624"  zpos="-426.7549" GUID="VPvepk6gTkWIisbdG1/3xw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="-175.4736" ypos="320.5435" zpos="-653.4155" GUID="fSHdSB6UgkW5pfhrSbsBCw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="-183.5844" ypos="329.3335" zpos="-598.5789" GUID="uNo4reMgLEWZL8WO3mQWbg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="-114.8968" ypos="307.3383" zpos="-427.8708" GUID="qju3AWN6IEC6h0oT3BnvBg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>    
+    <POI xpos="53.50064"  ypos="317.6493" zpos="-289.2057" GUID="8F/We+f0Bk2wMxtqvYrR/w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.75"/>
+    <POI xpos="145.315"   ypos="307.971"  zpos="-263.4212" GUID="QCRG7l4Wr0OTK+Ek9ZY/jw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="233.9034"  ypos="335.4587" zpos="-618.9069" GUID="Z48+f8YMCkKUJgY/lyllBw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="259.0598"  ypos="355.2732" zpos="-607.6824" GUID="fMg3Ov2dn0qWKoHMETp8AA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump4.png"/>
+    <POI xpos="327.3322"  ypos="335.2744" zpos="-483.738"  GUID="8//sVJoLNEKrnm/keaYZjQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"      iconSize="0.75"/>
+    <POI xpos="974.0302"  ypos="373.0391" zpos="-162.0208" GUID="SyUGqeW3eUeC/riiYJX9OQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="981.8862"  ypos="396.5466" zpos="-106.1713" GUID="GGG/lB2LGE+zTeSGEU/vkQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="979.705"   ypos="399.9419" zpos="-102.8356" GUID="ltgqg+pWrkygE/v68L2giA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="718.0446"  ypos="301.3614" zpos="-314.6111" GUID="w4HsuB0YKka1fHYKzNr4mg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="328.3654"  ypos="333.7544" zpos="-192.8944" GUID="NwmIB6jVLkK16afJnybKDQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="275.3078"  ypos="307.7824" zpos="-178.4607" GUID="wlmDOvMXzEa+uaWefWQINw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="296.0081"  ypos="301.7047" zpos="35.64528"  GUID="34WyMYEjmEGnwLAakVB7sA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="162.2515"  ypos="309.0089" zpos="-43.4235"  GUID="wo3h+YQjxkivmnrXM1bGcQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="674.8533"  ypos="329.0411" zpos="28.47759"  GUID="zg4+aC5kMEOUC7+YuG7Drg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="1007.75"   ypos="351.6519" zpos="265.9713"  GUID="SaFhg8ES10C5LgRWs7LqzA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="549.308"   ypos="132.0244" zpos="242.9249"  GUID="jZJoHP0NrUCJd3h2XhlHow==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump4.png"      iconSize="0.75"/>
+    <POI xpos="495.5201"  ypos="146.5299" zpos="371.0464"  GUID="2W2SPKxsaUyWQZz1v9br7A==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="568.3525"  ypos="4.722465" zpos="462.9936"  GUID="miNpASRkyEqooLhAf+IKxg==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="353.0325"  ypos="141.0814" zpos="325.7162"  GUID="XWfuBec1Z0OWyhtqSuO+0g==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="273.2016"  ypos="107.5873" zpos="353.8518"  GUID="0Mi9mn5VcUCPa6VZzQzneQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="278.6809"  ypos="95.26222" zpos="397.0569"  GUID="iSkWXDKs9ECwLVLM/udQKw==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
+    <POI xpos="131.1908"  ypos="176.7223" zpos="318.5695"  GUID="TFymtIepPUamr7kPjmC30w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="55.64094"  ypos="9.209183" zpos="389.031"   GUID="O+me/4x2PUuW2YuwsImR+w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="103.5309"  ypos="128.21"   zpos="348.3466"  GUID="qLb7UhGO7Ee2YZ4G6yzKaQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="130.0539"  ypos="197.1819" zpos="187.161"   GUID="pMkYET2ZvUGKfEX77HK/IA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump1.png"/>
+    <POI xpos="67.08691"  ypos="150.9809" zpos="188.3384"  GUID="a9UvoYRwfE6z931fNr+Z4w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="39.08701"  ypos="236.1799" zpos="-116.1823" GUID="GqBDDX/6NE+yrLeUkExoYQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/GlideBoost.png" iconSize="1" alpha="0.75"/>
+    <POI xpos="-199.0991" ypos="227.8019" zpos="-95.34748" GUID="A55cDHhKUU6CodLT0kfZfA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump3.png"/>
+    <POI xpos="-265.7378" ypos="51.786"   zpos="-59.85251" GUID="Wr4kx0cibkG0Kkqi2PDptA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/GlideBoost.png"/>
+    <POI xpos="-346.125"  ypos="98.79375" zpos="-30.56369" GUID="3T240afdekOkpRki5flzrQ==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Jump2.png"/>
     
-    <POI MapID="1550" xpos="207.1259"  ypos="324.8025" zpos="-596.9667" GUID="ZNz55dNk30qqj/5a1qXo0w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Springer.png"   iconSize="0.6"/>
-    <POI MapID="1550" xpos="188.0591"  ypos="351.207"  zpos="-587.3964" GUID="HYbgwOeHuU2zna9/Ig4JnA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Springer.png"   iconSize="0.6"/>
-    <!-- Trails -->
-    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/0_MainTrail.trl"     type="HMP.openWorld.route.1550_T"  color="3fd43f"                                     trailScale="1"/>
-    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/0_MainTrail.trl"     type="HMP.openWorld.route.1550_T"                 texture="Assets/OpenWorld/star.png" trailScale="1"/>
+    <POI xpos="207.1259"  ypos="324.8025" zpos="-596.9667" GUID="ZNz55dNk30qqj/5a1qXo0w==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Springer.png"/>
+    <POI xpos="188.0591"  ypos="351.207"  zpos="-587.3964" GUID="HYbgwOeHuU2zna9/Ig4JnA==" type="HMP.openWorld.route.1550_M" iconFile="Assets/OpenWorld/Springer.png"/>
+    <!-- ========== Trails ========== -->
+    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/0_MainTrail.trl"     type="HMP.openWorld.route.1550_T"  color="3fd43f"trailScale="1"/>
+    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/0_MainTrail.trl"     type="HMP.openWorld.route.1550_T"                 texture="Assets/OpenWorld/star.png"/>
     <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/LowlandPine_1.trl"   type="HMP.openWorld.route.1550_T"  color="ffb54d" texture="Assets/OpenWorld/DoubleArrow.png"/>
     <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/10.23_MKC.trl"       type="HMP.openWorld.route.1550_T"  color="c9c9c9"/>
     <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/HoneyFlower_1.trl"   type="HMP.openWorld.route.1550_T"  color="ff9100" texture="Assets/OpenWorld/DoubleArrow.png"/>
@@ -115,201 +115,204 @@
     <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/LowlandPine_4.trl"   type="HMP.openWorld.route.1550_T"  color="ab711a" texture="Assets/OpenWorld/DoubleArrow.png"/>
     <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/9.1_MKC.trl"         type="HMP.openWorld.route.1550_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
     <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/9.2_MKC.trl"         type="HMP.openWorld.route.1550_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <!-- Other Trails -->
-    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/ValravenCredit.trl"  type="HMP.openWorld.others.1550_1" color="ffe626" texture="Assets/Boundary/WhiteLine.png"/>
+    <!-- ========== Other Trails ========== -->
+    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/ValravenCredit.trl" type="HMP.openWorld.others.1550_1" color="ffe626" texture="Assets/Boundary/WhiteLine.png"/>
     
-    <!-- ========== Janthir Syntri Gathering Route ========== -->
-    <!-- Start of Gathering & Heart Trail -->
-    <POI MapID="1554" xpos="705.759"  ypos="19.9888"  zpos="-695.793"  GUID="t3Db7XbiwkCti9h2PI8WlQ==" type="HMP.openWorld.route"        iconFile="Assets/OpenWorld/1554-Janthir_Syntri/Start Board.png" cull="CounterClockwise" fadeFar="2500" fadeNear="2250" iconSize="2.75" rotate="102,0,65"      minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1554" xpos="705.759"  ypos="19.9888"  zpos="-695.793"  GUID="OCXNXYJJc0+iBDWoScWT5w==" type="HMP.openWorld.route"        iconFile="Assets/General/empty.png"                        triggerRange="20" autoTrigger="0" show="HMP.openWorld.route.1554_M" minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1554" xpos="705.759"  ypos="19.9888"  zpos="-695.793"  GUID="Qp7yG2LX7EmvKIKomHVa5g==" type="HMP.openWorld.route"        iconFile="Assets/General/empty.png"                        triggerRange="20" autoTrigger="0" show="HMP.openWorld.route.1554_T" minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1554" xpos="705.759"  ypos="19.9888"  zpos="-695.793"  GUID="xTVk/bPGQESI4cI9Tfvzzg==" type="HMP.openWorld.route"        iconFile="Assets/OpenWorld/WarclawRouteStart.png"          MapDisplaySize="36" tip-description="Warclaw Gathering Route Start" inGameVisibility="0"/>
-    <!-- End of Gathering & Heart Trail -->
-    <POI MapID="1554" xpos="-562.496" ypos="43.6647"  zpos="278.523"   GUID="tcaMAmUvFEuL+f7SggeeIw==" type="HMP.openWorld.route"        iconFile="Assets/OpenWorld/1554-Janthir_Syntri/Finish Board.png" cull="CounterClockwise" fadeFar="2500" fadeNear="2250" iconSize="3" rotate="100,0,50" minimapVisibility="0" mapVisibility="0"/>    
-    <POI MapID="1554" xpos="-562.496" ypos="43.6647"  zpos="278.523"   GUID="dgRIpP2h4Ui9KKoS7SBCiw==" type="HMP.openWorld.route"        iconFile="Assets/General/empty.png"                        triggerRange="25" autoTrigger="1" hide="HMP.openWorld.route.1554_M" minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1554" xpos="-562.496" ypos="43.6647"  zpos="278.523"   GUID="BhWPyqt0vkSq95HvyeIzMQ==" type="HMP.openWorld.route"        iconFile="Assets/General/empty.png"                        triggerRange="25" autoTrigger="1" hide="HMP.openWorld.route.1554_T" minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1554" xpos="-562.496" ypos="43.6647"  zpos="278.523"   GUID="Sc6/WUbyy0yz3EAJYcqzVQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/WarclawRouteEnd.png"      MapDisplaySize="50" tip-description="Warclaw Gathering Route End"   inGameVisibility="0"  minimapVisibility="1" mapVisibility="1"/>
-    <!-- Markers -->
-    <POI MapID="1554" xpos="840.3846" ypos="24.99716" zpos="-453.146"  GUID="qfY+7rmF8kOmyTwS4fzCoA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="270.8039" ypos="39.81392" zpos="71.87445"  GUID="CBWSc2QbU0+FrFtobWieoQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="575.15"   ypos="21.19108" zpos="-256.8383" GUID="bFCpRWT8jEaCymF1R+gcrQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="552.0628" ypos="27.69188" zpos="480.9768"  GUID="9s3zShlCjkuUBJHiqTyzjg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="558.4473" ypos="43.86456" zpos="424.457"   GUID="5U6tPRawnEiyYNNJ17Ddew==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="515.9946" ypos="45.78555" zpos="488.2087"  GUID="S3M846iI802Rnz45UPinhQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="166.4225" ypos="-0.70162" zpos="419.3762"  GUID="TrYsW0mV3UqZr9O8rmTdmg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="93.4674"  ypos="24.55364" zpos="487.6015"  GUID="wULWhtYDhEK1hUCO/c6kUA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="33.49893" ypos="75.13046" zpos="559.6157"  GUID="bEsudXB9e06o1+vsoH1VZQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-6.89199" ypos="84.48761" zpos="682.2214"  GUID="ZdKmF/Kj30WVCpadKrJlrA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-25.3996" ypos="79.34347" zpos="775.5514"  GUID="XTroNCZBGUeVs9gU7DADFA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="254.6418" ypos="8.466026" zpos="-587.3925" GUID="bOtbThUaRk6/zs7MUDdbdg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-151.161" ypos="45.53132" zpos="-764.5225" GUID="M/7HhAxcAEKtcsi9eEpfMQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-333.565" ypos="39.94675" zpos="-566.7042" GUID="KMMV4IzYvkS1dTlsvR+hwg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-675.786" ypos="41.83405" zpos="-358.2365" GUID="XhcIYLr6wUGvjVTdxTagvg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-586.017" ypos="33.30802" zpos="-614.7885" GUID="dr123tyF9k28ZrdcoJ8oQA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-704.809" ypos="18.88974" zpos="-606.6435" GUID="dT3L2erq606QNAR4TslRpw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-588.962" ypos="78.24264" zpos="-118.3345" GUID="QF2cIGFUoUeMJ+SjyfCQcQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-527.487" ypos="93.50683" zpos="-103.9717" GUID="z9scCfRXvEuzjSzRpXKCjg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-136.763" ypos="22.86607" zpos="-492.2999" GUID="Kqt1QtQl0Uiacd2ukAEjew==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-1.55379" ypos="45.60733" zpos="-444.3633" GUID="k8MUZ7lNU0ukjJuI0jUyBA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="21.9353"  ypos="49.38011" zpos="-387.5394" GUID="NKMn8Wvk00WwrqRFb5CzIw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="99.4489"  ypos="6.176402" zpos="-191.4124" GUID="T1RrIB6vHE+LIxYV1ba86Q==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="26.75098" ypos="11.59685" zpos="-125.121"  GUID="xkdYcrlXtEex1/m5O4Dmww==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-43.3607" ypos="19.81176" zpos="-75.87568" GUID="V0GIweyOjkqWzXqrCh4Q0Q==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-126.417" ypos="79.40526" zpos="141.6675"  GUID="g1uG3syNoUezQpwBjE43IQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-272.774" ypos="29.30681" zpos="-177.2258" GUID="dzeSUQBy8Em1oSpVnxDMbw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-316.487" ypos="31.25124" zpos="-229.7107" GUID="XsttxRca/0yf+F7pRYVm6Q==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-350.240" ypos="42.41951" zpos="-225.4748" GUID="QpT2Sq+HkUiC+CzEqE0nIw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-412.472" ypos="72.01807" zpos="-188.5944" GUID="RooWbBnuSUyN5I+7le2NQQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-338.557" ypos="112.2176" zpos="107.8659"  GUID="yloFrryJSEWf9i4U77nspg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-320.678" ypos="119.5053" zpos="128.4697"  GUID="fUpmkMUs60SP/w1FIoYydw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump4.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-274.365" ypos="63.26214" zpos="639.0032"  GUID="g1OHV3n9aEqgRqpfb8Peag==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump4.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-628.556" ypos="37.36906" zpos="302.7269"  GUID="QTh8XkuJ9UuX0bYfDXjBFw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="255.0706" ypos="1.682"    zpos="-486.61"   GUID="y9ToIF2EHUWNS9tnrdwYsA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
     
-    <POI MapID="1554" xpos="-462.3026" ypos="153.9702" zpos="-126.465" GUID="oBVgX0GJDkmn4Y9DiX9/7w==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-463.7007" ypos="159.4009" zpos="-147.203" GUID="ZzFx+lOSsEuKClfczKLr8w==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
-    <POI MapID="1554" xpos="-427.671"  ypos="183.1441" zpos="-133.986" GUID="Dd0vLHdhAEe+mtJOBsdTOg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
-    <!-- Leaning Tower MKC Markers -->
-    <POI MapID="1554" xpos="-470.671" ypos="138.0047" zpos="-99.16505" GUID="o1ijWkkEck6I6EAj3vjlMw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="1" alpha="0.5"/>
-    <POI MapID="1554" xpos="-491.157" ypos="130.481"  zpos="-86.92518" GUID="9KXrLovV40OkcGbxmKNWXw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="1" alpha="0.5"/>
-    <POI MapID="1554" xpos="-513.032" ypos="123.7217" zpos="-74.82423" GUID="ORqVhufMHkCG34xtQgqfZg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="1" alpha="0.5"/>
-    <POI MapID="1554" xpos="-533.517" ypos="117.3814" zpos="-62.9835"  GUID="6rulaMUG5EmZBdjP6lOtyA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="1" alpha="0.5"/>
-    <!-- Misc. Board Markers -->
-    <POI MapID="1554" xpos="111.147"  ypos="-0.24989" zpos="679.458"   GUID="q7KUu2LkSUynJBgVf4haKw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/1554-Janthir_Syntri/Adventure.png"   cull="CounterClockwise" iconSize="2" rotate="110,6,210"/>
-    <POI MapID="1554" xpos="-411.591" ypos="107.0717" zpos="210.257"   GUID="/yQPhxUgz0G+YPxDy75yCA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/1554-Janthir_Syntri/5.1-5.2_MKC.png" cull="CounterClockwise" fadeFar="2000" fadeNear="1850" iconSize="2.75" rotate="110,0,285"/>
-    <POI MapID="1554" xpos="-545.380" ypos="118.7499" zpos="-53.14917" GUID="OClXfvIc1kO1qUPcyPGzoQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/1554-Janthir_Syntri/8.2_MKC.png"     cull="CounterClockwise" fadeFar="1500" fadeNear="1250" iconSize="2.75" rotate="100,0,160"/>
-    <!-- Trails -->
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/0_MainTrail.trl"     type="HMP.openWorld.route.1554_T"  color="3fd43f"                                     trailScale="1"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/0_MainTrail.trl"     type="HMP.openWorld.route.1554_T"                 texture="Assets/OpenWorld/star.png" trailScale="1"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/1.1-1.2_MKC.trl"     type="HMP.openWorld.route.1554_T"  color="c9c9c9"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/1.4_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb1.trl"           type="HMP.openWorld.route.1554_T"  color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb2.trl"           type="HMP.openWorld.route.1554_T"  color="60ab4f"/>
+<!-- ============================== Janthir Syntri Gathering Route ============================== -->
+    <!-- ========== Start of Gathering & Heart Trail ========== -->
+    <POI xpos="705.759" ypos="19.9888" zpos="-695.793" GUID="t3Db7XbiwkCti9h2PI8WlQ==" type="HMP.openWorld.route" iconFile="Assets/OpenWorld/1554-Janthir_Syntri/Start Board.png"                 cull="CounterClockwise" fadeFar="2500" fadeNear="2250" iconSize="2.75" rotate="102,0,65"/>
+    <POI xpos="705.759" ypos="19.9888" zpos="-695.793" GUID="OCXNXYJJc0+iBDWoScWT5w==" type="HMP.openWorld.route" iconFile="Assets/General/empty.png"                             autoTrigger="0"                                                                                          triggerRange="20" show="HMP.openWorld.route.1554_M"/>
+    <POI xpos="705.759" ypos="19.9888" zpos="-695.793" GUID="Qp7yG2LX7EmvKIKomHVa5g==" type="HMP.openWorld.route" iconFile="Assets/General/empty.png"                             autoTrigger="0"                                                                                          triggerRange="20" show="HMP.openWorld.route.1554_T"/>
+    <POI xpos="705.759" ypos="19.9888" zpos="-695.793" GUID="xTVk/bPGQESI4cI9Tfvzzg==" type="HMP.openWorld.route" iconFile="Assets/OpenWorld/WarclawRouteStart.png"                                                                                                                        tip-description="Warclaw Gathering Route Start"     inGameVisibility="0" mapVisibility="1" minimapVisibility="1" MapDisplaySize="36"/>
+    <!-- ========== End of Gathering & Heart Trail ========== -->
+    <POI xpos="-562.496" ypos="43.6647" zpos="278.523" GUID="tcaMAmUvFEuL+f7SggeeIw==" type="HMP.openWorld.route"        iconFile="Assets/OpenWorld/1554-Janthir_Syntri/Finish Board.png"                 cull="CounterClockwise" fadeFar="2500" fadeNear="2250" iconSize="3" rotate="100,0,50"/>
+    <POI xpos="-562.496" ypos="43.6647" zpos="278.523" GUID="dgRIpP2h4Ui9KKoS7SBCiw==" type="HMP.openWorld.route"        iconFile="Assets/General/empty.png"                              autoTrigger="1"                                                                                       triggerRange="25" hide="HMP.openWorld.route.1554_M"/>
+    <POI xpos="-562.496" ypos="43.6647" zpos="278.523" GUID="BhWPyqt0vkSq95HvyeIzMQ==" type="HMP.openWorld.route"        iconFile="Assets/General/empty.png"                              autoTrigger="1"                                                                                       triggerRange="25" hide="HMP.openWorld.route.1554_T"/>
+    <POI xpos="-562.496" ypos="43.6647" zpos="278.523" GUID="Sc6/WUbyy0yz3EAJYcqzVQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/WarclawRouteEnd.png"                                                                                                                        tip-description="Warclaw Gathering Route End"       inGameVisibility="0" mapVisibility="1" minimapVisibility="1" MapDisplaySize="50"/>
+    <!-- ========== Markers ========== -->
+    <POI xpos="840.3846" ypos="24.99716" zpos="-453.146"  GUID="qfY+7rmF8kOmyTwS4fzCoA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="270.8039" ypos="39.81392" zpos="71.87445"  GUID="CBWSc2QbU0+FrFtobWieoQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
+    <POI xpos="575.15"   ypos="21.19108" zpos="-256.8383" GUID="bFCpRWT8jEaCymF1R+gcrQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="552.0628" ypos="27.69188" zpos="480.9768"  GUID="9s3zShlCjkuUBJHiqTyzjg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="558.4473" ypos="43.86456" zpos="424.457"   GUID="5U6tPRawnEiyYNNJ17Ddew==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="515.9946" ypos="45.78555" zpos="488.2087"  GUID="S3M846iI802Rnz45UPinhQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="166.4225" ypos="-0.70162" zpos="419.3762"  GUID="TrYsW0mV3UqZr9O8rmTdmg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="93.4674"  ypos="24.55364" zpos="487.6015"  GUID="wULWhtYDhEK1hUCO/c6kUA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="33.49893" ypos="75.13046" zpos="559.6157"  GUID="bEsudXB9e06o1+vsoH1VZQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="-6.89199" ypos="84.48761" zpos="682.2214"  GUID="ZdKmF/Kj30WVCpadKrJlrA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="-25.3996" ypos="79.34347" zpos="775.5514"  GUID="XTroNCZBGUeVs9gU7DADFA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="254.6418" ypos="8.466026" zpos="-587.3925" GUID="bOtbThUaRk6/zs7MUDdbdg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="-151.161" ypos="45.53132" zpos="-764.5225" GUID="M/7HhAxcAEKtcsi9eEpfMQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="-333.565" ypos="39.94675" zpos="-566.7042" GUID="KMMV4IzYvkS1dTlsvR+hwg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="-675.786" ypos="41.83405" zpos="-358.2365" GUID="XhcIYLr6wUGvjVTdxTagvg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
+    <POI xpos="-586.017" ypos="33.30802" zpos="-614.7885" GUID="dr123tyF9k28ZrdcoJ8oQA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="-704.809" ypos="18.88974" zpos="-606.6435" GUID="dT3L2erq606QNAR4TslRpw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="-588.962" ypos="78.24264" zpos="-118.3345" GUID="QF2cIGFUoUeMJ+SjyfCQcQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
+    <POI xpos="-527.487" ypos="93.50683" zpos="-103.9717" GUID="z9scCfRXvEuzjSzRpXKCjg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
+    <POI xpos="-136.763" ypos="22.86607" zpos="-492.2999" GUID="Kqt1QtQl0Uiacd2ukAEjew==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
+    <POI xpos="-1.55379" ypos="45.60733" zpos="-444.3633" GUID="k8MUZ7lNU0ukjJuI0jUyBA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="21.9353"  ypos="49.38011" zpos="-387.5394" GUID="NKMn8Wvk00WwrqRFb5CzIw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
+    <POI xpos="99.4489"  ypos="6.176402" zpos="-191.4124" GUID="T1RrIB6vHE+LIxYV1ba86Q==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="26.75098" ypos="11.59685" zpos="-125.121"  GUID="xkdYcrlXtEex1/m5O4Dmww==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="-43.3607" ypos="19.81176" zpos="-75.87568" GUID="V0GIweyOjkqWzXqrCh4Q0Q==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
+    <POI xpos="-126.417" ypos="79.40526" zpos="141.6675"  GUID="g1uG3syNoUezQpwBjE43IQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="-272.774" ypos="29.30681" zpos="-177.2258" GUID="dzeSUQBy8Em1oSpVnxDMbw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="-316.487" ypos="31.25124" zpos="-229.7107" GUID="XsttxRca/0yf+F7pRYVm6Q==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="-350.240" ypos="42.41951" zpos="-225.4748" GUID="QpT2Sq+HkUiC+CzEqE0nIw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump3.png" iconSize="0.6"/>
+    <POI xpos="-412.472" ypos="72.01807" zpos="-188.5944" GUID="RooWbBnuSUyN5I+7le2NQQ==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="-338.557" ypos="112.2176" zpos="107.8659"  GUID="yloFrryJSEWf9i4U77nspg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="-320.678" ypos="119.5053" zpos="128.4697"  GUID="fUpmkMUs60SP/w1FIoYydw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump4.png" iconSize="0.6"/>
+    <POI xpos="-274.365" ypos="63.26214" zpos="639.0032"  GUID="g1OHV3n9aEqgRqpfb8Peag==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump4.png" iconSize="0.6"/>
+    <POI xpos="-628.556" ypos="37.36906" zpos="302.7269"  GUID="QTh8XkuJ9UuX0bYfDXjBFw==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
+    <POI xpos="255.0706" ypos="1.682"    zpos="-486.61"   GUID="y9ToIF2EHUWNS9tnrdwYsA==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
     
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/3.2_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/2.4_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore1.trl"            type="HMP.openWorld.route.1554_T"  color="bfa995"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/2.3_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/3.1_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/3.3_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/11.3_MKC.trl"        type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/11.1_MKC.trl"        type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore2.trl"            type="HMP.openWorld.route.1554_T"  color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/4.4_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore3.trl"            type="HMP.openWorld.route.1554_T"  color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <POI xpos="-462.3026" ypos="153.9702" zpos="-126.465" GUID="oBVgX0GJDkmn4Y9DiX9/7w==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <POI xpos="-463.7007" ypos="159.4009" zpos="-147.203" GUID="ZzFx+lOSsEuKClfczKLr8w==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump2.png" iconSize="0.6"/>
+    <POI xpos="-427.671"  ypos="183.1441" zpos="-133.986" GUID="Dd0vLHdhAEe+mtJOBsdTOg==" type="HMP.openWorld.route.1554_M" iconFile="Assets/OpenWorld/Jump1.png" iconSize="0.6"/>
+    <!-- ========== Leaning Tower MKC Markers ========== -->
+    <POI xpos="-470.671" ypos="138.0047" zpos="-99.16505" GUID="o1ijWkkEck6I6EAj3vjlMw==" type="HMP.openWorld.route.1554_M" alpha="0.5" iconFile="Assets/OpenWorld/Jump1.png" iconSize="1"/>
+    <POI xpos="-491.157" ypos="130.481"  zpos="-86.92518" GUID="9KXrLovV40OkcGbxmKNWXw==" type="HMP.openWorld.route.1554_M" alpha="0.5" iconFile="Assets/OpenWorld/Jump1.png" iconSize="1"/>
+    <POI xpos="-513.032" ypos="123.7217" zpos="-74.82423" GUID="ORqVhufMHkCG34xtQgqfZg==" type="HMP.openWorld.route.1554_M" alpha="0.5" iconFile="Assets/OpenWorld/Jump1.png" iconSize="1"/>
+    <POI xpos="-533.517" ypos="117.3814" zpos="-62.9835"  GUID="6rulaMUG5EmZBdjP6lOtyA==" type="HMP.openWorld.route.1554_M" alpha="0.5" iconFile="Assets/OpenWorld/Jump1.png" iconSize="1"/>
+    <!-- ========== Misc. Board Markers ========== -->
+    <POI xpos="111.147"  ypos="-0.24989" zpos="679.458"   GUID="q7KUu2LkSUynJBgVf4haKw==" type="HMP.openWorld.route.1554_M" cull="CounterClockwise"                                iconFile="Assets/OpenWorld/1554-Janthir_Syntri/Adventure.png"   iconSize="2"    rotate="110,6,210"/>
+    <POI xpos="-411.591" ypos="107.0717" zpos="210.257"   GUID="/yQPhxUgz0G+YPxDy75yCA==" type="HMP.openWorld.route.1554_M" cull="CounterClockwise" fadeFar="2000" fadeNear="1850" iconFile="Assets/OpenWorld/1554-Janthir_Syntri/5.1-5.2_MKC.png" iconSize="2.75" rotate="110,0,285"/>
+    <POI xpos="-545.380" ypos="118.7499" zpos="-53.14917" GUID="OClXfvIc1kO1qUPcyPGzoQ==" type="HMP.openWorld.route.1554_M" cull="CounterClockwise" fadeFar="1500" fadeNear="1250" iconFile="Assets/OpenWorld/1554-Janthir_Syntri/8.2_MKC.png"     iconSize="2.75" rotate="100,0,160"/>
+    <!-- ========== Trails ========== -->
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/0_MainTrail.trl" type="HMP.openWorld.route.1554_T" color="3fd43f"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/0_MainTrail.trl" type="HMP.openWorld.route.1554_T"                texture="Assets/OpenWorld/star.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/1.1-1.2_MKC.trl" type="HMP.openWorld.route.1554_T" color="c9c9c9"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/1.4_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb1.trl"       type="HMP.openWorld.route.1554_T" color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb2.trl"       type="HMP.openWorld.route.1554_T" color="60ab4f"/>
     
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/10.4_MKC.trl"        type="HMP.openWorld.route.1554_T"  color="c9c9c9"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/10.3_MKC.trl"        type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/10.2_MKC.trl"        type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/9.2_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/9.1_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore4.trl"            type="HMP.openWorld.route.1554_T"  color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb3.trl"           type="HMP.openWorld.route.1554_T"  color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb4.trl"           type="HMP.openWorld.route.1554_T"  color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/8.4_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb5.trl"           type="HMP.openWorld.route.1554_T"  color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore5.trl"            type="HMP.openWorld.route.1554_T"  color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/8.2_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb6.trl"           type="HMP.openWorld.route.1554_T"  color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>    
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/6.2_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/3.2_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/2.4_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore1.trl"        type="HMP.openWorld.route.1554_T" color="bfa995"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/2.3_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/3.1_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/3.3_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/11.3_MKC.trl"    type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/11.1_MKC.trl"    type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore2.trl"        type="HMP.openWorld.route.1554_T" color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/4.4_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore3.trl"        type="HMP.openWorld.route.1554_T" color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
     
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore6.trl"            type="HMP.openWorld.route.1554_T"  color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore7.trl"            type="HMP.openWorld.route.1554_T"  color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/5.4_MKC.trl"         type="HMP.openWorld.route.1554_T"  color="c9c9c9"/>
-    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore8.trl"            type="HMP.openWorld.route.1554_T"  color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/10.4_MKC.trl"    type="HMP.openWorld.route.1554_T" color="c9c9c9"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/10.3_MKC.trl"    type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/10.2_MKC.trl"    type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/9.2_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/9.1_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore4.trl"        type="HMP.openWorld.route.1554_T" color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb3.trl"       type="HMP.openWorld.route.1554_T" color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb4.trl"       type="HMP.openWorld.route.1554_T" color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/8.4_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb5.trl"       type="HMP.openWorld.route.1554_T" color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore5.trl"        type="HMP.openWorld.route.1554_T" color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/8.2_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Herb6.trl"       type="HMP.openWorld.route.1554_T" color="60ab4f" texture="Assets/OpenWorld/DoubleArrow.png"/>    
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/6.2_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore6.trl"        type="HMP.openWorld.route.1554_T" color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore7.trl"        type="HMP.openWorld.route.1554_T" color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/5.4_MKC.trl"     type="HMP.openWorld.route.1554_T" color="c9c9c9"/>
+    <Trail trailData="Assets/OpenWorld/1554-Janthir_Syntri/Ore8.trl"        type="HMP.openWorld.route.1554_T" color="bfa995" texture="Assets/OpenWorld/DoubleArrow.png"/>
     
     
     <!-- =========================================================================== JANTHIR WILDS REPEATABLE HEARTS =========================================================================== -->
-    <!-- ========== Lowland Shore ========== -->
-    <!-- Coarsing Uplands Heart -->
-    <POI MapID="1550" xpos="-782.794" ypos="210.975" zpos="-0.0833"  GUID="gckU8KbvrUGMjxRz/Z044Q==" type="HMP.openWorld.hearts.1550_CU_1" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_CU-Heart.png"  cull="CounterClockwise" fadeFar="3000" fadeNear="2750" iconSize="2.5"  rotate="90,0,325"  minimapVisibility="0" mapVisibility="0"/>
-    <!-- Harvest Den Heart -->
-    <POI MapID="1550" xpos="718.784"  ypos="91.168"  zpos="256.424"  GUID="utyjz2MBy0eY4t6lNB6+rA==" type="HMP.openWorld.hearts.1550_HD_1" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_HD-Heart1.png" cull="CounterClockwise" fadeFar="3000" fadeNear="2750" iconSize="1.5"  rotate="90,0,235"  minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="561.964"  ypos="149.074" zpos="171.001"  GUID="DA0c2RnznEC22gL3BRw4GA==" type="HMP.openWorld.hearts.1550_HD_1" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_HD-Heart2.png" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" iconSize="2.25" rotate="91,0,15"   minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="488.86"   ypos="146.24"  zpos="370.708"  GUID="bMAWprSw5k27y+QIUqZG5Q==" type="HMP.openWorld.hearts.1550_HD_1" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_HD-Heart3.png" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" iconSize="2"    rotate="90,0,205"  minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="181.733"  ypos="214.509" zpos="288.443"  GUID="X2Z2xku+i0ucwG9qqp4Zcw==" type="HMP.openWorld.hearts.1550_HD_1" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_HD-Heart4.png" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" iconSize="2.25" rotate="100,0,350" minimapVisibility="0" mapVisibility="0"/>
-    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/Heart-HD2.trl"                             type="HMP.openWorld.hearts.1550_HD_1" color="ffe626" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/Heart-HD3.trl"                             type="HMP.openWorld.hearts.1550_HD_1" color="ffe626" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/Heart-HD4.trl"                             type="HMP.openWorld.hearts.1550_HD_1" color="ffe626" texture="Assets/OpenWorld/trail.png"/>
-    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/Heart-HDfin.trl"                           type="HMP.openWorld.hearts.1550_HD_1" color="ffe626" texture="Assets/OpenWorld/DoubleArrow.png"/>
-    <!-- Autumn's Vale Heart -->
-    <POI MapID="1550" xpos="-127.713" ypos="90.9317" zpos="230.511"  GUID="tE7p2jUix0S1ApsVUxVydA==" type="HMP.openWorld.hearts.1550_AV_1" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_AV-Heart1.png" cull="CounterClockwise" fadeFar="3000" fadeNear="2750" iconSize="2.75" rotate="110,0,201"  minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="-13.6071" ypos="237.271" zpos="-121.434" GUID="+drkqamrAkyEoMl6aItGOQ==" type="HMP.openWorld.hearts.1550_AV_1" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_AV-Heart2.png" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" iconSize="2.75" rotate="110,0,210"  minimapVisibility="0" mapVisibility="0"/>
-    <POI MapID="1550" xpos="-288.173" ypos="186.051" zpos="402.035"  GUID="ytjdmROi60i4vYlz5+tmpQ==" type="HMP.openWorld.hearts.1550_AV_1" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_AV-Heart3.png" cull="CounterClockwise" fadeFar="2250" fadeNear="2000" iconSize="3"    rotate="110,0,210"  minimapVisibility="0" mapVisibility="0"/>
-    <!-- ========== Janthir Syntri ========== -->
-    <!-- Supply Crates (Daily) -->
-    <POI MapID="1554" xpos="173.9573" ypos="1.574458" zpos="350.7308"  GUID="Lssu3ehMs0SAjTBzCYFJag==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <POI MapID="1554" xpos="185.53"   ypos="3.06422"  zpos="3.89612"   GUID="Um9QpndSPkmw0/auKMHCTA==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <POI MapID="1554" xpos="321.8287" ypos="35.36352" zpos="96.69124"  GUID="fkEPtKL3xUqL2N22WzlbjQ==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <POI MapID="1554" xpos="337.4701" ypos="19.69677" zpos="-35.7840"  GUID="xkNy6SpHDkm0Xx76xIo5FQ==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <POI MapID="1554" xpos="377.7111" ypos="4.808895" zpos="462.5662"  GUID="YE8teOPFnkmj/Rs97mTPjg==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <POI MapID="1554" xpos="388.8679" ypos="7.798257" zpos="3.908484"  GUID="X6YeSBX9+0ean0MBRhtEhg==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <POI MapID="1554" xpos="426.6658" ypos="21.95288" zpos="223.7552"  GUID="ZyZYDAo8Fke6OFtRsCvV5Q==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <POI MapID="1554" xpos="525.2288" ypos="17.96843" zpos="40.12445"  GUID="4gyWJgcZVEe2VjSrLcTtjA==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <POI MapID="1554" xpos="561.7662" ypos="1.565976" zpos="328.3217"  GUID="oWXdIqNZqUC2IZMKLZfe3Q==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <POI MapID="1554" xpos="704.3544" ypos="4.498551" zpos="158.7533"  GUID="XaeLjmoE6EikRau7i0ISpw==" type="HMP.openWorld.hearts.1555_EH_1"/>
-    <!-- Fires (Respawn on map reload) -->
-    <POI MapID="1554" xpos="192.0655" ypos="5.026712" zpos="385.607"   GUID="iUWRBelq4EmZ/JvZK5+r3w==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="195.5457" ypos="5.839172" zpos="382.0966"  GUID="Hzsx+I0NgkKc9RenDw98Tw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="235.2303" ypos="20.86074" zpos="393.0341"  GUID="en5+2L/JfEmtIkLp6vvMIg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="241.5515" ypos="8.601617" zpos="132.9535"  GUID="zsnDvb3pLka/pCprdMsBZw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="243.1572" ypos="7.270152" zpos="106.5964"  GUID="8tvNAQqBYEWKf+51vRQdzw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="248.042"  ypos="26.94962" zpos="410.3308"  GUID="jogj/kXC2UaIupAUaOaNtQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="248.5365" ypos="1.540037" zpos="210.076"   GUID="RShHVVN+3USiQsEVmhoEFQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="256.1929" ypos="9.65125"  zpos="41.47018"  GUID="JgbeQUqj6k2BRaCGfAQs/Q==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="259.2079" ypos="13.97246" zpos="275.0411"  GUID="qLma24Ctn06FhwPsFJmHGw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="259.868"  ypos="9.637221" zpos="43.36603"  GUID="3+VsY/RIXUuMQepchAXwSg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="261.2618" ypos="14.49481" zpos="267.2753"  GUID="v1mqIbwUZECMj0vj0w1ZHA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="265.8872" ypos="11.76366" zpos="59.24366"  GUID="+jYYF1TVN0azt3epmq35fg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="266.8777" ypos="11.39473" zpos="56.22625"  GUID="+ASN1PljxE+zWwT8282/zg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="269.2546" ypos="5.929757" zpos="175.6126"  GUID="3D64ArdjHE+z0Jc11H2hCQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="275.5424" ypos="13.62843" zpos="245.9343"  GUID="AsDDDsLPLEqtIZcDvlbS1g==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="275.6115" ypos="4.180611" zpos="206.0286"  GUID="qhgrSatfxUSHwcaZfHgcAQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="279.8496" ypos="44.39857" zpos="387.6074"  GUID="9iSr3TQY6kWB9kbHlUSbCA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="282.1162" ypos="8.931123" zpos="512.7133"  GUID="SDtl/ga6oUS4Q8ESIxFOQw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="284.5782" ypos="13.45696" zpos="536.7693"  GUID="bZ4wZn+F1kCyz+mBlwTgnw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="288.239"  ypos="4.385766" zpos="188.0545"  GUID="hGMcwpBObEeI30PPljSvqA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="304.2815" ypos="4.65345"  zpos="498.6313"  GUID="+rqgQptQYEOB8wl9a1PNYg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="319.0153" ypos="32.21286" zpos="350.1428"  GUID="tj7lscvU1U+ayYUmQXQahg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="327.4999" ypos="13.80734" zpos="-20.13711" GUID="7bdvghzeakm8GcZINtOwMw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="328.2641" ypos="46.41994" zpos="375.1789"  GUID="R1cm/E2DQ0K6ctsV0pZzNw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="328.5404" ypos="12.81768" zpos="-16.70189" GUID="u7pYk6kkrEqiL810cv3Clw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="322.6265" ypos="4.169271" zpos="534.452"   GUID="ZDpyU8yvfE+joudxdQHm9w==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="332.8093" ypos="44.20522" zpos="381.7616"  GUID="sX45FMvPbkOVoWxKrBJbzQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="342.325"  ypos="6.42907"  zpos="-80.32499" GUID="sbo3w3VYxU+DBsC+BAkmwA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="346.3562" ypos="18.38661" zpos="-27.18467" GUID="reA8OZW6skS6CS2Oh5XO9Q==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="346.9834" ypos="17.05186" zpos="223.6761"  GUID="aI8Ad03/4keQC+eAHFCCDA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="353.3964" ypos="5.85812"  zpos="-85.54993" GUID="Z6LpAVL1h02nsTFMRWBS0g==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="355.3853" ypos="14.21478" zpos="-2.930364" GUID="urwC4Ir92Em73/cDCvIV9A==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="368.1888" ypos="41.49443" zpos="366.959"   GUID="JahlyMud20ePBadAexDyXg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="371.5484" ypos="10.55564" zpos="102.5895"  GUID="s82vJ/m6gkawa71GXEKgWA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="373.2068" ypos="43.80421" zpos="393.1744"  GUID="aQFyTrCss0yIMx0iHi2gHA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="375.9236" ypos="4.08213"  zpos="-77.3624"  GUID="aUkG4sTiREutrrpZ9jhdXw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="376.8737" ypos="6.917405" zpos="103.6237"  GUID="Ap7Kh7eRvEGaD31xLbOffw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="380.996"  ypos="4.669713" zpos="131.7163"  GUID="l5aErmmcTUG8a5aHJazjOQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="383.7805" ypos="4.230249" zpos="104.3419"  GUID="D3Map+1mREazBhWAJKr6iQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="454.3369" ypos="12.65198" zpos="-78.37618" GUID="0GticZgKl0yBLvvDzYbJXQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="467.1257" ypos="21.37437" zpos="-39.48603" GUID="wx16SX/8ykq6dBPhpQbKsw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="474.2618" ypos="20.91701" zpos="-49.77507" GUID="xupx/KJ87kiUOqJm/+SVrg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="503.6599" ypos="10.1706"  zpos="-57.12854" GUID="/hZqIv1Ct0uPVC2keWy4Sg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="511.5571" ypos="12.5965"  zpos="149.5647"  GUID="XPa2Mk3g2UGRo/Xih5Lhlw==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="511.6416" ypos="12.51183" zpos="145.6936"  GUID="tYTkL7Cu90uvCSZwPVk30g==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="516.1038" ypos="15.26421" zpos="124.8996"  GUID="ctUyHdC8NEScdFwafarW2w==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="527.3163" ypos="10.88252" zpos="184.268"   GUID="Gao+OyBFb0q4aMk/0X2dhQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="529.3243" ypos="9.000756" zpos="-93.59152" GUID="ScX4CDK4XkKJGrdkh0P4Cg==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="533.4273" ypos="8.826676" zpos="187.1929"  GUID="iwJYHtyaFkOlJBrHzDkzgQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="535.9221" ypos="6.042046" zpos="247.2617"  GUID="ctQUj3f/GkOFIK0G+o0Hww==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="536.9962" ypos="7.210709" zpos="-86.18975" GUID="IDf1jIc65kWFDPly/pODCA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="557.8345" ypos="6.956054" zpos="153.2286"  GUID="fnCe4wMM4E+fxnwb60tJag==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="567.6514" ypos="6.209114" zpos="233.5995"  GUID="kebjx/iHeUiSCpOuB8lHVA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="568.5565" ypos="12.12633" zpos="43.72731"  GUID="3gXcIQHFbUONZLcinZkNdQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="570.6665" ypos="9.219757" zpos="38.41471"  GUID="Xru4Pcqm/E+ZhF9IkOaNcA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="571.9899" ypos="6.476819" zpos="225.1724"  GUID="nNf+tzxX80iBCkzT6V2+CA==" type="HMP.openWorld.hearts.1555_EH_2"/>
-    <POI MapID="1554" xpos="578.142"  ypos="4.117079" zpos="223.3441"  GUID="ajUrDl2dFU2CofV8kNqtQw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+<!-- ============================== Lowland Shore ============================== -->
+    <!-- ========== Coarsing Uplands Heart ========== -->
+    <POI xpos="-782.794" ypos="210.975" zpos="-0.0833" GUID="gckU8KbvrUGMjxRz/Z044Q==" type="HMP.openWorld.hearts.1550_CU_1" cull="CounterClockwise" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_CU-Heart.png" fadeFar="3000" fadeNear="2750" iconSize="2.5" rotate="90,0,325"/>
+    <!-- ========== Harvest Den Heart ========== -->
+    <!-- Markers -->
+    <POI xpos="718.784" ypos="91.168"  zpos="256.424" GUID="utyjz2MBy0eY4t6lNB6+rA==" type="HMP.openWorld.hearts.1550_HD_1" cull="CounterClockwise" fadeFar="3000" fadeNear="2750" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_HD-Heart1.png" iconSize="1.5"  rotate="90,0,235"/>
+    <POI xpos="561.964" ypos="149.074" zpos="171.001" GUID="DA0c2RnznEC22gL3BRw4GA==" type="HMP.openWorld.hearts.1550_HD_1" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_HD-Heart2.png" iconSize="2.25" rotate="91,0,15"/>
+    <POI xpos="488.86"  ypos="146.24"  zpos="370.708" GUID="bMAWprSw5k27y+QIUqZG5Q==" type="HMP.openWorld.hearts.1550_HD_1" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_HD-Heart3.png" iconSize="2"    rotate="90,0,205"/>
+    <POI xpos="181.733" ypos="214.509" zpos="288.443" GUID="X2Z2xku+i0ucwG9qqp4Zcw==" type="HMP.openWorld.hearts.1550_HD_1" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_HD-Heart4.png" iconSize="2.25" rotate="100,0,350"/>
+    <!-- Trails -->
+    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/Heart-HD2.trl"   type="HMP.openWorld.hearts.1550_HD_1" color="ffe626" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/Heart-HD3.trl"   type="HMP.openWorld.hearts.1550_HD_1" color="ffe626" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/Heart-HD4.trl"   type="HMP.openWorld.hearts.1550_HD_1" color="ffe626" texture="Assets/OpenWorld/trail.png"/>
+    <Trail trailData="Assets/OpenWorld/1550-Lowland_Shore/Heart-HDfin.trl" type="HMP.openWorld.hearts.1550_HD_1" color="ffe626" texture="Assets/OpenWorld/DoubleArrow.png"/>
+    <!-- ========== Autumn's Vale Heart ========== -->
+    <POI xpos="-127.713" ypos="90.9317" zpos="230.511"  GUID="tE7p2jUix0S1ApsVUxVydA==" type="HMP.openWorld.hearts.1550_AV_1" cull="CounterClockwise" fadeFar="3000" fadeNear="2750" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_AV-Heart1.png" iconSize="2.75" rotate="110,0,201"/>
+    <POI xpos="-13.6071" ypos="237.271" zpos="-121.434" GUID="+drkqamrAkyEoMl6aItGOQ==" type="HMP.openWorld.hearts.1550_AV_1" cull="CounterClockwise" fadeFar="2000" fadeNear="1750" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_AV-Heart2.png" iconSize="2.75" rotate="110,0,210"/>
+    <POI xpos="-288.173" ypos="186.051" zpos="402.035"  GUID="ytjdmROi60i4vYlz5+tmpQ==" type="HMP.openWorld.hearts.1550_AV_1" cull="CounterClockwise" fadeFar="2250" fadeNear="2000" iconFile="Assets/OpenWorld/1550-Lowland_Shore/1550_AV-Heart3.png" iconSize="3"    rotate="110,0,210"/>
+    <!-- ============================== Janthir Syntri ============================== -->
+    <!-- ========== Supply Crates (Daily) ========== -->
+    <POI xpos="173.9573" ypos="1.574458" zpos="350.7308" GUID="Lssu3ehMs0SAjTBzCYFJag==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <POI xpos="185.53"   ypos="3.06422"  zpos="3.89612"  GUID="Um9QpndSPkmw0/auKMHCTA==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <POI xpos="321.8287" ypos="35.36352" zpos="96.69124" GUID="fkEPtKL3xUqL2N22WzlbjQ==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <POI xpos="337.4701" ypos="19.69677" zpos="-35.7840" GUID="xkNy6SpHDkm0Xx76xIo5FQ==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <POI xpos="377.7111" ypos="4.808895" zpos="462.5662" GUID="YE8teOPFnkmj/Rs97mTPjg==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <POI xpos="388.8679" ypos="7.798257" zpos="3.908484" GUID="X6YeSBX9+0ean0MBRhtEhg==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <POI xpos="426.6658" ypos="21.95288" zpos="223.7552" GUID="ZyZYDAo8Fke6OFtRsCvV5Q==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <POI xpos="525.2288" ypos="17.96843" zpos="40.12445" GUID="4gyWJgcZVEe2VjSrLcTtjA==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <POI xpos="561.7662" ypos="1.565976" zpos="328.3217" GUID="oWXdIqNZqUC2IZMKLZfe3Q==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <POI xpos="704.3544" ypos="4.498551" zpos="158.7533" GUID="XaeLjmoE6EikRau7i0ISpw==" type="HMP.openWorld.hearts.1555_EH_1"/>
+    <!-- ========== Fires (Respawn on map reload) ========== -->
+    <POI xpos="192.0655" ypos="5.026712" zpos="385.607"   GUID="iUWRBelq4EmZ/JvZK5+r3w==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="195.5457" ypos="5.839172" zpos="382.0966"  GUID="Hzsx+I0NgkKc9RenDw98Tw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="235.2303" ypos="20.86074" zpos="393.0341"  GUID="en5+2L/JfEmtIkLp6vvMIg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="241.5515" ypos="8.601617" zpos="132.9535"  GUID="zsnDvb3pLka/pCprdMsBZw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="243.1572" ypos="7.270152" zpos="106.5964"  GUID="8tvNAQqBYEWKf+51vRQdzw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="248.042"  ypos="26.94962" zpos="410.3308"  GUID="jogj/kXC2UaIupAUaOaNtQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="248.5365" ypos="1.540037" zpos="210.076"   GUID="RShHVVN+3USiQsEVmhoEFQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="256.1929" ypos="9.65125"  zpos="41.47018"  GUID="JgbeQUqj6k2BRaCGfAQs/Q==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="259.2079" ypos="13.97246" zpos="275.0411"  GUID="qLma24Ctn06FhwPsFJmHGw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="259.868"  ypos="9.637221" zpos="43.36603"  GUID="3+VsY/RIXUuMQepchAXwSg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="261.2618" ypos="14.49481" zpos="267.2753"  GUID="v1mqIbwUZECMj0vj0w1ZHA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="265.8872" ypos="11.76366" zpos="59.24366"  GUID="+jYYF1TVN0azt3epmq35fg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="266.8777" ypos="11.39473" zpos="56.22625"  GUID="+ASN1PljxE+zWwT8282/zg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="269.2546" ypos="5.929757" zpos="175.6126"  GUID="3D64ArdjHE+z0Jc11H2hCQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="275.5424" ypos="13.62843" zpos="245.9343"  GUID="AsDDDsLPLEqtIZcDvlbS1g==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="275.6115" ypos="4.180611" zpos="206.0286"  GUID="qhgrSatfxUSHwcaZfHgcAQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="279.8496" ypos="44.39857" zpos="387.6074"  GUID="9iSr3TQY6kWB9kbHlUSbCA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="282.1162" ypos="8.931123" zpos="512.7133"  GUID="SDtl/ga6oUS4Q8ESIxFOQw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="284.5782" ypos="13.45696" zpos="536.7693"  GUID="bZ4wZn+F1kCyz+mBlwTgnw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="288.239"  ypos="4.385766" zpos="188.0545"  GUID="hGMcwpBObEeI30PPljSvqA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="304.2815" ypos="4.65345"  zpos="498.6313"  GUID="+rqgQptQYEOB8wl9a1PNYg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="319.0153" ypos="32.21286" zpos="350.1428"  GUID="tj7lscvU1U+ayYUmQXQahg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="327.4999" ypos="13.80734" zpos="-20.13711" GUID="7bdvghzeakm8GcZINtOwMw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="328.2641" ypos="46.41994" zpos="375.1789"  GUID="R1cm/E2DQ0K6ctsV0pZzNw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="328.5404" ypos="12.81768" zpos="-16.70189" GUID="u7pYk6kkrEqiL810cv3Clw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="322.6265" ypos="4.169271" zpos="534.452"   GUID="ZDpyU8yvfE+joudxdQHm9w==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="332.8093" ypos="44.20522" zpos="381.7616"  GUID="sX45FMvPbkOVoWxKrBJbzQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="342.325"  ypos="6.42907"  zpos="-80.32499" GUID="sbo3w3VYxU+DBsC+BAkmwA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="346.3562" ypos="18.38661" zpos="-27.18467" GUID="reA8OZW6skS6CS2Oh5XO9Q==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="346.9834" ypos="17.05186" zpos="223.6761"  GUID="aI8Ad03/4keQC+eAHFCCDA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="353.3964" ypos="5.85812"  zpos="-85.54993" GUID="Z6LpAVL1h02nsTFMRWBS0g==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="355.3853" ypos="14.21478" zpos="-2.930364" GUID="urwC4Ir92Em73/cDCvIV9A==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="368.1888" ypos="41.49443" zpos="366.959"   GUID="JahlyMud20ePBadAexDyXg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="371.5484" ypos="10.55564" zpos="102.5895"  GUID="s82vJ/m6gkawa71GXEKgWA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="373.2068" ypos="43.80421" zpos="393.1744"  GUID="aQFyTrCss0yIMx0iHi2gHA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="375.9236" ypos="4.08213"  zpos="-77.3624"  GUID="aUkG4sTiREutrrpZ9jhdXw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="376.8737" ypos="6.917405" zpos="103.6237"  GUID="Ap7Kh7eRvEGaD31xLbOffw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="380.996"  ypos="4.669713" zpos="131.7163"  GUID="l5aErmmcTUG8a5aHJazjOQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="383.7805" ypos="4.230249" zpos="104.3419"  GUID="D3Map+1mREazBhWAJKr6iQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="454.3369" ypos="12.65198" zpos="-78.37618" GUID="0GticZgKl0yBLvvDzYbJXQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="467.1257" ypos="21.37437" zpos="-39.48603" GUID="wx16SX/8ykq6dBPhpQbKsw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="474.2618" ypos="20.91701" zpos="-49.77507" GUID="xupx/KJ87kiUOqJm/+SVrg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="503.6599" ypos="10.1706"  zpos="-57.12854" GUID="/hZqIv1Ct0uPVC2keWy4Sg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="511.5571" ypos="12.5965"  zpos="149.5647"  GUID="XPa2Mk3g2UGRo/Xih5Lhlw==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="511.6416" ypos="12.51183" zpos="145.6936"  GUID="tYTkL7Cu90uvCSZwPVk30g==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="516.1038" ypos="15.26421" zpos="124.8996"  GUID="ctUyHdC8NEScdFwafarW2w==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="527.3163" ypos="10.88252" zpos="184.268"   GUID="Gao+OyBFb0q4aMk/0X2dhQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="529.3243" ypos="9.000756" zpos="-93.59152" GUID="ScX4CDK4XkKJGrdkh0P4Cg==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="533.4273" ypos="8.826676" zpos="187.1929"  GUID="iwJYHtyaFkOlJBrHzDkzgQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="535.9221" ypos="6.042046" zpos="247.2617"  GUID="ctQUj3f/GkOFIK0G+o0Hww==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="536.9962" ypos="7.210709" zpos="-86.18975" GUID="IDf1jIc65kWFDPly/pODCA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="557.8345" ypos="6.956054" zpos="153.2286"  GUID="fnCe4wMM4E+fxnwb60tJag==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="567.6514" ypos="6.209114" zpos="233.5995"  GUID="kebjx/iHeUiSCpOuB8lHVA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="568.5565" ypos="12.12633" zpos="43.72731"  GUID="3gXcIQHFbUONZLcinZkNdQ==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="570.6665" ypos="9.219757" zpos="38.41471"  GUID="Xru4Pcqm/E+ZhF9IkOaNcA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="571.9899" ypos="6.476819" zpos="225.1724"  GUID="nNf+tzxX80iBCkzT6V2+CA==" type="HMP.openWorld.hearts.1555_EH_2"/>
+    <POI xpos="578.142"  ypos="4.117079" zpos="223.3441"  GUID="ajUrDl2dFU2CofV8kNqtQw==" type="HMP.openWorld.hearts.1555_EH_2"/>
     
     <!-- =========================================================================== OPEN WORLD CHESTS =========================================================================== -->
-    <!-- ==================== Major Kodan Caches (Daily, semi-rng) ==================== -->
-    <!-- Lowland Shore -->
+<!-- ==================== Major Kodan Caches (Daily, semi-rng) ==================== -->
+    <!-- ========== Lowland Shore ========== -->
     <!-- 1 -->
     <POI MapID="1550" xpos="-734.2451" ypos="29.05838" zpos="468.9704"  GUID="f4+p51jqakW9KjIkNpyNug==" type="HMP.openWorld.chestFarm.kodanCache"/>
     <POI MapID="1550" xpos="-653.7739" ypos="26.61446" zpos="99.8548"   GUID="e/16hnzEGUqxYh3zV6kgiQ==" type="HMP.openWorld.chestFarm.kodanCache"/>
@@ -360,9 +363,9 @@
     <POI MapID="1550" xpos="-303.5594" ypos="49.42041" zpos="469.1941"  GUID="CvOR9xS8QU+LinvFTn4lQg==" type="HMP.openWorld.chestFarm.kodanCache"/>
     <POI MapID="1550" xpos="34.23016"  ypos="20.84464" zpos="389.7037"  GUID="e0dmzvtnIU+jF8n5arAKiA==" type="HMP.openWorld.chestFarm.kodanCache"/>
     <POI MapID="1550" xpos="-288.3091" ypos="188.1693" zpos="388.5519"  GUID="zUHEXF9DqUWi01ckabW8YQ==" type="HMP.openWorld.chestFarm.kodanCache"/>
-    <!-- Janthir Syntri -->
+    <!-- ========== Janthir Syntri ========== -->
     <!-- 1 -->
-    <POI MapID="1554" xpos="584.3931" ypos="78.51733" zpos="-808.6503" GUID="xAz2+zM6UEmdaQnYPOoPVw==" type="HMP.openWorld.chestFarm.kodanCache"/>
+    <POI MapID="1554" xpos="584.3931" ypos="78.51733" zpos="-808.6503" GUID="xAz2+zM6UEmdaQnYPOoPVw==" type="HMP.openWorld.chestFarm.kodanCache" script-trigger="MKC_Fade"/>
     <POI MapID="1554" xpos="874.0274" ypos="106.0107" zpos="-801.8275" GUID="R6zrKp9AVE2s7nq7k7bZMw==" type="HMP.openWorld.chestFarm.kodanCache"/>
     <POI MapID="1554" xpos="782.3848" ypos="43.98698" zpos="-606.9794" GUID="Pc4EAJhF+Eu9Zr1XC+qGdg==" type="HMP.openWorld.chestFarm.kodanCache"/>
     <POI MapID="1554" xpos="930.7545" ypos="9.011777" zpos="-441.7085" GUID="GGXa+GbzlU68RjCClfhWzQ==" type="HMP.openWorld.chestFarm.kodanCache"/>
@@ -417,7 +420,7 @@
     <POI MapID="1554" xpos="706.465"  ypos="4.783209" zpos="393.5432"  GUID="CJ9H7DLA3UqX4xgs3EhODg==" type="HMP.openWorld.chestFarm.kodanCache"/>
     <POI MapID="1554" xpos="419.8406" ypos="2.232495" zpos="415.8611"  GUID="etNwREhwekakTKo6RnTAdQ==" type="HMP.openWorld.chestFarm.kodanCache"/>
     <!-- End -->
-    <!-- Mistburned Barrens -->
+    <!-- ========== Mistburned Barrens ========== -->
     <POI MapID="1575" xpos="-188.9381" ypos="266.7106" zpos="-447.8542" GUID="8UQMt+zMk0+dfhJkzfQE3Q==" type="HMP.openWorld.chestFarm.kodanCache"/>
     <POI MapID="1575" xpos="-444.3438" ypos="190.6307" zpos="350.0291"  GUID="25NWh73bu0+wzC3BGBQZEw==" type="HMP.openWorld.chestFarm.kodanCache"/>
     <POI MapID="1575" xpos="-889.451"  ypos="127.6227" zpos="-116.1662" GUID="2x1oRjujxEqM3KYvFy6Wdw==" type="HMP.openWorld.chestFarm.kodanCache"/>
