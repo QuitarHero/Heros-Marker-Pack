@@ -532,9 +532,9 @@
         <MarkerCategory name="asc4" DisplayName="South East"/>
       </MarkerCategory>
       
-      <MarkerCategory name="sc3" DisplayName="Flux Anomalies">
-        <MarkerCategory name="asc1" DisplayName="Spawn Position"/>
-        <MarkerCategory name="asc2" DisplayName="Hitbox"/>
+      <MarkerCategory name="sc3" DisplayName="Flux Anomalies" cull="CounterClockwise" fadeFar="2200" fadeNear="2060" heightOffset="-0.05" rotate-x="180">
+        <MarkerCategory name="asc1" DisplayName="Spawn Position"                   iconFile="Assets/General/dot.png" iconSize="0.75"/>
+        <MarkerCategory name="asc2" DisplayName="Hitbox"         color="#ffffff" iconFile="Assets/Shapes/Orb1.png" iconSize="2.53999862840074"/>
       </MarkerCategory>
     </MarkerCategory>
     
@@ -621,6 +621,15 @@
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_NE-Area.trl" type="HMP.F_ShO_opti.sc2.asc2"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_SW-Area.trl" type="HMP.F_ShO_opti.sc2.asc3"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1205_B2_SE-Area.trl" type="HMP.F_ShO_opti.sc2.asc4"/>
+    <!-- ========== Skorvald's Flux Anomaly Information ========== -->
+    <POI xpos="-538.909" ypos="80.378" zpos="407.672" GUID="eCMWe/JhgUy1Nc3I6WYwrQ==" type="HMP.F_ShO_opti.sc3.asc1"/>
+    <POI xpos="-538.909" ypos="80.378" zpos="407.672" GUID="arm4FUbTFkS6NLBOVWGA4g==" type="HMP.F_ShO_opti.sc3.asc2"/>
+    <POI xpos="-456.989" ypos="83.828" zpos="407.073" GUID="c2jtta+/E0u5bWJFni0tsg==" type="HMP.F_ShO_opti.sc3.asc1"/>
+    <POI xpos="-456.989" ypos="83.828" zpos="407.073" GUID="j99pH8hsrkOHbHGs4eAThA==" type="HMP.F_ShO_opti.sc3.asc2"/>
+    <POI xpos="-450.039" ypos="88.621" zpos="490.309" GUID="4/Cwvy7mq0ev2GVmYZa2Kg==" type="HMP.F_ShO_opti.sc3.asc1"/>
+    <POI xpos="-450.039" ypos="88.621" zpos="490.309" GUID="SdvDLMsV60mfuHul89d7Jw==" type="HMP.F_ShO_opti.sc3.asc2"/>
+    <POI xpos="-541.726" ypos="91.454" zpos="490.286" GUID="z11fHt6WPkiB6wowQhiu9w==" type="HMP.F_ShO_opti.sc3.asc1"/>
+    <POI xpos="-541.726" ypos="91.454" zpos="490.286" GUID="hXb8m0IrVk2njCaHuiFO8Q==" type="HMP.F_ShO_opti.sc3.asc2"/>
     
     <!-- ========== Slaying ========== -->
     <POI xpos="-532.079" ypos="100.090" zpos="435.470"  GUID="EmGmrJBnmkqCRNyqXJdQ0Q==" type="HMP.F_ShO_sy.s1"                                iconFile="Assets/Fracs/Slaying/ShO1.png"/>

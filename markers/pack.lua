@@ -68,4 +68,5 @@ else
   function onlyCombatFade(marker) if(not Mumble.PlayerCharacter.IsInCombat) then return true end end
   --This is for annoying markers that need to disappear when they should
   function heightFade(marker) if(Mumble.PlayerCharacter.Position.Z > marker.Position.Z+20) then return true end end
+  function HeightFade2(marker, Height) if(Mumble.PlayerCharacter.Position.Z > marker.Position.Z + Height) then return true end end
 end
