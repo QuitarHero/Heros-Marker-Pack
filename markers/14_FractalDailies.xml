@@ -1,26 +1,26 @@
 ﻿<OverlayData>
 <!-- ============================================================ ROYAL TERRACE (DIVINITY'S REACH) ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_18" DisplayName="Royal Terrace - Fractal Dailies" MapID="18" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_18" DisplayName="Royal Terrace - Fractal Dailies" MapID="18">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -29,45 +29,45 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_18" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_18" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="-302.5965" ypos="61.72165" zpos="55.75848" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_18.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="1500" fadeNear="1350" iconSize="3.5" rotate="90,0,67"/>
+    <POI xpos="-302.5965" ypos="61.72165" zpos="55.75848" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_18.c1" fadeFar="1500" fadeNear="1350" iconFile="Assets/General/empty.png" iconSize="3.5" rotate="90,0,67" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_18.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_18.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_18.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_18.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_18.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_18.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_18.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_18.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_18.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_18.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_18.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_18.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
     <!-- Fading Marker -->
-    <POI xpos="-321.221" ypos="74.24003" zpos="81.48518" GUID="" type="HMP.Daily_Fractals_18" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-318.7422" ypos="73.86225" zpos="85.37071" GUID="" type="HMP.Daily_Fractals_18" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-325.8704" ypos="73.86386" zpos="82.76566" GUID="" type="HMP.Daily_Fractals_18" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
+    <POI xpos="-321.221"  ypos="74.24003" zpos="81.48518" GUID="4iFDXS40q0aLvIo4iDmTJA==" type="HMP.Daily_Fractals_18" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-318.7422" ypos="73.86225" zpos="85.37071" GUID="BVOYqVZV9kO42RBjnsOnVg==" type="HMP.Daily_Fractals_18" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-325.8704" ypos="73.86386" zpos="82.76566" GUID="wbukOm2FMkqQL/p3mgGCVg==" type="HMP.Daily_Fractals_18" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
   </POIs>
   
   
 <!-- ============================================================ CAPTAIN'S AIRSHIP PASS (GENDARRAN FIELDS) ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_24" DisplayName="Airship Pass - Fractal Dailies" MapID="24" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_24" DisplayName="Airship Pass - Fractal Dailies" MapID="24">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -76,41 +76,41 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_24" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_24" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="824.8329" ypos="164.5203" zpos="249.0549" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_24.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="1500" fadeNear="1350" iconSize="3" rotate="90,0,105"/>
+    <POI xpos="824.8329" ypos="164.5203" zpos="249.0549" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_24.c1" fadeFar="1500" fadeNear="1350" iconFile="Assets/General/empty.png" iconSize="3" rotate="90,0,105" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_24.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_24.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_24.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_24.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_24.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_24.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_24.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_24.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_24.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_24.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_24.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_24.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
   </POIs>
   
   
 <!-- ============================================================ LION'S ARCH ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_50" DisplayName="Lion's Arch - Fractal Dailies" MapID="50" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_50" DisplayName="Lion's Arch - Fractal Dailies" MapID="50">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -119,41 +119,41 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_50" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_50" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="135.5912" ypos="32.4688" zpos="-241.9374" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_50.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="1800" fadeNear="1650" iconSize="3" rotate="90,0,355"/>
+    <POI xpos="135.5912" ypos="32.4688" zpos="-241.9374" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_50.c1" fadeFar="1800" fadeNear="1650" iconFile="Assets/General/empty.png" iconSize="3" rotate="90,0,355" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_50.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_50.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_50.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_50.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_50.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_50.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_50.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_50.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_50.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_50.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_50.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_50.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
   </POIs>
   
   
 <!-- ============================================================ MISTLOCK OBSERVATORY ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_872" DisplayName="Fractal Lobby - Fractal Dailies" MapID="872" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_872" DisplayName="Fractal Lobby - Fractal Dailies" MapID="872">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -162,41 +162,41 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_872" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_872" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="58.4768" ypos="236.862" zpos="-18.428" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_872.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="3100" fadeNear="2950" iconSize="4.35" rotate="90,0,270"/>
+    <POI xpos="58.4768" ypos="236.862" zpos="-18.428" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_872.c1" fadeFar="3100" fadeNear="2950" iconFile="Assets/General/empty.png" iconSize="4.35" rotate="90,0,270" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_872.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_872.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_872.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_872.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_872.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_872.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_872.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_872.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_872.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_872.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_872.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_872.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
   </POIs>
 
   
 <!-- ============================================================ NOBLE'S FOLLY (VERDANT BRINK) ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_1158" DisplayName="Noble's Folly - Fractal Dailies" MapID="1158" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_1158" DisplayName="Noble's Folly - Fractal Dailies" MapID="1158">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -205,41 +205,41 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1158" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1158" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="-273.952" ypos="578.071" zpos="-412.32" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1158.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="1400" fadeNear="1250" iconSize="3.5" rotate="90,0,285"/>
+    <POI xpos="-273.952" ypos="578.071" zpos="-412.32" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1158.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/General/empty.png" iconSize="3.5" rotate="90,0,285" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1158.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1158.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1158.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1158.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1158.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1158.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1158.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1158.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1158.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1158.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1158.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1158.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
   </POIs>
 
   
 <!-- ============================================================ LAVA LOUNGE (EMBER BAY) ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_1175" DisplayName="Lava Lounge - Fractal Dailies" MapID="1175" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_1175" DisplayName="Lava Lounge - Fractal Dailies" MapID="1175">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -248,41 +248,41 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1175" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1175" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="-849.2863" ypos="68.66261" zpos="-596.0678" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1175.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="1400" fadeNear="1250" iconSize="3.5" rotate="90,0,343"/>
+    <POI xpos="-849.2863" ypos="68.66261" zpos="-596.0678" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1175.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/General/empty.png" iconSize="3.5" rotate="90,0,343" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1175.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1175.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1175.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1175.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1175.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1175.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1175.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1175.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1175.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1175.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1175.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1175.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
   </POIs>
 
   
 <!-- ============================================================ MISTLOCK SACTURARY ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_1206" DisplayName="Mistlock Sanctuary - Fractal Dailies" MapID="1206" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_1206" DisplayName="Mistlock Sanctuary - Fractal Dailies" MapID="1206">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -291,41 +291,41 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1206" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1206" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="-20.67629" ypos="120.2011" zpos="12.53545" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1206.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="1400" fadeNear="1250" iconSize="4.35" rotate="90,0,195"/>
+    <POI xpos="-20.67629" ypos="120.2011" zpos="12.53545" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1206.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/General/empty.png" iconSize="4.35" rotate="90,0,195" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1206.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1206.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1206.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1206.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1206.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1206.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1206.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1206.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1206.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1206.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1206.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1206.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
   </POIs>
   
   
 <!-- ============================================================ LILY OF THE ELON (CRYSTAL OASIS) ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_1210" DisplayName="Lily of the Elon - Fractal Dailies" MapID="1210" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_1210" DisplayName="Lily of the Elon - Fractal Dailies" MapID="1210">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -334,41 +334,41 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1210" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1210" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="-946.0298" ypos="1.6000115" zpos="-452.0889" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1210.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="1400" fadeNear="1250" iconSize="4" rotate="90,0,55"/>
+    <POI xpos="-946.0298" ypos="1.6000115" zpos="-452.0889" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1210.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/General/empty.png" iconSize="4" rotate="90,0,55" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1210.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1210.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1210.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1210.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1210.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1210.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1210.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1210.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1210.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1210.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1210.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1210.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
   </POIs>
   
   
 <!-- ============================================================ ARMSTICE BASTION ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_1315" DisplayName="Armstice Bastion Fractal Dailies" MapID="1315" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_1315" DisplayName="Armstice Bastion Fractal Dailies" MapID="1315">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -377,56 +377,56 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1315" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="-25.924" ypos="500.014" zpos="70.0929" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1315.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="1400" fadeNear="1250" iconSize="3.15" rotate="90,0,337.5"/>
+    <POI xpos="-25.924" ypos="500.014" zpos="70.0929" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1315.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/General/empty.png" iconSize="3.15" rotate="90,0,337.5" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1315.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1315.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1315.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1315.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1315.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1315.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1315.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1315.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1315.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1315.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1315.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1315.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
     <!-- Fading Markers -->
-    <POI xpos="-30.65863" ypos="499.2139" zpos="76.58916" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-15.82015" ypos="500.5703" zpos="70.51144" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-13.95737" ypos="501.477" zpos="65.98775" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-10.42007" ypos="500.376" zpos="62.60675" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-4.185077" ypos="500.3843" zpos="59.05436" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="0.04448602" ypos="499.2075" zpos="74.01223" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-23.58543" ypos="499.2139" zpos="82.68127" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-26.56941" ypos="501.6533" zpos="85.21725" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-30.38794" ypos="501.6533" zpos="81.23804" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="-36.44274" ypos="502.4492" zpos="82.83826" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="2.917355" ypos="505.4746" zpos="57.37613" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="3.353142" ypos="505.4746" zpos="60.47296" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="6.065545" ypos="505.4746" zpos="62.56107" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="9.241104" ypos="505.4746" zpos="62.93633" GUID="" type="HMP.Daily_Fractals_1315" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
+    <POI xpos="-30.65863"  ypos="499.2139" zpos="76.58916" GUID="3WRjZguu+UGKE2zIUHqSqw==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-15.82015"  ypos="500.5703" zpos="70.51144" GUID="db3VRgqNpUeZUE8FD4CoTw==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-13.95737"  ypos="501.477"  zpos="65.98775" GUID="iLGKymRslkWpmOFlwVPP0A==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-10.42007"  ypos="500.376"  zpos="62.60675" GUID="nUlcDzZKgEeU41qnNMMjHA==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-4.185077"  ypos="500.3843" zpos="59.05436" GUID="hdgD2oo0FUyGZ0hs2n+IWw==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="0.04448602" ypos="499.2075" zpos="74.01223" GUID="O+bYh0F94k+Mm4YXkGJ8cg==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-23.58543"  ypos="499.2139" zpos="82.68127" GUID="kPt/L6POHEO4XpHvTKelkw==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-26.56941"  ypos="501.6533" zpos="85.21725" GUID="Ao1OYJZZIU2OGvl/F9Yf5g==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-30.38794"  ypos="501.6533" zpos="81.23804" GUID="8WWxg01E/E2I4insvigfAQ==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="-36.44274"  ypos="502.4492" zpos="82.83826" GUID="3Dn76nJB8kmkhHlEtFJr+w==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="2.917355"   ypos="505.4746" zpos="57.37613" GUID="RxTD6vJisUuxoRu5xraPXA==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="3.353142"   ypos="505.4746" zpos="60.47296" GUID="RPYdr1ZnrECO8EMu6IZayQ==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="6.065545"   ypos="505.4746" zpos="62.56107" GUID="yIiVuVLpREOImYI36bOQ2g==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="9.241104"   ypos="505.4746" zpos="62.93633" GUID="mGpZCnHUc0mrAZj3LCH+iw==" type="HMP.Daily_Fractals_1315" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
   </POIs>
   
   
 <!-- ============================================================ THOUSAND SEAS PAVILION ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_1465" DisplayName="Thousand Seas - Fractal Dailies" MapID="1465" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_1465" DisplayName="Thousand Seas - Fractal Dailies" MapID="1465">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -435,45 +435,45 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1465" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1465" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="108.3558" ypos="116.746" zpos="-204.3694" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1465.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="1400" fadeNear="1250" iconSize="4" rotate="90,0,129"/>
+    <POI xpos="108.3558" ypos="116.746" zpos="-204.3694" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1465.c1" fadeFar="1400" fadeNear="1250" iconFile="Assets/General/empty.png" iconSize="4" rotate="90,0,129" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1465.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1465.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1465.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1465.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1465.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1465.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1465.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1465.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1465.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1465.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1465.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1465.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
     <!-- Fading Markers -->
-    <POI xpos="110.3198" ypos="115.4232" zpos="-210.3755" GUID="kkyMPMMz70qV/fJkq+FOMw==" type="HMP.Daily_Fractals_1465" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="101.1586" ypos="115.4232" zpos="-201.1565" GUID="hPClaO34I02BrywxjSeqyQ==" type="HMP.Daily_Fractals_1465" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
-    <POI xpos="88.73152" ypos="116.626" zpos="-187.1273" GUID="hPClaO34I02BrywxjSeqyQ==" type="HMP.Daily_Fractals_1465" iconFile="Assets/General/empty.png" InGameVisibility="0" script-trigger="Hide_FractalDailies" triggerRange="5" autoTrigger="0" script-filter="Check_PlayerDistance"/>
+    <POI xpos="110.3198" ypos="115.4232" zpos="-210.3755" GUID="kkyMPMMz70qV/fJkq+FOMw==" type="HMP.Daily_Fractals_1465" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="101.1586" ypos="115.4232" zpos="-201.1565" GUID="hPClaO34I02BrywxjSeqyQ==" type="HMP.Daily_Fractals_1465" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
+    <POI xpos="88.73152" ypos="116.626"  zpos="-187.1273" GUID="hPClaO34I02BrywxjSeqyQ==" type="HMP.Daily_Fractals_1465" autoTrigger="0" iconFile="Assets/General/empty.png" triggerRange="5" script-trigger="Hide_FractalDailies" script-filter="Check_PlayerDistance" inGameVisibility="0"/>
   </POIs>
   
   
 <!-- ============================================================ MEMORY OF OLD LION'S ARCH ============================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="Daily_Fractals_1483" DisplayName="Memory of Old Lion's Arch - Fractal Dailies" MapID="1483" mapVisibility="0" minimapVisibility="0">
-      <MarkerCategory name="c1"    DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
+    <MarkerCategory name="Daily_Fractals_1483" DisplayName="Memory of Old Lion's Arch - Fractal Dailies" MapID="1483">
+      <MarkerCategory name="c1" DisplayName="Day Type" IsSeparator="1" cull="CounterClockwise">
         <MarkerCategory name="sc1" DisplayName="Today"/>
         <MarkerCategory name="sc2" DisplayName="Tomorrow" defaultToggle="0"/>
       </MarkerCategory>
-      <MarkerCategory name="c2"       DisplayName="Display Type"    IsSeparator="1" cull="CounterClockwise">
-        <MarkerCategory name="sc1"    DisplayName="All CM's + T4's" defaultToggle="0"/>
-        <MarkerCategory name="sc2"    DisplayName="T4's + Recs"/>
-        <MarkerCategory name="sc3"    DisplayName="T4's only"       defaultToggle="0"/>
-        <MarkerCategory name="sc4"    DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
+      <MarkerCategory name="c2" DisplayName="Display Type" IsSeparator="1" cull="CounterClockwise">
+        <MarkerCategory name="sc1" DisplayName="All CM's + T4's" defaultToggle="0"/>
+        <MarkerCategory name="sc2" DisplayName="T4's + Recs"/>
+        <MarkerCategory name="sc3" DisplayName="T4's only"       defaultToggle="0"/>
+        <MarkerCategory name="sc4" DisplayName="Dev: All CM's + T4's" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc5"    DisplayName="Dev: T4's + Recs"                       isHidden="1">
+        <MarkerCategory name="sc5" DisplayName="Dev: T4's + Recs" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
-        <MarkerCategory name="sc6"    DisplayName="Dev: T4's only"       defaultToggle="0" isHidden="1">
+        <MarkerCategory name="sc6" DisplayName="Dev: T4's only" defaultToggle="0" isHidden="1">
           <MarkerCategory name="asc1" DisplayName="Today"/>
-          <MarkerCategory name="asc2" DisplayName="Tomorrow"        defaultToggle="0"/>
+          <MarkerCategory name="asc2" DisplayName="Tomorrow" defaultToggle="0"/>
         </MarkerCategory>
       </MarkerCategory>
     </MarkerCategory>
@@ -482,16 +482,16 @@
   <POIs>
     <!-- ==================== TRIGGER / MISC MARKERS ==================== -->
     <!-- Script-Once Trigger Marker -->
-    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1483" iconFile="Assets/General/empty.png" autoTrigger="1" triggerRange="9999" InGameVisibility="0" script-once="SetFractalDailies2"/>
+    <POI GUID="Qy19pCOKrka0AnGucIWnYg==" type="HMP.Daily_Fractals_1483" autoTrigger="1" iconFile="Assets/General/empty.png" triggerRange="9999" script-once="SetFractalDailies2" inGameVisibility="0"/>
     <!-- Reference Marker (Modifying anything past iconFile changes how everything is displayed!) -->
-    <POI xpos="45.21532" ypos="9.181476" zpos="-167.7461" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1483.c1" InGameVisibility="0" iconFile="Assets/General/empty.png" fadeFar="2000" fadeNear="1850" iconSize="4" rotate="90,0,10"/>
+    <POI xpos="45.21532" ypos="9.181476" zpos="-167.7461" GUID="RU8mGFV75kOQNs2lrYkwkg==" type="HMP.Daily_Fractals_1483.c1" fadeFar="2000" fadeNear="1850" iconFile="Assets/General/empty.png" iconSize="4" rotate="90,0,10" inGameVisibility="0"/>
     <!-- Markers that solely exist so categories show up to the end-user -->
-    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1483.c1.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1483.c1.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1483.c2"     iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1483.c2.sc1" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1483.c2.sc2" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
-    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1483.c2.sc3" iconFile="Assets/General/empty.png" InGameVisibility="0"/>
+    <POI GUID="vJxpI+bWl0GKneBotnTamQ==" type="HMP.Daily_Fractals_1483.c1.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="qBbFK9bzqEOn5Vc4qRJIGA==" type="HMP.Daily_Fractals_1483.c1.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="0Ae6Q9IsRU23k0DOrblEWw==" type="HMP.Daily_Fractals_1483.c2"     iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="MCSq2c10wEqg/GjwXd7NXw==" type="HMP.Daily_Fractals_1483.c2.sc1" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="Ovk5V6ml4k+LXym679RuaQ==" type="HMP.Daily_Fractals_1483.c2.sc2" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
+    <POI GUID="XtrDFSXwLkGXLyRM+d8hdQ==" type="HMP.Daily_Fractals_1483.c2.sc3" iconFile="Assets/General/empty.png" inGameVisibility="0"/>
   </POIs>
   
   
