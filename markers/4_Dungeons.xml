@@ -1,6 +1,7 @@
 <OverlayData>
 <!-- ======================================== ASCALONIAN CATACOMBS ========================================================================================================================================================================= -->    
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+  
     <MarkerCategory name="D1_P0" DisplayName="Pre-Events" MapID="36">
       <MarkerCategory name="sy" DisplayName="Slaying" cull="CounterClockwise">
         <MarkerCategory name="s1" DisplayName="Spider" fadeFar="1500" fadeNear="1250" iconFile="Assets/Dungeons/Slaying/AC1.png"    iconSize="1.75" rotate="90,0,-90" tip-description="Potion: N/A&#xA;Sigils: Force, Night"/>
