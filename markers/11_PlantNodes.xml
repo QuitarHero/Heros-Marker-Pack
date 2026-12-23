@@ -1,19 +1,20 @@
 <OverlayData>
-  <MarkerCategory name="HMP"                   DisplayName="Hero's Pack">
-    <MarkerCategory name="openWorld"           DisplayName="Open World">
-      <MarkerCategory name="harvesting"        DisplayName="Refined Fiber Farms" autoTrigger="1" behavior="1" fadeFar="4000" fadeNear="3750" heightOffset="2.5" iconSize="1" triggerRange="15" miniMapVisibility="0" mapVisibility="0">
-        <MarkerCategory name="coral"           DisplayName="Coral"            iconFile="Assets/OpenWorld/Harvesting/Coral1.png"/>
-        <MarkerCategory name="flaxSeeds"       DisplayName="Flax Seed"        iconFile="Assets/OpenWorld/Harvesting/Flax Seeds1.png"/>
-        <MarkerCategory name="honeyFlower"     DisplayName="Honey Flower"     iconFile="Assets/OpenWorld/Harvesting/Honey Flower1.png"/>
-        <MarkerCategory name="lettuce"         DisplayName="Lettuce"          iconFile="Assets/OpenWorld/Harvesting/Lettuce1.png"/>
-        <MarkerCategory name="onion"           DisplayName="Onion"            iconFile="Assets/OpenWorld/Harvesting/Onion1.png"/>
-        <MarkerCategory name="orrianTruffle"   DisplayName="Orrian Truffle"   iconFile="Assets/OpenWorld/Harvesting/Orrian Truffle1.png"/>
-        <MarkerCategory name="raspberry"       DisplayName="Raspberry"        iconFile="Assets/OpenWorld/Harvesting/Raspberry1.png"/>
-        <MarkerCategory name="saffronThread"   DisplayName="Saffron Thread"   iconFile="Assets/OpenWorld/Harvesting/Saffron Thread1.png"/>
-        <MarkerCategory name="sageLeaf"        DisplayName="Sage Leaf"        iconFile="Assets/OpenWorld/Harvesting/Sage Leaf1.png"/>
-        <MarkerCategory name="seaweed"         DisplayName="Seaweed"          iconFile="Assets/OpenWorld/Harvesting/Seaweed1.png"/>
-        <MarkerCategory name="vanillaBean"     DisplayName="Vanilla Bean"     iconFile="Assets/OpenWorld/Harvesting/Vanilla Bean1.png"/>
-        <MarkerCategory name="verdantHerbs"    DisplayName="Verdant Herbs"    iconFile="Assets/OpenWorld/Harvesting/Verdant Herbs1.2.png"/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="openWorld" DisplayName="Open World">
+      <MarkerCategory name="harvesting" DisplayName="Refined Fiber Farms" autoTrigger="0" behavior="1" fadeFar="4000" fadeNear="3750" heightOffset="2.5" iconSize="1" triggerRange="15">
+        <MarkerCategory name="coral"         DisplayName="Coral"            iconFile="Assets/OpenWorld/Harvesting/Coral1.png"/>
+        <MarkerCategory name="flaxSeeds"     DisplayName="Flax Seed"        iconFile="Assets/OpenWorld/Harvesting/Flax Seeds1.png"/>
+        <MarkerCategory name="honeyFlower"   DisplayName="Honey Flower"     iconFile="Assets/OpenWorld/Harvesting/Honey Flower1.png"/>
+        <MarkerCategory name="lettuce"       DisplayName="Lettuce"          iconFile="Assets/OpenWorld/Harvesting/Lettuce1.png"/>
+        <MarkerCategory name="onion"         DisplayName="Onion"            iconFile="Assets/OpenWorld/Harvesting/Onion1.png"/>
+        <MarkerCategory name="orrianTruffle" DisplayName="Orrian Truffle"   iconFile="Assets/OpenWorld/Harvesting/Orrian Truffle1.png"/>
+        <MarkerCategory name="raspberry"     DisplayName="Raspberry"        iconFile="Assets/OpenWorld/Harvesting/Raspberry1.png"/>
+        <MarkerCategory name="saffronThread" DisplayName="Saffron Thread"   iconFile="Assets/OpenWorld/Harvesting/Saffron Thread1.png"/>
+        <MarkerCategory name="sageLeaf"      DisplayName="Sage Leaf"        iconFile="Assets/OpenWorld/Harvesting/Sage Leaf1.png"/>
+        <MarkerCategory name="seaweed"       DisplayName="Seaweed"          iconFile="Assets/OpenWorld/Harvesting/Seaweed1.png"/>
+        <MarkerCategory name="vanillaBean"   DisplayName="Vanilla Bean"     iconFile="Assets/OpenWorld/Harvesting/Vanilla Bean1.png"/>
+        <MarkerCategory name="verdantHerbs"  DisplayName="Verdant Herbs"    iconFile="Assets/OpenWorld/Harvesting/Verdant Herbs1.2.png"/>
+        <MarkerCategory name="combo"         DisplayName="Combination Herbs"/>
       </MarkerCategory>
     </MarkerCategory>
   </MarkerCategory>
@@ -21,20 +22,20 @@
   <POIs>
     <!-- =========================================================================== REFINED HOMESTEAD FIBER =========================================================================== -->
     <!-- ==================== Flax Seeds ==================== -->
-    <!-- Domain of Kourna -->
-    <POI MapID="1288" xpos="-749.9531" ypos="34.03872" zpos="704.4908"  GUID="DVGYgmb7dEig3mYaAqhCNw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1288" xpos="-742.3993" ypos="33.92569" zpos="761.2852"  GUID="Zk9c5D4rrE6zYAdeHMEcCw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1288" xpos="-741.4336" ypos="33.79822" zpos="697.1493"  GUID="c+FjX9BrGkyY4WG14eawig==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1288" xpos="-737.5707" ypos="33.92324" zpos="715.3076"  GUID="NcJL3H2qSUi7XaTKc/dEVQ==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1288" xpos="-737.3977" ypos="33.90898" zpos="801.6348"  GUID="qYIKCUF+MUyO8XNu3WZQEQ==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1288" xpos="-716.664"  ypos="33.9194"  zpos="827.2504"  GUID="J5Y2vTdcrkikNHd8RBzk4w==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1288" xpos="-686.7286" ypos="33.79955" zpos="792.1035"  GUID="j7sdrYiWik203hRlsWeFzQ==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1288" xpos="-740.267"  ypos="33.45853" zpos="733.2612"  GUID="gRx9gKL8gkSVEGrZ1ZoQTg==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1288" xpos="-737.1514" ypos="34.20599" zpos="758.4761"  GUID="9fq63R8sCEyK/DjcJBZ6Cw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1288" xpos="-743.5854" ypos="34.00993" zpos="780.6293"  GUID="t5FinWbiMkOwtx0ZJpW8Zg==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <!-- Verdant Brink (whole cluster) -->
-    <POI MapID="1052" xpos="722.6313"  ypos="14.40841" zpos="412.6824"  GUID="4zccxMweeUmxXl3XokY2lw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <!-- Tangled Depths -->
+    <!-- ===== Domain of Kourna ===== -->
+    <POI MapID="1288" xpos="-749.9531" ypos="34.03872" zpos="704.4908" GUID="DVGYgmb7dEig3mYaAqhCNw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1288" xpos="-742.3993" ypos="33.92569" zpos="761.2852" GUID="Zk9c5D4rrE6zYAdeHMEcCw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1288" xpos="-741.4336" ypos="33.79822" zpos="697.1493" GUID="c+FjX9BrGkyY4WG14eawig==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1288" xpos="-737.5707" ypos="33.92324" zpos="715.3076" GUID="NcJL3H2qSUi7XaTKc/dEVQ==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1288" xpos="-737.3977" ypos="33.90898" zpos="801.6348" GUID="qYIKCUF+MUyO8XNu3WZQEQ==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1288" xpos="-716.664"  ypos="33.9194"  zpos="827.2504" GUID="J5Y2vTdcrkikNHd8RBzk4w==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1288" xpos="-686.7286" ypos="33.79955" zpos="792.1035" GUID="j7sdrYiWik203hRlsWeFzQ==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1288" xpos="-740.267"  ypos="33.45853" zpos="733.2612" GUID="gRx9gKL8gkSVEGrZ1ZoQTg==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1288" xpos="-737.1514" ypos="34.20599" zpos="758.4761" GUID="9fq63R8sCEyK/DjcJBZ6Cw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1288" xpos="-743.5854" ypos="34.00993" zpos="780.6293" GUID="t5FinWbiMkOwtx0ZJpW8Zg==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <!-- ===== Verdant Brink (whole cluster) ===== -->
+    <POI MapID="1052" xpos="722.6313" ypos="14.40841" zpos="412.6824" GUID="4zccxMweeUmxXl3XokY2lw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <!-- ===== Tangled Depths ===== -->
     <POI MapID="1045" xpos="-346.7434" ypos="331.2932" zpos="-66.43999" GUID="WVonS+Wl3UmeULDkCm5f6w==" type="HMP.openWorld.harvesting.flaxSeeds"/>
     <POI MapID="1045" xpos="-339.8061" ypos="329.6653" zpos="-97.98583" GUID="x7fsllnZ6kiNz8dQwMb0yA==" type="HMP.openWorld.harvesting.flaxSeeds"/>
     <POI MapID="1045" xpos="-325.019"  ypos="329.8159" zpos="-76.74183" GUID="7aGaU37NdkGH8hqwvtSpPA==" type="HMP.openWorld.harvesting.flaxSeeds"/>
@@ -44,19 +45,19 @@
     <POI MapID="1045" xpos="-295.7556" ypos="329.3542" zpos="-98.68334" GUID="ivIAMydBL0iNScEnH7A15g==" type="HMP.openWorld.harvesting.flaxSeeds"/>
     <POI MapID="1045" xpos="-289.9959" ypos="329.6147" zpos="-81.11236" GUID="rbGc6XVLw0uX3tyOd1svcA==" type="HMP.openWorld.harvesting.flaxSeeds"/>
     <POI MapID="1045" xpos="-292.4853" ypos="329.6158" zpos="-65.15997" GUID="K42mvt9sVE6c59RKeEtDoQ==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <!-- Draconis Mons -->
-    <POI MapID="1195" xpos="526.3418" ypos="103.4192"  zpos="-465.4343" GUID="2jEWUKeuW0SXxXiTEn7Lpw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1195" xpos="526.4962" ypos="102.2894"  zpos="-473.2234" GUID="nfgJN7MYy06HuD7U7X8Fzg==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1195" xpos="532.2908" ypos="102.2431"  zpos="-479.916"  GUID="IKfY2YqxE0+w/OmcyTNJ5w==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1195" xpos="539.7629" ypos="104.581"   zpos="-482.5961" GUID="9kZko7OReEegykpM/WVaXA==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1195" xpos="547.9783" ypos="107.3046"  zpos="-481.3394" GUID="Ymo9vY9agkKQglleqCxNnw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1195" xpos="552.8641" ypos="108.1712"  zpos="-473.1347" GUID="sSYTq54S5UO91RYoJZr1Lw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1195" xpos="554.1371" ypos="108.4633"  zpos="-464.373"  GUID="u8qDa3ukbk2BxG1qgWmjkA==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1195" xpos="547.5063" ypos="107.458"   zpos="-458.4542" GUID="82KD4Ym7f0+qoNdj15PY4A==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1195" xpos="538.7885" ypos="106.0682"  zpos="-457.4617" GUID="SLIvb0t4I0qWyghOoqszwQ==" type="HMP.openWorld.harvesting.flaxSeeds"/>
-    <POI MapID="1195" xpos="530.642"  ypos="104.7357"  zpos="-459.9126" GUID="3ivc1wIVmkmVJ3wR4GHvPg==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <!-- ===== Draconis Mons ===== -->
+    <POI MapID="1195" xpos="526.3418" ypos="103.4192" zpos="-465.4343" GUID="2jEWUKeuW0SXxXiTEn7Lpw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1195" xpos="526.4962" ypos="102.2894" zpos="-473.2234" GUID="nfgJN7MYy06HuD7U7X8Fzg==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1195" xpos="532.2908" ypos="102.2431" zpos="-479.916"  GUID="IKfY2YqxE0+w/OmcyTNJ5w==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1195" xpos="539.7629" ypos="104.581"  zpos="-482.5961" GUID="9kZko7OReEegykpM/WVaXA==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1195" xpos="547.9783" ypos="107.3046" zpos="-481.3394" GUID="Ymo9vY9agkKQglleqCxNnw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1195" xpos="552.8641" ypos="108.1712" zpos="-473.1347" GUID="sSYTq54S5UO91RYoJZr1Lw==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1195" xpos="554.1371" ypos="108.4633" zpos="-464.373"  GUID="u8qDa3ukbk2BxG1qgWmjkA==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1195" xpos="547.5063" ypos="107.458"  zpos="-458.4542" GUID="82KD4Ym7f0+qoNdj15PY4A==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1195" xpos="538.7885" ypos="106.0682" zpos="-457.4617" GUID="SLIvb0t4I0qWyghOoqszwQ==" type="HMP.openWorld.harvesting.flaxSeeds"/>
+    <POI MapID="1195" xpos="530.642"  ypos="104.7357" zpos="-459.9126" GUID="3ivc1wIVmkmVJ3wR4GHvPg==" type="HMP.openWorld.harvesting.flaxSeeds"/>
     
-    <!-- Honey Flowers -->
+    <!-- ==================== Honey Flowers ==================== -->
     <POI MapID="1550" xpos="-485.9175" ypos="2.351709" zpos="64.10656"  GUID="FsNVnnKfqk2WwpeFyYPzMw==" type="HMP.openWorld.harvesting.honeyFlower"/>
     <POI MapID="1550" xpos="-580.3357" ypos="0.480966" zpos="27.89931"  GUID="AP4Zw11UMkO5xY+2m6FNBg==" type="HMP.openWorld.harvesting.honeyFlower"/>
     <POI MapID="1550" xpos="-682.2192" ypos="0.557669" zpos="408.313"   GUID="q+SjxmDQjUenBjrvNVOtLA==" type="HMP.openWorld.harvesting.honeyFlower"/>
@@ -111,7 +112,7 @@
     <POI MapID="1550" xpos="-833.2133" ypos="218.6842" zpos="-126.1396" GUID="Y3B9qabgh0610mrdnkTYbQ==" type="HMP.openWorld.harvesting.honeyFlower"/>
     
     <!-- ==================== Lettuce ==================== -->
-    <!-- Queensdale  -->
+    <!-- ===== Queensdale ===== -->
     <POI MapID="15" xpos="871.9424" ypos="15.95411" zpos="406.3731" GUID="92zIChT340iXOOUJk2s1hw==" type="HMP.openWorld.harvesting.lettuce"/>
     <POI MapID="15" xpos="872.4357" ypos="15.95408" zpos="419.1636" GUID="lraoZBsdNk+jQobiqTHpnw==" type="HMP.openWorld.harvesting.lettuce"/>
     <POI MapID="15" xpos="878.6373" ypos="15.95408" zpos="418.823"  GUID="6HLxEcdSY0+YjHW1Mu+mBw==" type="HMP.openWorld.harvesting.lettuce"/>
@@ -124,14 +125,14 @@
     <POI MapID="15" xpos="890.9692" ypos="15.95392" zpos="394.3904" GUID="tVUnXpfJEkGdRYHF+vvivQ==" type="HMP.openWorld.harvesting.lettuce"/>
     
     <!-- ==================== Onions ==================== -->
-    <!-- Lowland Shore, Scallions -->
+    <!-- ===== Lowland Shore, Scallions ===== -->
     <POI MapID="1550" xpos="-149.870" ypos="107.9689" zpos="437.761"  GUID="UwPzAN/v3kOsuvjkHvOwWg==" type="HMP.openWorld.harvesting.onion"/>
     <POI MapID="1550" xpos="-110.498" ypos="135.5542" zpos="323.9143" GUID="3iwUMJhzE0CxbDOaOHlfKw==" type="HMP.openWorld.harvesting.onion"/>
     <POI MapID="1550" xpos="-48.6210" ypos="106.4384" zpos="465.9397" GUID="GSJ7BGhy/kCxznhm5B3NNg==" type="HMP.openWorld.harvesting.onion"/>
-    <!-- Queensdale, Onions -->
+    <!-- ===== Queensdale, Onions ===== -->
     <POI MapID="15" xpos="869.7241" ypos="21.92468" zpos="342.2549" GUID="DSrK+9kVXkis66CJLOR4lg==" type="HMP.openWorld.harvesting.onion"/>
     <POI MapID="15" xpos="879.1236" ypos="21.95654" zpos="311.4858" GUID="Z9CDbIOwTUW/NuTcf328CQ==" type="HMP.openWorld.harvesting.onion"/>
-    <!-- Domain of Kourna, Desert Vegetables -->
+    <!-- ===== Domain of Kourna, Desert Vegetables ===== -->
     <POI MapID="1271" xpos="-4.0299"  ypos="34.19335" zpos="570.4776" GUID="XVVWa0Zli06joUUW7BGkEw==" type="HMP.openWorld.harvesting.onion"/>
     <POI MapID="1271" xpos="0.40203"  ypos="34.44363" zpos="569.4896" GUID="PHSgiXN1GkC08vyd3IMPkA==" type="HMP.openWorld.harvesting.onion"/>
     <POI MapID="1271" xpos="4.82651"  ypos="34.50456" zpos="568.5762" GUID="LyZRN7ULx022UzRvQzfW1A==" type="HMP.openWorld.harvesting.onion"/>
@@ -175,7 +176,7 @@
     <POI MapID="62"   xpos="408.722"   ypos="41.86757" zpos="418.2339"  GUID="UMbx4MLaW06vLtS2x3zKQA==" type="HMP.openWorld.harvesting.orrianTruffle"/> -->
     
     <!-- ==================== Raspberries ==================== -->
-    <!-- Janthir Syntri -->
+    <!-- ===== Janthir Syntri ===== -->
     <POI MapID="1554" xpos="-820.5421" ypos="84.85078" zpos="-490.8625" GUID="/XQT/lI1L0uW18vM5Ncz5g==" type="HMP.openWorld.harvesting.raspberry"/>
     <POI MapID="1554" xpos="-781.3868" ypos="61.30062" zpos="-437.3348" GUID="PQfxIuU5+EuQTkhVY5Nusw==" type="HMP.openWorld.harvesting.raspberry"/>
     <POI MapID="1554" xpos="-743.4292" ypos="77.35233" zpos="-50.27458" GUID="28jI4/nIG0C6gn0C6vEg6g==" type="HMP.openWorld.harvesting.raspberry"/>
@@ -247,7 +248,7 @@
     <POI MapID="1554" xpos="492.8736"  ypos="53.33371" zpos="540.4126"  GUID="ce/+/teoxkmrRHu7vbrn+Q==" type="HMP.openWorld.harvesting.raspberry"/>
     <POI MapID="1554" xpos="-696.761"  ypos="63.50617" zpos="-171.9153" GUID="82gA2wLV70qYJfldXenNXQ==" type="HMP.openWorld.harvesting.raspberry"/>
     <POI MapID="1554" xpos="440.148"   ypos="2.066561" zpos="-273.3346" GUID="G/YmPsBQrUy5YV9w7TRo/g==" type="HMP.openWorld.harvesting.raspberry"/>
-    
+
     <!-- ==================== Saffron Thread ==================== -->
     <!-- Jahai Bluffs, Black Crocus 
     <POI MapID="1301" xpos="164.338" ypos="130.9195"  zpos="61.31896"  GUID="Ifr+cd58H0CkQur7hWPEEg==" type="HMP.openWorld.harvesting.saffronThread"/> -->
@@ -285,21 +286,21 @@
     <POI MapID="20"   xpos="54.14117"  ypos="72.78122" zpos="-44.34457" GUID="Cvir7bvcZEC9p7rHnXyANA==" type="HMP.openWorld.harvesting.sageLeaf"/> -->
     
     <!-- ==================== Seaweed ==================== -->
-    <!-- Lowland Shore -->
-    <POI MapID="1550" xpos="-461.6311" ypos="-46.96237" zpos="660.7598"  GUID="p5Zz1pN/+0WBBveX79h2pQ==" type="HMP.openWorld.harvesting.seaweed"/>    
-    <POI MapID="1550" xpos="-123.5073" ypos="-24.65616" zpos="691.9296"  GUID="6jTQXW4WSEq4JaXNIeRiUA==" type="HMP.openWorld.harvesting.seaweed"/>
-    <POI MapID="1550" xpos="104.9234"  ypos="-35.15966" zpos="665.1992"  GUID="wVvXlPGrykWD7K5wQz5PnA==" type="HMP.openWorld.harvesting.seaweed"/>
-    <POI MapID="1550" xpos="782.2724"  ypos="-18.03239" zpos="648.9439"  GUID="Jh3W7YvGKUmFIzyFE02BXg==" type="HMP.openWorld.harvesting.seaweed"/>
-    <!-- Thunderhead Peaks -->
-    <POI MapID="1310" xpos="-22.1461"  ypos="-102.4401" zpos="-693.3772" GUID="SLmGrrJDAUWYOnRfCCKH9w==" type="HMP.openWorld.harvesting.seaweed"/>
-    <POI MapID="1310" xpos="-12.2527"  ypos="-106.0471" zpos="-704.0287" GUID="1cYC6X4kWEqmYQPI5SVGvw==" type="HMP.openWorld.harvesting.seaweed"/>
-    <POI MapID="1310" xpos="-9.80521"  ypos="-102.6285" zpos="-695.3458" GUID="4CORpV2o80qICk3EGN5R/Q==" type="HMP.openWorld.harvesting.seaweed"/>
-    <POI MapID="1310" xpos="2.236047"  ypos="-104.9128" zpos="-710.8214" GUID="dbRO4moGlU237wfUT+TqUA==" type="HMP.openWorld.harvesting.seaweed"/>
-    <POI MapID="1310" xpos="12.60908"  ypos="-109.6896" zpos="-740.3292" GUID="NKekz/3j5kig5fO+S+6UZQ==" type="HMP.openWorld.harvesting.seaweed"/>
-    <POI MapID="1310" xpos="17.78591"  ypos="-109.8953" zpos="-754.8108" GUID="CdrQWaKzS0q5u4fBj62o8w==" type="HMP.openWorld.harvesting.seaweed"/>
-    <POI MapID="1310" xpos="25.7716"   ypos="-104.4506" zpos="-732.0919" GUID="q83TxFd690OIZsliJqudzg==" type="HMP.openWorld.harvesting.seaweed"/>
-    <POI MapID="1310" xpos="26.85875"  ypos="-107.0499" zpos="-748.578"  GUID="5KNYyDSzbk2gX684eP3ZKQ==" type="HMP.openWorld.harvesting.seaweed"/>
-    <!-- Ember Bay -->
+    <!-- ===== Lowland Shore ===== -->
+    <POI MapID="1550" xpos="-461.6311" ypos="-46.96237" zpos="660.7598" GUID="p5Zz1pN/+0WBBveX79h2pQ==" type="HMP.openWorld.harvesting.seaweed"/>    
+    <POI MapID="1550" xpos="-123.5073" ypos="-24.65616" zpos="691.9296" GUID="6jTQXW4WSEq4JaXNIeRiUA==" type="HMP.openWorld.harvesting.seaweed"/>
+    <POI MapID="1550" xpos="104.9234"  ypos="-35.15966" zpos="665.1992" GUID="wVvXlPGrykWD7K5wQz5PnA==" type="HMP.openWorld.harvesting.seaweed"/>
+    <POI MapID="1550" xpos="782.2724"  ypos="-18.03239" zpos="648.9439" GUID="Jh3W7YvGKUmFIzyFE02BXg==" type="HMP.openWorld.harvesting.seaweed"/>
+    <!-- ===== Thunderhead Peaks ===== -->
+    <POI MapID="1310" xpos="-22.1461" ypos="-102.4401" zpos="-693.3772" GUID="SLmGrrJDAUWYOnRfCCKH9w==" type="HMP.openWorld.harvesting.seaweed"/>
+    <POI MapID="1310" xpos="-12.2527" ypos="-106.0471" zpos="-704.0287" GUID="1cYC6X4kWEqmYQPI5SVGvw==" type="HMP.openWorld.harvesting.seaweed"/>
+    <POI MapID="1310" xpos="-9.80521" ypos="-102.6285" zpos="-695.3458" GUID="4CORpV2o80qICk3EGN5R/Q==" type="HMP.openWorld.harvesting.seaweed"/>
+    <POI MapID="1310" xpos="2.236047" ypos="-104.9128" zpos="-710.8214" GUID="dbRO4moGlU237wfUT+TqUA==" type="HMP.openWorld.harvesting.seaweed"/>
+    <POI MapID="1310" xpos="12.60908" ypos="-109.6896" zpos="-740.3292" GUID="NKekz/3j5kig5fO+S+6UZQ==" type="HMP.openWorld.harvesting.seaweed"/>
+    <POI MapID="1310" xpos="17.78591" ypos="-109.8953" zpos="-754.8108" GUID="CdrQWaKzS0q5u4fBj62o8w==" type="HMP.openWorld.harvesting.seaweed"/>
+    <POI MapID="1310" xpos="25.7716"  ypos="-104.4506" zpos="-732.0919" GUID="q83TxFd690OIZsliJqudzg==" type="HMP.openWorld.harvesting.seaweed"/>
+    <POI MapID="1310" xpos="26.85875" ypos="-107.0499" zpos="-748.578"  GUID="5KNYyDSzbk2gX684eP3ZKQ==" type="HMP.openWorld.harvesting.seaweed"/>
+    <!-- ===== Ember Bay ===== -->
     <POI MapID="1175" xpos="-105.575"  ypos="-71.49879" zpos="-909.9926" GUID="iENxxBUS3UqQCwzi/4ptaA==" type="HMP.openWorld.harvesting.seaweed"/>
     <POI MapID="1175" xpos="-101.6625" ypos="-70.77084" zpos="-903.1534" GUID="i0u/AfN4KEGB0TQcR9C78A==" type="HMP.openWorld.harvesting.seaweed"/>
     <POI MapID="1175" xpos="-99.12363" ypos="-70.88641" zpos="-916.9027" GUID="55ppaq6ccUmScYAdm9FXgg==" type="HMP.openWorld.harvesting.seaweed"/>
@@ -308,8 +309,9 @@
     <POI MapID="1175" xpos="-85.41686" ypos="-73.31744" zpos="-920.9767" GUID="qI9MypdyBEitaR3REURF8w==" type="HMP.openWorld.harvesting.seaweed"/>
     <POI MapID="1175" xpos="-78.09409" ypos="-73.02688" zpos="-925.3702" GUID="Q67NFg9mrEWMBKB3Ik2cxw==" type="HMP.openWorld.harvesting.seaweed"/>
     <POI MapID="1175" xpos="-76.19634" ypos="-72.34516" zpos="-918.9786" GUID="1EEaSlGJvkGppAV3NtY0Aw==" type="HMP.openWorld.harvesting.seaweed"/>
+    
     <!-- ==================== Coral (not needed but combo's with seaweed) ==================== -->
-    <!-- Lowland Shore -->
+    <!-- ===== Lowland Shore ===== -->
     <POI MapID="1550" xpos="-1054.582" ypos="-35.45876" zpos="237.9171" GUID="EQOkxoBDYUm6tJ+wDCCPsg==" type="HMP.openWorld.harvesting.coral"/>
     <POI MapID="1550" xpos="-1049.009" ypos="-66.78778" zpos="645.9212" GUID="B3Bw5OcJTkOzXq/aShnUAA==" type="HMP.openWorld.harvesting.coral"/>
     <POI MapID="1550" xpos="-1024.869" ypos="-31.57922" zpos="401.06"   GUID="uQJp0e3pUkGlG+MMZrha7g==" type="HMP.openWorld.harvesting.coral"/>
@@ -319,7 +321,7 @@
     <POI MapID="1550" xpos="-6.711932" ypos="-10.0398"  zpos="633.1231" GUID="AuRSRJ+bpEqu3fL5Zxdq5Q==" type="HMP.openWorld.harvesting.coral"/>
     <POI MapID="1550" xpos="574.2159"  ypos="-11.6056"  zpos="625.7707" GUID="l2FMQbINpEq+Dw5CW0jcQQ==" type="HMP.openWorld.harvesting.coral"/>
     <!-- ==================== Coral or Seaweed ==================== -->
-    <!-- Lowland Shore -->
+    <!-- ===== Lowland Shore ===== -->
     <POI MapID="1550" xpos="-1034.287" ypos="-66.44089" zpos="584.384"  GUID="1Sum7MeBQk6qmrFvj9rEhQ==" type="HMP.openWorld.harvesting.seaweed" iconFile="Assets/OpenWorld/Harvesting/CoralSeaweed1.png"/>
     <POI MapID="1550" xpos="-998.2745" ypos="-50.00631" zpos="631.8876" GUID="mqidLbCVo0enrE4trNsxPw==" type="HMP.openWorld.harvesting.seaweed" iconFile="Assets/OpenWorld/Harvesting/CoralSeaweed1.png"/>
     <POI MapID="1550" xpos="-965.5063" ypos="-62.88554" zpos="672.8946" GUID="Y9z12F9ckEyhG/vdwXjJ1w==" type="HMP.openWorld.harvesting.seaweed" iconFile="Assets/OpenWorld/Harvesting/CoralSeaweed1.png"/>
@@ -358,7 +360,7 @@
     <!-- ==================== Vanilla Beans ==================== -->
     
     <!-- ==================== Verdant Herbs ==================== -->
-    <!-- Lowland Shore -->
+    <!-- ===== Lowland Shore ===== -->
     <POI MapID="1550" xpos="178.7111" ypos="213.4475" zpos="213.5626"  GUID="zVJYcr4w5kKMTj3oCnd29Q==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1550" xpos="180.6773" ypos="213.3833" zpos="200.7257"  GUID="HDsnfBUcXEqzk7lix11SNg==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1550" xpos="182.6006" ypos="214.0036" zpos="261.9644"  GUID="PD6KWcytbUKOu9ZcchVQqw==" type="HMP.openWorld.harvesting.verdantHerbs"/>
@@ -378,7 +380,7 @@
     <POI MapID="1550" xpos="619.9238" ypos="255.043"  zpos="-142.728"  GUID="+lG2HsuOD0aKHTaR9lqD4w==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1550" xpos="664.7947" ypos="273.7112" zpos="-177.5408" GUID="KignQZaYukqzCn7xqks8Xg==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1550" xpos="221.3011" ypos="213.4351" zpos="266.3604"  GUID="NgjPIun7FE+N6++7OVn3Mg==" type="HMP.openWorld.harvesting.verdantHerbs"/>
-    <!-- Janthir Syntri -->
+    <!-- ===== Janthir Syntri ===== -->
     <POI MapID="1554" xpos="-652.826" ypos="33.29071" zpos="-375.5995" GUID="y75u9oBzo0yDIPPer0YNMw==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1554" xpos="-593.599" ypos="7.78756"  zpos="-583.2422" GUID="15H6HKwmkEWjrnfAqS7HBA==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1554" xpos="-499.426" ypos="30.36365" zpos="-413.7374" GUID="tEKIohrhQUyk6Q6K1pWfAw==" type="HMP.openWorld.harvesting.verdantHerbs"/>
@@ -436,7 +438,7 @@
     <POI MapID="1554" xpos="-51.8906" ypos="46.47476" zpos="127.5925"  GUID="zyIavO8r00+ZaTKJ8BTRiA==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1554" xpos="-37.6444" ypos="21.75004" zpos="2.230541"  GUID="PI6P+Cuz5EOXARzp4Pq++w==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1554" xpos="11.36797" ypos="11.37768" zpos="-103.1529" GUID="IVQ4S1iSukmxh1J0gFYdXA==" type="HMP.openWorld.harvesting.verdantHerbs"/>
-    <!-- Mistburned Barrens -->
+    <!-- ===== Mistburned Barrens ===== -->
     <POI MapID="1575" xpos="-913.317"  ypos="-0.28530" zpos="558.5908"  GUID="xRSZ6RW0t0m4+nysfaT0bQ==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1575" xpos="-283.1583" ypos="85.29168" zpos="-132.7983" GUID="FmKOVh5E00y4Ye2vKw7wuw==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1575" xpos="-290.8826" ypos="83.83016" zpos="-40.62457" GUID="YD1XCLqmUEunTsw0WHQmdQ==" type="HMP.openWorld.harvesting.verdantHerbs"/>
@@ -454,7 +456,7 @@
     <POI MapID="1575" xpos="-779.7217" ypos="42.4054"  zpos="-418.0117" GUID="/LW/E6uSNUKU5V422f1FMg==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1575" xpos="-542.7723" ypos="56.21274" zpos="-418.0695" GUID="qbZOz/Dlb0W4Lbx+pWoeUw==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1575" xpos="-425.5944" ypos="82.984"   zpos="457.5986"  GUID="Ud0Br1Qqw02WjERRvDAZrA==" type="HMP.openWorld.harvesting.verdantHerbs"/>
-    <!-- combo -->
+    <!-- ===== Combo ===== -->
     <POI MapID="1575" xpos="-576.355"  ypos="54.91921" zpos="-418.8203" GUID="h8tmSVhIP0GpUQ+tg9lPyQ==" type="HMP.openWorld.harvesting.combo" iconFile="Assets/OpenWorld/Harvesting/Verdant Taproots1.png"/>
     <POI MapID="1575" xpos="-977.0917" ypos="70.96706" zpos="237.1788"  GUID="wK7afXXNjEGGeLbpHVhiQA==" type="HMP.openWorld.harvesting.combo" iconFile="Assets/OpenWorld/Harvesting/Verdant Taproots1.png"/>
     <POI MapID="1575" xpos="-852.42"   ypos="78.57098" zpos="87.8161"   GUID="KW8cHN9o2UG39NGOEUBOfw==" type="HMP.openWorld.harvesting.combo" iconFile="Assets/OpenWorld/Harvesting/Verdant Taproots1.png"/>
@@ -462,15 +464,15 @@
     <POI MapID="1575" xpos="-917.2612" ypos="73.90639" zpos="428.6104"  GUID="MAC7nKuwfEuzlIXUxUiFLQ==" type="HMP.openWorld.harvesting.combo" iconFile="Assets/OpenWorld/Harvesting/Verdant Taproots1.png"/>
     <POI MapID="1575" xpos="-856.6641" ypos="57.37073" zpos="-267.532"  GUID="TYP6K2kOwEqp5gCGYcesGQ==" type="HMP.openWorld.harvesting.combo" iconFile="Assets/OpenWorld/Harvesting/Verdant Taproots1.png"/>
     <POI MapID="1575" xpos="-1005.079" ypos="71.97671" zpos="-167.1228" GUID="q8trc6i3bUCZX4B+Xo/LWA==" type="HMP.openWorld.harvesting.combo" iconFile="Assets/OpenWorld/Harvesting/Verdant Taproots1.png"/>
-    <!-- Queensdale, Herb Patch -->
+    <!-- ===== Queensdale, Herb Patch ===== -->
     <POI MapID="15"   xpos="863.4767" ypos="22.03006" zpos="214.5439"  GUID="SJ0AHv6IkUOvFkdQNw2Abg==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="15"   xpos="875.442"  ypos="21.90906" zpos="253.188"   GUID="s5HZYNN4B0KaXEuL432FEw==" type="HMP.openWorld.harvesting.verdantHerbs"/>
-    <!-- Sandswept Isles, Desert Herbs -->
+    <!-- ===== Sandswept Isles, Desert Herbs ===== -->
     <POI MapID="1271" xpos="25.84436" ypos="28.6785"  zpos="640.7014"  GUID="MEfzNQszsUi4Kf9HUAefhA==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1271" xpos="31.33425" ypos="28.6374"  zpos="638.3141"  GUID="Pg3lNriz8EeDHnsUtHlyhw==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1271" xpos="35.81922" ypos="28.5"     zpos="636.4951"  GUID="GyA+/zoH10O4azpnd/BgoA==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1271" xpos="40.87056" ypos="28.4734"  zpos="633.5952"  GUID="UlMKQQjCe0+Vt/e5xVgMRA==" type="HMP.openWorld.harvesting.verdantHerbs"/>
-    <!-- Domain of Kourna, Desert Herbs-->
+    <!-- ===== Domain of Kourna, Desert Herbs ===== -->
     <POI MapID="1288" xpos="-765.874" ypos="37.94299" zpos="703.6357"  GUID="l/3dYgohe0Og7RGRe4B0oQ==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1288" xpos="-731.857" ypos="38.44678" zpos="839.456"   GUID="bmVVrshIrkGhRgTxqdCi9w==" type="HMP.openWorld.harvesting.verdantHerbs"/>
     <POI MapID="1288" xpos="-726.027" ypos="29.28473" zpos="752.3765"  GUID="34tqUZEWSUy9gTWGyTzbhQ==" type="HMP.openWorld.harvesting.verdantHerbs"/>
