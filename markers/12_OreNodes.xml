@@ -1,16 +1,18 @@
 <OverlayData>
-  <MarkerCategory name="HMP"                DisplayName="Hero's Pack">
-    <MarkerCategory name="openWorld"        DisplayName="Open World">
-      <MarkerCategory name="mining"         DisplayName="Refined Metal Farms" autoTrigger="1" behavior="1" fadeFar="4000" fadeNear="3750" heightOffset="2.5" iconSize="1" triggerRange="15" miniMapVisibility="0" mapVisibility="0">
-        <MarkerCategory name="copper"       DisplayName="Copper Ore"         iconFile="Assets/OpenWorld/Mining/Copper Ore1.png"/>
-        <MarkerCategory name="iron"         DisplayName="Iron Ore"           iconFile="Assets/OpenWorld/Mining/Iron Ore1.png"/>
-        <MarkerCategory name="silver"       DisplayName="Silver Ore"         iconFile="Assets/OpenWorld/Mining/Silver Ore1.png"/>
-        <MarkerCategory name="platinum"     DisplayName="Platinum Ore"       iconFile="Assets/OpenWorld/Mining/Platinum Ore1.png"/>
-        <MarkerCategory name="gold"         DisplayName="Gold Ore"           iconFile="Assets/OpenWorld/Mining/Gold Ore1.png"/>
-        <MarkerCategory name="orichalcum"   DisplayName="Orichalcum Ore"     iconFile="Assets/OpenWorld/Mining/Orichalcum Ore1.png"/>
-        <MarkerCategory name="chargedTitan" DisplayName="Charged Titan Ore"  iconFile="Assets/OpenWorld/Mining/Charged Titan Ore1.png"/>
-        <MarkerCategory name="rottedAmber"  DisplayName="Rotted Titan Amber" iconFile="Assets/OpenWorld/Mining/Rotted Titan Amber1.png"/>
-        <MarkerCategory name="combo"        DisplayName="Combination Ores"/>
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="openWorld" DisplayName="Open World">
+      <MarkerCategory name="mining" DisplayName="Refined Metal Farms" autoTrigger="0" behavior="1" fadeFar="4000" fadeNear="3750" heightOffset="2.5" iconSize="1" triggerRange="15">
+        <MarkerCategory name="copper"         DisplayName="Copper Ore"              iconFile="Assets/OpenWorld/Mining/Copper Ore1.png"/>
+        <MarkerCategory name="iron"           DisplayName="Iron Ore"                iconFile="Assets/OpenWorld/Mining/Iron Ore1.png"/>
+        <MarkerCategory name="silver"         DisplayName="Silver Ore"              iconFile="Assets/OpenWorld/Mining/Silver Ore1.png"/>
+        <MarkerCategory name="platinum"       DisplayName="Platinum Ore"            iconFile="Assets/OpenWorld/Mining/Platinum Ore1.png"/>
+        <MarkerCategory name="gold"           DisplayName="Gold Ore"                iconFile="Assets/OpenWorld/Mining/Gold Ore1.png"/>
+        <MarkerCategory name="orichalcum"     DisplayName="Orichalcum Ore"          iconFile="Assets/OpenWorld/Mining/Orichalcum Ore1.png"/>
+        <MarkerCategory name="chargedTitan"   DisplayName="Charged Titan Ore"       iconFile="Assets/OpenWorld/Mining/Charged Titan Ore1.png"/>
+        <MarkerCategory name="rottedAmber"    DisplayName="Rotted Titan Amber"      iconFile="Assets/OpenWorld/Mining/Rotted Titan Amber1.png"/>
+        <MarkerCategory name="mursaatObs"     DisplayName="Mursaat Obsidian"        iconFile="Assets/OpenWorld/Mining/Mursaat Obsidian1.png"/>
+        <MarkerCategory name="titanHeatstone" DisplayName="Titan Heatstone Cluster" iconFile="Assets/OpenWorld/Mining/Titan Heatstone Cluster1.png"/>
+        <MarkerCategory name="combo"          DisplayName="Combination Ores"/>
       </MarkerCategory>
     </MarkerCategory>
   </MarkerCategory>
@@ -105,15 +107,15 @@
     <POI MapID="20" xpos="381.2242"  ypos="85.76189" zpos="-271.932" GUID="g9GG/KF7v0SZwQkYOnl0Vg==" type="HMP.openWorld.mining.gold"/> -->
     
     <!-- ==================== Orichalcum Ore ==================== -->
-    <!-- Lowland Shore -->
+    <!-- ===== Lowland Shore ===== -->
     <POI MapID="1550" xpos="-492.2793" ypos="173.2482" zpos="334.1162"  GUID="kUwD/NJdXEqOdpGj4iqK4g==" type="HMP.openWorld.mining.orichalcum"/>
     <POI MapID="1550" xpos="366.8391"  ypos="116.6844" zpos="434.8459"  GUID="h86j5/j91kW4cdZUmd3O2Q==" type="HMP.openWorld.mining.orichalcum"/>
     <POI MapID="1550" xpos="-312.1449" ypos="186.6247" zpos="290.4792"  GUID="RnSFhLWyAUmukRbPgFOZDw==" type="HMP.openWorld.mining.orichalcum"/>
     <POI MapID="1550" xpos="-380.8524" ypos="264.3121" zpos="-223.1036" GUID="JYdFTLsTMEqN75mDxhngMQ==" type="HMP.openWorld.mining.orichalcum"/>
-    <!-- Janthir Syntri -->
+    <!-- ===== Janthir Syntri ===== -->
     <POI MapID="1554" xpos="-781.9737" ypos="21.27966" zpos="-783.4341" GUID="GlPFUSgjuUCcOWJ2C+yqQA==" type="HMP.openWorld.mining.orichalcum"/>
     <POI MapID="1554" xpos="-320.9447" ypos="40.38276" zpos="726.6635"  GUID="VE1SNPaltU+I25ten5eglA==" type="HMP.openWorld.mining.orichalcum"/>
-    <POI MapID="1554" xpos="-268.9738" ypos="50.53119" zpos="-337.9319" GUID="kWuGS3BYIkO89vVamLubHA==" type="HMP.openWorld.mining.orichalcum"/>
+    <POI MapID="1554" xpos="-269.2931" ypos="52.04182" zpos="-338.9593" GUID="kWuGS3BYIkO89vVamLubHA==" type="HMP.openWorld.mining.orichalcum"/>
     <POI MapID="1554" xpos="-235.9999" ypos="59.77826" zpos="429.3037"  GUID="U33U+YqH/U2bQJUpT6RKpw==" type="HMP.openWorld.mining.orichalcum"/> <!-- RICH -->
     <POI MapID="1554" xpos="-198.724"  ypos="88.66865" zpos="-597.7866" GUID="w5sTJSuBbkWHXh23L/hB4Q==" type="HMP.openWorld.mining.orichalcum"/>
     <POI MapID="1554" xpos="318.0412"  ypos="8.110077" zpos="-265.4174" GUID="BDzV8slUIU+yrC20YStuCQ==" type="HMP.openWorld.mining.orichalcum"/>
@@ -125,7 +127,7 @@
     <POI MapID="1554" xpos="-222.8148" ypos="54.96366" zpos="589.2836"  GUID="GCJmSErPkkWjMnmjFAFjSA==" type="HMP.openWorld.mining.orichalcum"/> <!-- RICH -->
     
     <!-- ==================================================================================================================== -->
-    <!-- Charged Titan Ore -->
+    <!-- ===== Charged Titan Ore ===== -->
     <POI MapID="1554" xpos="570.5486"  ypos="21.94152" zpos="-254.6588" GUID="DUe6Stvuc0OYZII4xr++KA==" type="HMP.openWorld.mining.chargedTitan"/>
     <POI MapID="1554" xpos="452.771"   ypos="23.87681" zpos="231.2442"  GUID="Kj/uoZHXdEy6K0GpP4v24w==" type="HMP.openWorld.mining.chargedTitan"/>
     <POI MapID="1554" xpos="-60.02871" ypos="30.5251"  zpos="-43.87243" GUID="zx+Xn7o0M0e/NhHtaeDqjA==" type="HMP.openWorld.mining.chargedTitan"/>
@@ -139,7 +141,7 @@
     <POI MapID="1554" xpos="897.0365"  ypos="15.05535" zpos="-171.5549" GUID="VXkaAU90CUaE8dixsOPl0Q==" type="HMP.openWorld.mining.chargedTitan"/>
     <POI MapID="1554" xpos="-319.5092" ypos="50.91113" zpos="-351.9829" GUID="QDKEgDlVKU6DfJWicJLpAA==" type="HMP.openWorld.mining.chargedTitan"/>
     
-    <!-- Rotten Titan Amber -->
+    <!-- ===== Rotten Titan Amber ===== -->
     <POI MapID="1554" xpos="391.8655"  ypos="6.966297" zpos="-71.00639" GUID="+a3X57FEPEeo1G7U+G6ouQ==" type="HMP.openWorld.mining.rottedAmber"/>
     <POI MapID="1554" xpos="-658.5936" ypos="18.47204" zpos="-752.3183" GUID="hkXBgdLq/EKdhaVAVhsxdg==" type="HMP.openWorld.mining.rottedAmber"/>
     <POI MapID="1554" xpos="-547.0837" ypos="80.37751" zpos="37.89947"  GUID="tBLOxQ4qC0Kju6cx/uPgfQ==" type="HMP.openWorld.mining.rottedAmber"/>
@@ -151,7 +153,7 @@
     <POI MapID="1554" xpos="642.5105"  ypos="1.251639" zpos="-160.3644" GUID="Wj0ZpmX1CUuX1FB60Y+q3Q==" type="HMP.openWorld.mining.rottedAmber"/>
     <POI MapID="1554" xpos="-441.0561" ypos="52.39655" zpos="-319.0404" GUID="dlUXkQhubUq3JoUEmos1dw==" type="HMP.openWorld.mining.rottedAmber"/>
     
-    <!-- Both Charged Ore and Rotted Amber -->
+    <!-- ===== Both Charged Ore and Rotted Amber ===== -->
     <POI MapID="1554" xpos="-176.5886" ypos="29.0482"  zpos="-277.2662" GUID="/6wu1WFX4UWs8mGR7iJ+Ig==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/ChargedAmber1.png"/>
     <POI MapID="1554" xpos="-728.8701" ypos="46.99035" zpos="-394.2885" GUID="0ljgqVgCjk6gtSVrLREM2g==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/ChargedAmber1.png"/>
     <POI MapID="1554" xpos="-570.0024" ypos="33.03695" zpos="-451.4416" GUID="+D1Em7+S0UybLfH3AJF27g==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/ChargedAmber1.png"/>
@@ -166,7 +168,7 @@
     <POI MapID="1554" xpos="-158.8186" ypos="8.975263" zpos="-225.6181" GUID="EcOsFcKXfEWTQJeqA2CENA==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/ChargedAmber1.png"/>
     <POI MapID="1554" xpos="-449.1709" ypos="68.87299" zpos="23.33591"  GUID="m1FGoWBw9UqYw9QFSz+T/Q==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/ChargedAmber1.png"/>
     
-    <!-- Either Charged Ore and/or Rotted Amber and/or Mithril Ore -->
+    <!-- ===== Either Charged Ore and/or Rotted Amber and/or Mithril Ore ===== -->
     <POI MapID="1554" xpos="628.3376"  ypos="4.355731" zpos="-447.4961" GUID="IHhNjIVGOkOsPSwsktU27A==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilChargedAmber1.png"/>
     <POI MapID="1554" xpos="864.5077"  ypos="30.54325" zpos="-681.4435" GUID="u7By4LUdrUixkuSfROrjFw==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilChargedAmber1.png"/>
     <POI MapID="1554" xpos="306.5826"  ypos="6.994546" zpos="537.7513"  GUID="ARv0RsuSOUG1PB+sn73A/A==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilChargedAmber1.png"/>
@@ -263,7 +265,7 @@
     <POI MapID="1554" xpos="-757.6425" ypos="57.41516" zpos="-442.1578" GUID="h/p8GCkv3kez+fsMz2em1Q==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilChargedAmber1.png"/>
     
     <!-- ==================================================================================================================== -->
-    <!-- Mursaat Obsidian -->
+    <!-- ===== Mursaat Obsidian ===== -->
     <POI MapID="1575" xpos="-203.0572" ypos="4.388665" zpos="425.6304" GUID="npUenJeEPUik9Jz91r2Euw==" type="HMP.openWorld.mining.mursaatObs"/> <!-- bad -->
     <POI MapID="1575" xpos="-289.7776" ypos="4.297576" zpos="337.4846" GUID="rlS4R3Cl5UKcObhH6YDukA==" type="HMP.openWorld.mining.mursaatObs"/>
     <POI MapID="1575" xpos="-634.6161" ypos="19.80551" zpos="337.3921" GUID="GUNTz2H0NU6l1VfqEvQx2g==" type="HMP.openWorld.mining.mursaatObs"/>
@@ -334,7 +336,7 @@
     <POI MapID="1575" xpos="-513.0458" ypos="85.52784" zpos="59.91318" GUID="yls+CFQOvUOkZl5T5OybNA==" type="HMP.openWorld.mining.mursaatObs"/>
     <POI MapID="1575" xpos="-739.1887" ypos="128.0512" zpos="-6.75006" GUID="JZc37mXNdUSIekXZ06LH4g==" type="HMP.openWorld.mining.mursaatObs"/>
     
-    <!-- Titan Heatsone Cluster -->
+    <!-- ===== Titan Heatsone Cluster ===== -->
     <POI MapID="1575" xpos="-874.4982" ypos="81.60769" zpos="-71.81354" GUID="oFTvw1zCcUC27yi3Tw0g1A==" type="HMP.openWorld.mining.titanHeatstone"/>
     <POI MapID="1575" xpos="-694.545"  ypos="45.67129" zpos="103.7733"  GUID="SwuP4Yeui0ihZe7ak7UqrA==" type="HMP.openWorld.mining.titanHeatstone"/>
     <POI MapID="1575" xpos="-784.9737" ypos="83.56617" zpos="151.4512"  GUID="LhdG64dhDkyKHOgg6gKzJQ==" type="HMP.openWorld.mining.titanHeatstone"/>
@@ -373,7 +375,7 @@
     <POI MapID="1575" xpos="-1006.539" ypos="75.34275" zpos="253.3988"  GUID="2oNowJPGaEyDYlW9R8Qdcg==" type="HMP.openWorld.mining.titanHeatstone"/>
     <POI MapID="1575" xpos="-847.2075" ypos="71.44697" zpos="269.2846"  GUID="f4fdaWgi6UOrKkPITBM0fA==" type="HMP.openWorld.mining.titanHeatstone"/>
     
-    <!-- Mithril & Titan Heatstone -->
+    <!-- ===== Mithril & Titan Heatstone ===== -->
     <POI MapID="1575" xpos="-855.0243" ypos="72.94988" zpos="226.1857"  GUID="U17DJ8/4v0SVuox/9g6wFQ==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilHeatstone1.png"/>
     <POI MapID="1575" xpos="-554.4963" ypos="72.12658" zpos="-278.7015" GUID="eAlSn1SBU0GlDRZwBh8qxg==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilHeatstone1.png"/>
     <POI MapID="1575" xpos="-884.5914" ypos="73.41866" zpos="-135.907"  GUID="Q1g7iYRNn0mK69Xz7LoPeg==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilHeatstone1.png"/>
@@ -384,5 +386,6 @@
     <POI MapID="1575" xpos="-629.1738" ypos="81.76141" zpos="220.1574"  GUID="VhjRwOK3dUaTtjP04QIJXQ==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilHeatstone1.png"/>
     <POI MapID="1575" xpos="-1014.348" ypos="74.23009" zpos="195.4652"  GUID="TatMTt9U50yu/5mwai+rUw==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilHeatstone1.png"/>
     <POI MapID="1575" xpos="-745.0401" ypos="77.70349" zpos="468.4861"  GUID="Dix7msBvDUKVlTkYuWi0OQ==" type="HMP.openWorld.mining.combo" iconFile="Assets/OpenWorld/Mining/MithrilHeatstone1.png"/> <!-- needs modification -->
+    
   </POIs>
 </OverlayData>
