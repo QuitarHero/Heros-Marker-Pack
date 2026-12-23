@@ -1,7 +1,7 @@
 <OverlayData>
-  <MarkerCategory name="HMP"               DisplayName="Hero's Pack">
-    <MarkerCategory name="openWorld"       DisplayName="Open World">
-      <MarkerCategory name="lumber"        DisplayName="Refined Lumber Farms" autoTrigger="1" behavior="1" fadeFar="4000" fadeNear="3750" heightOffset="2.5" iconSize="1" triggerRange="15" miniMapVisibility="0" mapVisibility="0">
+  <MarkerCategory name="HMP" DisplayName="Hero's Pack">
+    <MarkerCategory name="openWorld" DisplayName="Open World">
+      <MarkerCategory name="lumber" DisplayName="Refined Lumber Farms" autoTrigger="0" behavior="1" fadeFar="4000" fadeNear="3750" heightOffset="2.5" iconSize="1" triggerRange="15">
         <MarkerCategory name="green"       DisplayName="Green Wood Logs"    iconFile="Assets/OpenWorld/Logging/Green Wood Log1.png"/>
         <MarkerCategory name="soft"        DisplayName="Soft Wood Logs"     iconFile="Assets/OpenWorld/Logging/Soft Wood Log1.png"/>
         <MarkerCategory name="seasoned"    DisplayName="Seasoned Wood Logs" iconFile="Assets/OpenWorld/Logging/Seasoned Wood Log1.png"/>
@@ -83,7 +83,7 @@
     <!-- ==================== Elder Wood Log ==================== -->
     
     <!-- ==================== Ancient Wood Log ==================== -->
-    <!-- Lowland Shore -->
+    <!-- ===== Lowland Shore ===== -->
     <POI MapID="1550" xpos="-1066.354" ypos="231.7973" zpos="-239.9192" GUID="wMx31dZYUE+T4qUr1k/pcQ==" type="HMP.openWorld.lumber.ancient"/>
     <POI MapID="1550" xpos="-1066.354" ypos="231.7973" zpos="-239.9192" GUID="wMx31dZYUE+T4qUr1k/pcQ==" type="HMP.openWorld.lumber.ancient"/>
     <POI MapID="1550" xpos="-293.8996" ypos="191.371"  zpos="378.1473"  GUID="49qd+2UEMU2DGrhpu6Sg+g==" type="HMP.openWorld.lumber.ancient"/>
@@ -97,7 +97,7 @@
     <POI MapID="1550" xpos="922.5822"  ypos="373.2949" zpos="-316.9479" GUID="GnNUPBFHsEGrlXhXjyGo6w==" type="HMP.openWorld.lumber.ancient"/>
     <POI MapID="1550" xpos="-443.8545" ypos="209.8181" zpos="198.2214"  GUID="QHwzgGSNFkSueicPmbFHIg==" type="HMP.openWorld.lumber.ancient"/>
     <POI MapID="1550" xpos="-741.4283" ypos="376.1096" zpos="-590.0567" GUID="uD89SpHNUEG26zeexhc/pA==" type="HMP.openWorld.lumber.ancient"/>
-    <!-- Janthir Syntri | Ancient Only -->
+    <!-- ===== Janthir Syntri | Ancient Only ===== -->
     <POI MapID="1554" xpos="-675.2426" ypos="15.94641" zpos="-687.9395" GUID="l+ABz+BTIk6FG479k6KrEA==" type="HMP.openWorld.lumber.ancient"/>
     <POI MapID="1554" xpos="-470.5988" ypos="83.92799" zpos="-228.4067" GUID="/8FPlywskkKyIM6bQKOz7Q==" type="HMP.openWorld.lumber.ancient"/>
     <POI MapID="1554" xpos="-373.4888" ypos="38.37874" zpos="-671.9528" GUID="GDQuSBFNxUmSAObERziZBg==" type="HMP.openWorld.lumber.ancient"/>
@@ -110,11 +110,8 @@
     <POI MapID="1554" xpos="-530.6656" ypos="24.77089" zpos="-685.7407" GUID="U0DZc76F+ESOZKhByWa6IA==" type="HMP.openWorld.lumber.ancient"/>
     <POI MapID="1554" xpos="-341.1207" ypos="36.93104" zpos="-421.7832" GUID="eY5mEhzyt0GzX+wWy1R1Dw==" type="HMP.openWorld.lumber.ancient"/>
     <POI MapID="1554" xpos="-349.2583" ypos="58.14367" zpos="537.7917"  GUID="C/oibm2NxEukAPiSbDxj2Q==" type="HMP.openWorld.lumber.ancient"/>
-    <POI MapID="1554" xpos="83.76249"  ypos="49.35938" zpos="-799.9868" GUID="hfCfmeq4Y0WMDthzM5UPFA==" type="HMP.openWorld.lumber.ancient"/>
     <POI MapID="1554" xpos="430.7121"  ypos="22.57794" zpos="269.9347"  GUID="jiIV2ZYovUGHlskzaILmmw==" type="HMP.openWorld.lumber.ancient"/>
-    <POI MapID="1554" xpos="438.8736"  ypos="5.690461" zpos="77.48969"  GUID="1B3AStymnkGAiUwdivPx7Q==" type="HMP.openWorld.lumber.ancient"/>
-    <POI MapID="1554" xpos="227.718"   ypos="7.808776" zpos="-43.12247" GUID="beuyigjRXkSCulLE8ef7KA==" type="HMP.openWorld.lumber.ancient"/>
-    <!-- Janthir Syntri | Ancient or Elder Wood -->
+    <!-- ===== Janthir Syntri | Ancient or Elder Wood ===== -->
     <POI MapID="1554" xpos="231.7691"  ypos="3.934899" zpos="303.3879"  GUID="s3ZGbaQcJ0yieJdcBTdSYg==" type="HMP.openWorld.lumber.ancient" iconFile="Assets/OpenWorld/Logging/AncientElder1.png"/>
     <POI MapID="1554" xpos="216.06"    ypos="3.18781"  zpos="462.8142"  GUID="vwW9he1ZikGWuKzjX/vupQ==" type="HMP.openWorld.lumber.ancient" iconFile="Assets/OpenWorld/Logging/AncientElder1.png"/>
     <POI MapID="1554" xpos="273.5718"  ypos="7.282456" zpos="177.0432"  GUID="KI7530jTu0uHAQJ3YKKq3Q==" type="HMP.openWorld.lumber.ancient" iconFile="Assets/OpenWorld/Logging/AncientElder1.png"/>
@@ -148,12 +145,12 @@
     <POI MapID="1554" xpos="227.718"   ypos="7.808776" zpos="-43.12247" GUID="beuyigjRXkSCulLE8ef7KA==" type="HMP.openWorld.lumber.ancient" iconFile="Assets/OpenWorld/Logging/AncientElder1.png"/>
     <POI MapID="1554" xpos="438.8736"  ypos="5.690461" zpos="77.48969"  GUID="1B3AStymnkGAiUwdivPx7Q==" type="HMP.openWorld.lumber.ancient" iconFile="Assets/OpenWorld/Logging/AncientElder1.png"/>
     <POI MapID="1554" xpos="23.66303"  ypos="36.85238" zpos="-705.2515" GUID="cqrPJUjeykegzXsiDxbFcA==" type="HMP.openWorld.lumber.ancient" iconFile="Assets/OpenWorld/Logging/AncientElder1.png"/>
-    <!-- Mistburned Barrens | Ancient or Elder Wood -->
+    <!-- ===== Mistburned Barrens | Ancient or Elder Wood ===== -->
     <POI MapID="1575" xpos="-439.9141" ypos="93.93786" zpos="-169.8459" GUID="U6iP5fyxoEG/FoBkFsTzTg==" type="HMP.openWorld.lumber.ancient" iconFile="Assets/OpenWorld/Logging/AncientElder1.png"/>
     <POI MapID="1575" xpos="-522.8522" ypos="143.373"  zpos="-193.1163" GUID="N9ja3VkH6EqyrbCMgnVCbg==" type="HMP.openWorld.lumber.ancient"/>
     
     <!-- ==================== Lowland Pine Log ==================== -->
-    <!-- Lowland Pine OR Elder Wood -->
+    <!-- ===== Lowland Pine OR Elder Wood ===== -->
     <POI MapID="1550" xpos="-299.0093" ypos="136.2463" zpos="63.04087"  GUID="Tu+wBVVKbkKLnw5YymI65g==" type="HMP.openWorld.lumber.lowlandPine" iconFile="Assets/OpenWorld/Logging/ElderPine1.png"/>
     <POI MapID="1550" xpos="-257.8705" ypos="141.9957" zpos="192.2183"  GUID="/n47ZBwlOkG2+meHaSS7NQ==" type="HMP.openWorld.lumber.lowlandPine" iconFile="Assets/OpenWorld/Logging/ElderPine1.png"/>
     <POI MapID="1550" xpos="-639.6285" ypos="5.161388" zpos="430.3437"  GUID="dQre7w81Q0GguM1sQ2cyuw==" type="HMP.openWorld.lumber.lowlandPine" iconFile="Assets/OpenWorld/Logging/ElderPine1.png"/>
@@ -243,7 +240,6 @@
     <POI MapID="1550" xpos="-801.4345" ypos="60.40924" zpos="225.595"   GUID="7C0xQaD0eEKuWnmhsZuNpw==" type="HMP.openWorld.lumber.lowlandPine" iconFile="Assets/OpenWorld/Logging/ElderPine1.png"/>
     <POI MapID="1550" xpos="-616.0656" ypos="9.48261"  zpos="-58.1959"  GUID="ECWJK6gwLUKn9nwaGjdpqA==" type="HMP.openWorld.lumber.lowlandPine" iconFile="Assets/OpenWorld/Logging/ElderPine1.png"/>
     <POI MapID="1550" xpos="227.7664"  ypos="313.7127" zpos="-58.4115"  GUID="v7+nEH1n3UmhmFFzOLurCg==" type="HMP.openWorld.lumber.lowlandPine" iconFile="Assets/OpenWorld/Logging/ElderPine1.png"/>
-    <POI MapID="1550" xpos="886.6237"  ypos="365.674"  zpos="-361.1858" GUID="QhTBFjVZh0aNQdOfP5CLuQ==" type="HMP.openWorld.lumber.lowlandPine" iconFile="Assets/OpenWorld/Logging/ElderPine1.png"/>
     
   </POIs>
 </OverlayData>
