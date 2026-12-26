@@ -57,7 +57,7 @@
   
 <!-- ======================================== CHAOS ISLES ============================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="F_CI_c1" DisplayName="Chaos Anomaly Golem Pulls" alpha="0.8" defaultToggle="0" fadeFar="2250" fadeNear="2000" heightOffset="-0.05" iconSize="0.5" MapID="1164" tip-description="These are for Mesmer's Focus 4 pull and are within ~30 inches of the furthest KIT spawn.">
+    <MarkerCategory name="F_CI_c1" DisplayName="Chaos Anomaly Golem Pulls" alpha="0.8" color="#d2f0eb" defaultToggle="0" fadeFar="2250" fadeNear="2000" heightOffset="-0.05" iconSize="0.5" MapID="1164" tip-description="These are for Mesmer's Focus 4 pull and are within ~30 inches of the furthest KIT spawn.">
       <MarkerCategory name="sc1" DisplayName="75%" rotate="180,0,260"  xpos="10.35306" ypos="585.2183" zpos="-147.8973"/>
       <MarkerCategory name="sc2" DisplayName="50%" rotate="175,-5,318" xpos="8.66141"  ypos="584.6513" zpos="-143.1583"/>
     </MarkerCategory>
@@ -68,11 +68,13 @@
   <POIs>
     <!-- ========== Chaos Anomaly Golem Pulls ========== -->
     <!-- 75% -->
-    <POI GUID="8cUEkjpQtU+jHmgTJBo91A==" type="HMP.F_CI_c1.sc1" iconFile="Assets/General/dot75.png"/>
-    <POI GUID="Vs9ANf1G4EW19sB8CDcsDg==" type="HMP.F_CI_c1.sc1" iconFile="Assets/General/dot-border.png"/>
+    <POI GUID="8cUEkjpQtU+jHmgTJBo91A==" type="HMP.F_CI_c1.sc1" alpha="0.6" iconFile="Assets/General/dot.png"/>
+    <POI GUID="Vs9ANf1G4EW19sB8CDcsDg==" type="HMP.F_CI_c1.sc1" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
+    <POI GUID="h3Lcu198ThGsBRITVQ8CGQ==" type="HMP.F_CI_c1.sc1" alpha="0.9" iconFile="Assets/Numbers/75.png" iconSize="0.35"/>
     <!-- 50% -->
-    <POI GUID="/UZJ2s9LaEaV/OJPyWF/iQ==" type="HMP.F_CI_c1.sc2" iconFile="Assets/General/dot50.png"/>
-    <POI GUID="O3wEUNxTL0Sl6iyIT3XYNQ==" type="HMP.F_CI_c1.sc2" iconFile="Assets/General/dot-border.png"/>
+    <POI GUID="/UZJ2s9LaEaV/OJPyWF/iQ==" type="HMP.F_CI_c1.sc2" alpha="0.6" iconFile="Assets/General/dot.png"/>
+    <POI GUID="O3wEUNxTL0Sl6iyIT3XYNQ==" type="HMP.F_CI_c1.sc2" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
+    <POI GUID="lSWTVVvHSj2lU1E23miJNg==" type="HMP.F_CI_c1.sc2" alpha="0.9" iconFile="Assets/Numbers/50.png" iconSize="0.35"/>
     
     <!-- ========== Slaying ========== -->
     <POI xpos="-260.734" ypos="559.701" zpos="-62.491" GUID="difaIyNo7EWNyjSGO/h7Vw==" type="HMP.F_CI_sy" iconFile="Assets/Fracs/Slaying/CI1.png"/>
@@ -177,7 +179,7 @@
         <MarkerCategory name="asc2" DisplayName="Traps"/>
       </MarkerCategory>
       
-      <MarkerCategory name="sc2" DisplayName="Initial Updraft Positions" fadeFar="1800" fadeNear="1650" heightOffset="-0.1" iconFile="Assets/General/dot.png" iconSize="0.5" rotate-x="180" tip-description="At the start of the Whispering Shadow fight, the person with the highest toughness within the Shadow's FoV can aim her PoV at the Mistlock to roughly, statically set the 1st updraft positions.">
+      <MarkerCategory name="sc2" DisplayName="Initial Updraft Positions" color="#ebdaac" fadeFar="1800" fadeNear="1650" heightOffset="-0.1" iconFile="Assets/General/dot.png" iconSize="0.5" rotate-x="180" tip-description="At the start of the Whispering Shadow fight, the person with the highest toughness within the Shadow's FoV can aim her PoV at the Mistlock to roughly, statically set the 1st updraft positions.">
         <MarkerCategory name="n" DisplayName="North" defaultToggle="0"/>
         <MarkerCategory name="w" DisplayName="West"  defaultToggle="0"/>
         <MarkerCategory name="s" DisplayName="South" defaultToggle="0"/>
@@ -192,21 +194,21 @@
     <!-- ========== Whispering Shadow Boundary ========== -->
     <Trail trailData="Assets/Boundary/FracKF1-Bound.trl" type="HMP.F_KF_c1"/>
     <!-- ========== Max Melee ========== -->
-    <Trail trailData="Assets/Fracs/M1584_MaxMelee.trl" type="HMP.F_KF_c2.sc1"/>
+    <Trail trailData="Assets/Fracs/M1584_MaxMelee.trl" type="HMP.F_KF_c2"/>
     
     <!-- ========== Optimizations ========== -->
     <!-- Max Ranges (Mines / Traps) -->
     <Trail trailData="Assets/Fracs/Optimizations/M1584_Mines1.trl" type="HMP.F_KF_opti.sc1.asc1"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1584_Traps1.trl" type="HMP.F_KF_opti.sc1.asc2"/>
     <!-- Initial Updraft Positions -->
-    <POI xpos="78.69628" ypos="87.55494" zpos="-185.0508" GUID="rqGcJIUqKUmOslBlHYKS6A==" type="HMP.F_KF_opti.sc2.n"/>
-    <POI xpos="78.69628" ypos="87.55494" zpos="-185.0508" GUID="5c7OpnR8SUeNL9XZtOyaQg==" type="HMP.F_KF_opti.sc2.n" iconFile="Assets/General/dot-border.png"/>
-    <POI xpos="67.50311" ypos="87.71483" zpos="-200.6143" GUID="11KpiikhvUGY0T7CekAaQA==" type="HMP.F_KF_opti.sc2.w"/>
-    <POI xpos="67.50311" ypos="87.71483" zpos="-200.6143" GUID="BZJp88In2EqHS/tUDJ+c/g==" type="HMP.F_KF_opti.sc2.w" iconFile="Assets/General/dot-border.png"/>
-    <POI xpos="83.94003" ypos="87.67616" zpos="-211.8821" GUID="e+DeIvLyaUKXMquoEsNEUQ==" type="HMP.F_KF_opti.sc2.s"/>
-    <POI xpos="83.94003" ypos="87.67616" zpos="-211.8821" GUID="zvB5o1W8kUC/gS25yy8YHA==" type="HMP.F_KF_opti.sc2.s" iconFile="Assets/General/dot-border.png"/>
-    <POI xpos="94.8036"  ypos="87.342"   zpos="-195.9801" GUID="z6XAxQlkLUa1ddefIuvtLQ==" type="HMP.F_KF_opti.sc2.e"/>
-    <POI xpos="94.8036"  ypos="87.342"   zpos="-195.9801" GUID="ytK5j9K0cE6Gj7cGZnaPEA==" type="HMP.F_KF_opti.sc2.e" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="78.69628" ypos="87.55494" zpos="-185.0508" GUID="rqGcJIUqKUmOslBlHYKS6A==" type="HMP.F_KF_opti.sc2.n" alpha="0.6"/>
+    <POI xpos="78.69628" ypos="87.55494" zpos="-185.0508" GUID="5c7OpnR8SUeNL9XZtOyaQg==" type="HMP.F_KF_opti.sc2.n" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="67.50311" ypos="87.71483" zpos="-200.6143" GUID="11KpiikhvUGY0T7CekAaQA==" type="HMP.F_KF_opti.sc2.w" alpha="0.6"/>
+    <POI xpos="67.50311" ypos="87.71483" zpos="-200.6143" GUID="BZJp88In2EqHS/tUDJ+c/g==" type="HMP.F_KF_opti.sc2.w" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="83.94003" ypos="87.67616" zpos="-211.8821" GUID="e+DeIvLyaUKXMquoEsNEUQ==" type="HMP.F_KF_opti.sc2.s" alpha="0.6"/>
+    <POI xpos="83.94003" ypos="87.67616" zpos="-211.8821" GUID="zvB5o1W8kUC/gS25yy8YHA==" type="HMP.F_KF_opti.sc2.s" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="94.8036"  ypos="87.342"   zpos="-195.9801" GUID="z6XAxQlkLUa1ddefIuvtLQ==" type="HMP.F_KF_opti.sc2.e" alpha="0.6"/>
+    <POI xpos="94.8036"  ypos="87.342"   zpos="-195.9801" GUID="ytK5j9K0cE6Gj7cGZnaPEA==" type="HMP.F_KF_opti.sc2.e" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
     
     <!-- ========== Slaying ========== -->
     <POI xpos="-47.3506" ypos="20.9057" zpos="-167.371" GUID="6MLMZKhNskCkLKf44rEUEw==" type="HMP.F_KF_sy" iconFile="Assets/Fracs/Slaying/KF1.png"/>
@@ -301,7 +303,7 @@
   
 <!-- ======================================== MOLTEN FURNACE =============================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="F_MF_c2" DisplayName="Dredge Spawns" alpha="0.9" color="944131" fadeFar="1500" fadeNear="1000" iconFile="Assets/General/dot.png" iconSize="0.35" rotate="180,0,0"/>
+    <MarkerCategory name="F_MF_c2" DisplayName="Dredge Spawns" alpha="0.9" color="#b4523f" fadeFar="1500" fadeNear="1000" iconFile="Assets/General/dot.png" iconSize="0.35" rotate="180,0,0"/>
     
     <MarkerCategory name="F_MF_sy" DisplayName="Slaying" cull="CounterClockwise">
       <MarkerCategory name="s1" DisplayName="Start"           fadeFar="1250" fadeNear="1000" iconSize="1.75" rotate="110,0,20"  tip-description="• Scarlet's Armies&#xA;• Force&#xA;• Impact"/>
@@ -311,10 +313,14 @@
   
   <POIs>
     <!-- ========== Dredge Spawns ========== -->
-    <POI MapID="955" xpos="-243.567" ypos="224.896" zpos="23.984" GUID="YERHetKzQ0i7jw8rUB5YlQ==" type="HMP.F_MF_c2"/>
-    <POI MapID="955" xpos="-221.376" ypos="224.999" zpos="25.228" GUID="lujW5bDzSk6tFk8wZLJ2eg==" type="HMP.F_MF_c2"/>
-    <POI MapID="955" xpos="-219.214" ypos="224.999" zpos="14.470" GUID="zAG5FaZwYkGG7K942gxquw==" type="HMP.F_MF_c2"/>
-    <POI MapID="955" xpos="-217.489" ypos="224.999" zpos="35.622" GUID="RbNyp3P65km1XIhTfqdP3Q==" type="HMP.F_MF_c2"/>
+    <POI MapID="955" xpos="-243.567" ypos="224.896" zpos="23.984" GUID="YERHetKzQ0i7jw8rUB5YlQ==" type="HMP.F_MF_c2" alpha="0.6"/>
+    <POI MapID="955" xpos="-221.376" ypos="224.999" zpos="25.228" GUID="lujW5bDzSk6tFk8wZLJ2eg==" type="HMP.F_MF_c2" alpha="0.6"/>
+    <POI MapID="955" xpos="-219.214" ypos="224.999" zpos="14.470" GUID="zAG5FaZwYkGG7K942gxquw==" type="HMP.F_MF_c2" alpha="0.6"/>
+    <POI MapID="955" xpos="-217.489" ypos="224.999" zpos="35.622" GUID="RbNyp3P65km1XIhTfqdP3Q==" type="HMP.F_MF_c2" alpha="0.6"/>
+    <POI MapID="955" xpos="-243.567" ypos="224.896" zpos="23.984" GUID="gLlOOxTTRZenRXpPzJzBNA==" type="HMP.F_MF_c2" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="955" xpos="-221.376" ypos="224.999" zpos="25.228" GUID="g0HfRopmSG2gPxqrO9Rccw==" type="HMP.F_MF_c2" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="955" xpos="-219.214" ypos="224.999" zpos="14.470" GUID="3xPvYuwpSCKQPWsa0757OA==" type="HMP.F_MF_c2" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
+    <POI MapID="955" xpos="-217.489" ypos="224.999" zpos="35.622" GUID="fYO7f48ZTLeaWhwnLcsHQQ==" type="HMP.F_MF_c2" alpha="0.9" iconFile="Assets/General/dot-border.png"/>
     
     <!-- ========== Slaying ========== -->
     <POI MapID="955" xpos="221.202"  ypos="255.475" zpos="115.924" GUID="gZJUCnF81kmjpmcNIwAo4w==" type="HMP.F_MF_sy.s1" iconFile="Assets/Fracs/Slaying/MF1.png"/>
@@ -326,15 +332,29 @@
   
 <!-- ======================================== NIGHTMARE ==================================================================================================================================================================== -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="F_NM_c1" DisplayName="Knight Spawns"   alpha="0.75" color="faedd9" cull="CounterClockwise" fadeFar="3500" fadeNear="3000"                                  iconSize="0.75" MapID="1177" rotate-x="180"/>
-    <MarkerCategory name="F_NM_c2" DisplayName="Siax Directions"              color="9aad79" cull="CounterClockwise" fadeFar="2250" fadeNear="2000"                                  iconSize="1"    MapID="1177" rotate-x="90"     mapVisibility="1" minimapVisibility="1"/>
+    <MarkerCategory name="F_NM_c1" DisplayName="Knight Spawns"   alpha="0.75" color="faedd9" cull="CounterClockwise" fadeFar="3500" fadeNear="3000"                                  iconSize="1"    MapID="1177" rotate-x="180"/>
+    <MarkerCategory name="F_NM_c2" DisplayName="Siax Directions" color="9aad79" MapID="1177">
+      <MarkerCategory name="sc1" DisplayName="In-Game Only"         cull="CounterClockwise" fadeFar="2250" fadeNear="2000" iconSize="1.25" rotate-x="90"/>
+      <MarkerCategory name="sc2" DisplayName="Minimap and Map Only" cull="CounterClockwise"                                                              inGameVisibility="0" mapVisibility="1" minimapVisibility="1" mapDisplaySize="28"/>
+    </MarkerCategory>
     <MarkerCategory name="F_NM_c3" DisplayName="Ensolyss' Orbs"  alpha="0.6"                 cull="CounterClockwise" fadeFar="2500" fadeNear="2000" iconFile="Assets/Fracs/ball.png" iconSize="0.5"  MapID="1177" rotate="180,0,0"/>
-    <MarkerCategory name="F_NM_c4" DisplayName="North"                        color="669468" cull="CounterClockwise" fadeFar="2500" fadeNear="2000" iconFile="Assets/General/n.png"  iconSize="1"    MapID="1177" rotate="90,0,180" mapVisibility="1" minimapVisibility="1"/>
+    <MarkerCategory name="F_NM_c4" DisplayName="North"                        color="669468" cull="CounterClockwise" fadeFar="2500" fadeNear="2000" iconFile="Assets/General/n-new.png"  iconSize="1.25"    MapID="1177" rotate="90,0,180" mapVisibility="1" minimapVisibility="1" mapDisplaySize="28"/>
     
     <MarkerCategory name="F_NM_opti" DisplayName="Optimizations" defaultToggle="0" MapID="1177">
     
       <MarkerCategory name="sc1" DisplayName="Max Ranges" alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="The Orb-specific ranges disappear on combat start.">
         <MarkerCategory name="b2" DisplayName="Siax">
+          <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="350" fadeNear="300">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
+          <MarkerCategory name="asc2" DisplayName="Traps" fadeFar="290" fadeNear="240">
+            <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+          </MarkerCategory>
+        </MarkerCategory>
+        
+        <MarkerCategory name="b3" DisplayName="Ensolyss">
           <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="350" fadeNear="300">
             <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
             <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
@@ -352,7 +372,7 @@
         <MarkerCategory name="asc3" DisplayName="Autoattack Range" fadeFar="400"  fadeNear="375" tip-description="This is the area that if you were to autoattack within, would put you in combat."/>
       </MarkerCategory>
       
-      <MarkerCategory name="sc3" DisplayName="MAMA's Assault Knight Hitboxes" alpha="1" fadeFar="2500" fadeNear="2250" iconFile="Assets/Shapes/Orb1.png" rotate="180,0,0">
+      <MarkerCategory name="sc3" DisplayName="MAMA's Assault Knight Hitboxes" alpha="1" fadeFar="2500" fadeNear="2250" heightOffset="-0.05" iconFile="Assets/Shapes/Orb1.png" rotate="180,0,0">
         <MarkerCategory name="asc1" DisplayName="(75%) Red Static Assault Knight"/>
         <MarkerCategory name="asc2" DisplayName="(50%) Green Synergetic Assault Knight"/>
         <MarkerCategory name="asc3" DisplayName="(25%) Blue Dynamic Assault Knight"/>
@@ -384,14 +404,20 @@
   
   <POIs>
     <!-- ========== Knights ========== -->
-    <POI xpos="115.401" ypos="12.456" zpos="153.006" GUID="D3TdNEjLFECd1ntKnkDcaA==" type="HMP.F_NM_c1" iconFile="Assets/General/1.png" rotate-z="90"/>
-    <POI xpos="92.618"  ypos="12.069" zpos="168.462" GUID="ZeSgHnJTfECytz2/yyLeXw==" type="HMP.F_NM_c1" iconFile="Assets/General/2.png" rotate-z="205"/>
-    <POI xpos="90.366"  ypos="11.947" zpos="139.640" GUID="Z+mzkaYKOECG+yc90OclmA==" type="HMP.F_NM_c1" iconFile="Assets/General/3.png" rotate-z="-35"/>
+    <POI xpos="115.401" ypos="12.456" zpos="153.006" GUID="D3TdNEjLFECd1ntKnkDcaA==" type="HMP.F_NM_c1" iconFile="Assets/Numbers/1.png" rotate-z="90"/>
+    <POI xpos="92.618"  ypos="12.069" zpos="168.462" GUID="ZeSgHnJTfECytz2/yyLeXw==" type="HMP.F_NM_c1" iconFile="Assets/Numbers/2.png" rotate-z="205"/>
+    <POI xpos="90.366"  ypos="11.947" zpos="139.640" GUID="Z+mzkaYKOECG+yc90OclmA==" type="HMP.F_NM_c1" iconFile="Assets/Numbers/3.png" rotate-z="-35"/>
     <!-- ========== Siax Directions ========== -->
-    <POI xpos="39.624" ypos="44.601" zpos="-46.315"  GUID="BanG0e6C0EepzwjZ8642gg==" type="HMP.F_NM_c2" iconFile="Assets/General/n.png" rotate-z="180" tip-name="North"/>
-    <POI xpos="43.504" ypos="44.928" zpos="-104.055" GUID="/4jQnjR4qU+d3yZktZDSiw==" type="HMP.F_NM_c2" iconFile="Assets/General/s.png"                tip-name="South"/>
-    <POI xpos="69.627" ypos="45.521" zpos="-78.580"  GUID="qZ6fDKqyB0OuHst7FRxcLQ==" type="HMP.F_NM_c2" iconFile="Assets/General/e.png" rotate-z="90"  tip-name="East"/>
-    <POI xpos="16.671" ypos="46.068" zpos="-73.919"  GUID="5kWIV2NVv025b11lLjBPYw==" type="HMP.F_NM_c2" iconFile="Assets/General/w.png" rotate-z="-90" tip-name="West"/>
+    <!-- In-Game Only -->
+    <POI xpos="39.624" ypos="44.201" zpos="-46.315"  GUID="BanG0e6C0EepzwjZ8642gg==" type="HMP.F_NM_c2.sc1" iconFile="Assets/General/n-new.png" rotate-z="180"/>
+    <POI xpos="43.504" ypos="44.528" zpos="-104.055" GUID="/4jQnjR4qU+d3yZktZDSiw==" type="HMP.F_NM_c2.sc1" iconFile="Assets/General/s-new.png"/>
+    <POI xpos="69.627" ypos="45.121" zpos="-78.580"  GUID="qZ6fDKqyB0OuHst7FRxcLQ==" type="HMP.F_NM_c2.sc1" iconFile="Assets/General/e-new.png" rotate-z="90"/>
+    <POI xpos="16.671" ypos="45.668" zpos="-73.919"  GUID="5kWIV2NVv025b11lLjBPYw==" type="HMP.F_NM_c2.sc1" iconFile="Assets/General/w-new.png" rotate-z="-90"/>
+    <!-- Minimap & Map Only -->
+    <POI xpos="39.624" ypos="44.201" zpos="-46.315"  GUID="QHzfmZa4QV6X59dDZyvsfg==" type="HMP.F_NM_c2.sc2" iconFile="Assets/General/n-new.png" tip-name="North"/>
+    <POI xpos="43.504" ypos="44.528" zpos="-104.055" GUID="arFkcnrqQRKpvWIxromsyA==" type="HMP.F_NM_c2.sc2" iconFile="Assets/General/s-new.png" tip-name="South"/>
+    <POI xpos="69.627" ypos="45.121" zpos="-78.580"  GUID="T5Ps1U94SOSLSolwpWkO1g==" type="HMP.F_NM_c2.sc2" iconFile="Assets/General/e-new.png" tip-name="East"/>
+    <POI xpos="16.671" ypos="45.668" zpos="-73.919"  GUID="BuGl66qQT8uSgJm6hDFqqw==" type="HMP.F_NM_c2.sc2" iconFile="Assets/General/w-new.png" tip-name="West"/>
     <!-- ========== Orbs ========== -->
     <POI xpos="32.704" ypos="43.036" zpos="25.660" GUID="DijNR9RjrU2qeI58A1CaHQ==" type="HMP.F_NM_c3"/>
     <POI xpos="28.262" ypos="43.037" zpos="40.208" GUID="fs8EMCk4Z0O5+SpXk384Ww==" type="HMP.F_NM_c3"/>
@@ -399,15 +425,20 @@
     <POI xpos="53.673" ypos="43.036" zpos="40.200" GUID="hWKe8oFIf0WLkb3oEmos0A==" type="HMP.F_NM_c3"/>
     <POI xpos="48.134" ypos="43.036" zpos="26.115" GUID="Pqw5Mz74F0Gy9EVFTQZX/Q==" type="HMP.F_NM_c3"/>
     <!-- ========== North ========== -->
-    <POI xpos="41.746" ypos="44.797" zpos="64.036" GUID="P0VtrunYg0O7c+g/POoDVw==" type="HMP.F_NM_c4"/>
+    <POI xpos="41.746" ypos="44.197" zpos="64.036" GUID="P0VtrunYg0O7c+g/POoDVw==" type="HMP.F_NM_c4"/>
     
     <!-- ==================== OPTIMIZATIONS ==================== -->
     <!-- ========== Max Ranges (Traps / Mines) ========== -->
-    <!-- ===== Siax ===== -->
+    <!-- Siax -->
     <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Mines1.trl" type="HMP.F_NM_opti.sc1.b2.asc1.yasc1"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Mines2.trl" type="HMP.F_NM_opti.sc1.b2.asc1.yasc2"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Traps1.trl" type="HMP.F_NM_opti.sc1.b2.asc2.yasc1"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1177_B2_Traps2.trl" type="HMP.F_NM_opti.sc1.b2.asc2.yasc2"/>
+    <!-- Ensolyss -->
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B3_Mines1.trl" type="HMP.F_NM_opti.sc1.b3.asc1.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B3_Mines2.trl" type="HMP.F_NM_opti.sc1.b3.asc1.yasc2"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B3_Traps1.trl" type="HMP.F_NM_opti.sc1.b3.asc2.yasc1"/>
+    <Trail trailData="Assets/Fracs/Optimizations/M1177_B3_Traps2.trl" type="HMP.F_NM_opti.sc1.b3.asc2.yasc2"/>
     <!-- ========== MAMA Invisible Gadget ========== -->
     <Trail trailData="Assets/Fracs/Optimizations/M1177_B1_Hitbox.trl"    type="HMP.F_NM_opti.sc2.asc1"/>
     <Trail trailData="Assets/Fracs/Optimizations/M1177_B1_Traps1.trl"    type="HMP.F_NM_opti.sc2.asc2"/>
@@ -446,8 +477,11 @@
       <MarkerCategory name="sc1" DisplayName="Arrows"                                                            iconFile="Assets/General/Arrow-2.png" iconSize="0.35" tip-description="Be Careful!"/>
       <MarkerCategory name="sc2" DisplayName="Rift Borders" alpha="1" animSpeed="0" fadeFar="850" fadeNear="750" texture="Assets/Boundary/RedLine.png"                 tip-description="Do a quick turn-around after entering to get immediately thrown to the next island."/>
     </MarkerCategory>
-    <MarkerCategory name="F_ShO_c1" DisplayName="Viirastra Skip"                                                                        iconSize="0.5" MapID="1205"/>
-    <MarkerCategory name="F_ShO_c2" DisplayName="Arkk Directions" color="c4ac54" cull="CounterClockwise" fadeFar="3000" fadeNear="2750"                MapID="1205" rotate-x="90" mapVisibility="1" minimapVisibility="1"/>
+    <MarkerCategory name="F_ShO_c1" DisplayName="Viirastra Skip"                                                                        iconSize="0.5"  MapID="1205"/>
+    <MarkerCategory name="F_ShO_c2" DisplayName="Arkk Directions" color="#ebd37f" MapID="1205" rotate-x="90">
+      <MarkerCategory name="sc1" DisplayName="In-Game Only"         cull="CounterClockwise" fadeFar="3000" fadeNear="2750" iconSize="1.25"/>
+      <MarkerCategory name="sc2" DisplayName="Minimap and Map Only"                                                                        inGameVisibility="0" mapVisibility="1" minimapVisibility="1" mapDisplaySize="30"/>
+    </MarkerCategory>
     
     <MarkerCategory name="F_ShO_opti" DisplayName="Optimizations" defaultToggle="0" MapID="1205">
       
@@ -520,7 +554,7 @@
           </MarkerCategory>
           <MarkerCategory name="asc2" DisplayName="Traps" fadeFar="290" fadeNear="240">
             <MarkerCategory name="yasc1" DisplayName="Auto-Trigger Range"/>
-            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade"/>
+            <MarkerCategory name="yasc2" DisplayName="Orb Range"          script-filter="combatFade" tip-description="May slightly auto-trigger traps outside of range. If that additional range is needed, mail @ QuitarHero.1645 and sell me on doing 6-8hrs of work to account for it."/>
           </MarkerCategory>
         </MarkerCategory>
       </MarkerCategory>
@@ -532,9 +566,9 @@
         <MarkerCategory name="asc4" DisplayName="South East"/>
       </MarkerCategory>
       
-      <MarkerCategory name="sc3" DisplayName="Flux Anomalies" cull="CounterClockwise" fadeFar="2200" fadeNear="2060" heightOffset="-0.05" rotate-x="180">
-        <MarkerCategory name="asc1" DisplayName="Spawn Position"                   iconFile="Assets/General/dot.png" iconSize="0.75"/>
-        <MarkerCategory name="asc2" DisplayName="Hitbox"         color="#ffffff" iconFile="Assets/Shapes/Orb1.png" iconSize="2.53999862840074"/>
+      <MarkerCategory name="sc3" DisplayName="Flux Anomalies" cull="CounterClockwise" fadeFar="2200" fadeNear="2060" heightOffset="-0.05" rotate-x="180" script-filter="HeightFade2(3)">
+        <MarkerCategory name="asc1" DisplayName="Spawn Position" color="#ebd59e" iconFile="Assets/General/dot.png" iconSize="0.65"/>
+        <MarkerCategory name="asc2" DisplayName="Hitbox"         color="ffffff"  iconFile="Assets/Shapes/Orb1.png" iconSize="2.53999862840074"/>
       </MarkerCategory>
     </MarkerCategory>
     
@@ -568,10 +602,14 @@
     <POI xpos="331.750" ypos="111.834" zpos="90.772" GUID="qtKVAC3yhU2uaEFf4bWp+g==" type="HMP.F_ShO_c1"                         fadeFar="1000" fadeNear="750"  iconFile="Assets/Fracs/Jump-1.png"  rotate="90,0,-65"/>
     <POI xpos="291.389" ypos="119.614" zpos="72.273" GUID="pyoT/vbxZkSvCIcsA8Bpyw==" type="HMP.F_ShO_c1" cull="CounterClockwise" fadeFar="3000" fadeNear="2250" iconFile="Assets/Fracs/Jump-1y.png" rotate="90,0,-65"/>
     <!-- ========== Arkk Directions ========== -->
-    <POI xpos="-455.315" ypos="72.456" zpos="-395.400" GUID="Ze7TDtDe4kyefOJdnSMpZQ==" type="HMP.F_ShO_c2" iconFile="Assets/General/n.png" rotate-z="180" tip-name="North"/>
-    <POI xpos="-421.715" ypos="72.477" zpos="-429.567" GUID="KyDTNWNN9kGRYKUbq9HUjw==" type="HMP.F_ShO_c2" iconFile="Assets/General/e.png" rotate-z="90"  tip-name="East"/>
-    <POI xpos="-455.382" ypos="72.477" zpos="-463.386" GUID="XFRHjzwReEK2vd2B3wF75A==" type="HMP.F_ShO_c2" iconFile="Assets/General/s.png"                tip-name="South"/>
-    <POI xpos="-489.319" ypos="72.477" zpos="-429.455" GUID="rs/YBaonHEGS4Ce9VgFv5A==" type="HMP.F_ShO_c2" iconFile="Assets/General/w.png" rotate-z="270" tip-name="West"/>
+    <POI xpos="-455.315" ypos="72.456" zpos="-395.400" GUID="Ze7TDtDe4kyefOJdnSMpZQ==" type="HMP.F_ShO_c2.sc1" iconFile="Assets/General/n-new.png" rotate-z="180"/>
+    <POI xpos="-421.715" ypos="72.477" zpos="-429.567" GUID="KyDTNWNN9kGRYKUbq9HUjw==" type="HMP.F_ShO_c2.sc1" iconFile="Assets/General/e-new.png" rotate-z="90"/>
+    <POI xpos="-455.382" ypos="72.477" zpos="-463.386" GUID="XFRHjzwReEK2vd2B3wF75A==" type="HMP.F_ShO_c2.sc1" iconFile="Assets/General/s-new.png"/>
+    <POI xpos="-489.319" ypos="72.477" zpos="-429.455" GUID="rs/YBaonHEGS4Ce9VgFv5A==" type="HMP.F_ShO_c2.sc1" iconFile="Assets/General/w-new.png" rotate-z="270"/>
+    <POI xpos="-455.315" ypos="72.456" zpos="-395.400" GUID="L2IjfXfQSf6AqRZV2SAZ4Q==" type="HMP.F_ShO_c2.sc2" iconFile="Assets/General/n-new.png" tip-name="North"/>
+    <POI xpos="-421.715" ypos="72.477" zpos="-429.567" GUID="Bvphmd1HTSGT5CQX6C6_rg==" type="HMP.F_ShO_c2.sc2" iconFile="Assets/General/e-new.png" tip-name="East"/>
+    <POI xpos="-455.382" ypos="72.477" zpos="-463.386" GUID="zIlPafkVR4KQ_Iip_pzzWA==" type="HMP.F_ShO_c2.sc2" iconFile="Assets/General/s-new.png" tip-name="South"/>
+    <POI xpos="-489.319" ypos="72.477" zpos="-429.455" GUID="7BPygKsJQGeihQvgK00Xvw==" type="HMP.F_ShO_c2.sc2" iconFile="Assets/General/w-new.png" tip-name="West"/>
     
     <!-- ========== Optimizations ========== -->
     <!-- ===== Max Ranges (Mines / Traps) ===== -->
@@ -653,7 +691,7 @@
       </MarkerCategory>
       
       <MarkerCategory name="sc3" DisplayName="Aspect Positions" cull="CounterClockwise" fadeFar="2000" fadeNear="1850" heightOffset="-0.05" rotate-x="180">
-        <MarkerCategory name="asc1" DisplayName="Spawn Position"                iconSize="0.35"/>
+        <MarkerCategory name="asc1" DisplayName="Spawn Position" color="ebd37f" iconSize="0.35"/>
         <MarkerCategory name="asc2" DisplayName="Hitbox"         color="b03333" iconSize="1.9049989713" iconFile="Assets/Shapes/Orb5.png"/>
       </MarkerCategory>
     </MarkerCategory>
@@ -670,25 +708,25 @@
     <Trail trailData="Assets/Fracs/Optimizations/M1500_Traps1.trl" type="HMP.F_SS_opti.sc2.asc2"/>
     <!-- ===== Aspect Positions ===== -->
     <!-- North -->
-    <POI xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="DwSfRSigjkKe6zEt7xzmZg==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot.png"/>
-    <POI xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="IZXyOYxz6Uab/xQeXsGxvA==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="DwSfRSigjkKe6zEt7xzmZg==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.6"                                iconFile="Assets/General/dot.png"/>
+    <POI xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="IZXyOYxz6Uab/xQeXsGxvA==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.9"                                iconFile="Assets/General/dot-border.png"/>
     <POI xpos="-74.016"  ypos="103.22"  zpos="135.611" GUID="xSGKAWvAnUKOegMLngXSOg==" type="HMP.F_SS_opti.sc3.asc2"/>
     <!-- South-East -->
-    <POI xpos="-29.489"  ypos="105.655" zpos="15.265"  GUID="cyXfAUM08k6P4wG7w+G3iA==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot.png"/>
-    <POI xpos="-29.489"  ypos="105.655" zpos="15.265"  GUID="HevRU94GGky3BtGrEG700Q==" type="HMP.F_SS_opti.sc3.asc1"                                iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-29.489"  ypos="105.655" zpos="15.265"  GUID="HevRU94GGky3BtGrEG700Q==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.6"                                iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-29.489"  ypos="105.655" zpos="15.265"  GUID="cyXfAUM08k6P4wG7w+G3iA==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.9"                                iconFile="Assets/General/dot.png"/>
     <POI xpos="-29.489"  ypos="105.655" zpos="15.265"  GUID="FDYK5KWEiEeTCW+X/qjOig==" type="HMP.F_SS_opti.sc3.asc2"/>
     <!-- South-West -->
-    <POI xpos="-107.95"  ypos="104.281" zpos="0.179"   GUID="V5Ws+SmQBESqWRtzKDWghA==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
-    <POI xpos="-107.95"  ypos="104.281" zpos="0.179"   GUID="QAD+iUQTdUO58O4yx2KzkQ==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
-    <POI xpos="-107.95"  ypos="104.281" zpos="0.179"   GUID="Uzz67S0wVEumkeVNn4YwsQ==" type="HMP.F_SS_opti.sc3.asc2" fadeFar="2250" fadeNear="2100"/>
+    <POI xpos="-107.95"  ypos="104.281" zpos="0.179"   GUID="V5Ws+SmQBESqWRtzKDWghA==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.6" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
+    <POI xpos="-107.95"  ypos="104.281" zpos="0.179"   GUID="QAD+iUQTdUO58O4yx2KzkQ==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.9" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-107.95"  ypos="104.281" zpos="0.179"   GUID="Uzz67S0wVEumkeVNn4YwsQ==" type="HMP.F_SS_opti.sc3.asc2"             fadeFar="2250" fadeNear="2100"/>
     <!-- West -->
-    <POI xpos="-148.59"  ypos="108.397" zpos="61.646"  GUID="NE4wNWJ+t0ey+LztZbImag==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
-    <POI xpos="-148.59"  ypos="108.397" zpos="61.646"  GUID="zvMfpMkvFkG5eb3nUwAxHA==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
-    <POI xpos="-148.59"  ypos="108.397" zpos="61.646"  GUID="L0Q9MLk/YUarjgX5hVkotA==" type="HMP.F_SS_opti.sc3.asc2" fadeFar="2250" fadeNear="2100"/>
+    <POI xpos="-148.59"  ypos="108.397" zpos="61.646"  GUID="NE4wNWJ+t0ey+LztZbImag==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.6" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
+    <POI xpos="-148.59"  ypos="108.397" zpos="61.646"  GUID="zvMfpMkvFkG5eb3nUwAxHA==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.9" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-148.59"  ypos="108.397" zpos="61.646"  GUID="L0Q9MLk/YUarjgX5hVkotA==" type="HMP.F_SS_opti.sc3.asc2"             fadeFar="2250" fadeNear="2100"/>
     <!-- North-West -->
-    <POI xpos="-135.382" ypos="106.259" zpos="112.878" GUID="pTiXHgHaXEiMTXRTcsE2lg==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
-    <POI xpos="-135.382" ypos="106.259" zpos="112.878" GUID="vuM8KjVCXU2P1PowUGEE8w==" type="HMP.F_SS_opti.sc3.asc1" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
-    <POI xpos="-135.382" ypos="106.259" zpos="112.878" GUID="PespW2aLNEyv0+9FTYiNDw==" type="HMP.F_SS_opti.sc3.asc2" fadeFar="2250" fadeNear="2100"/>
+    <POI xpos="-135.382" ypos="106.259" zpos="112.878" GUID="pTiXHgHaXEiMTXRTcsE2lg==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.6" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot.png"/>
+    <POI xpos="-135.382" ypos="106.259" zpos="112.878" GUID="vuM8KjVCXU2P1PowUGEE8w==" type="HMP.F_SS_opti.sc3.asc1" alpha="0.9" fadeFar="2250" fadeNear="2100" iconFile="Assets/General/dot-border.png"/>
+    <POI xpos="-135.382" ypos="106.259" zpos="112.878" GUID="PespW2aLNEyv0+9FTYiNDw==" type="HMP.F_SS_opti.sc3.asc2"             fadeFar="2250" fadeNear="2100"/>
     
     <!-- ========== Slaying ========== -->
     <POI xpos="195.427" ypos="624.193" zpos="168.306" GUID="xgq6FzMP8U+FU58Zhv9T/w==" type="HMP.F_SS_sy" iconFile="Assets/Fracs/Slaying/SS1.png"/>
@@ -730,9 +768,9 @@
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
     <MarkerCategory name="F_SoO_c1" DisplayName="Path Skip" cull="CounterClockwise" MapID="958"/>
     <MarkerCategory name="F_SoO_c2" DisplayName="Jade Colossus Spawns" behavior="1" cull="CounterClockwise" fadeFar="4000" fadeNear="3500" MapID="958" tip-description="Press 'F' on a marker to hide it&#xA;for the rest of the fractal." triggerRange="5">
-      <MarkerCategory name="sc1" DisplayName="Dots"                       iconFile="Assets/General/dot.png"     iconSize="0.3"  rotate-x="180"/>
-      <MarkerCategory name="sc2" DisplayName="Numbers" heightOffset="2.1"                                       iconSize="0.5"/>
-      <MarkerCategory name="sc3" DisplayName="Arrows"                     iconFile="Assets/General/Pointer.png" iconSize="0.35" rotate-x="180"/>
+      <MarkerCategory name="sc1" DisplayName="Dots"    color="#76b983"                    iconFile="Assets/General/dot.png"     iconSize="0.3"  rotate-x="180"/>
+      <MarkerCategory name="sc2" DisplayName="Numbers" color="#d3d3d3" heightOffset="2.1"                                       iconSize="0.65"/>
+      <MarkerCategory name="sc3" DisplayName="Arrows"                                     iconFile="Assets/General/Pointer.png" iconSize="0.35" rotate-x="180"/>
     </MarkerCategory>
     
     <MarkerCategory name="F_SoO_sy" DisplayName="Slaying" cull="CounterClockwise" fadeFar="1400" fadeNear="1150" iconSize="1.75" MapID="958" rotate="90,4,80" tip-description="• Elemental&#xA;• Elemental&#xA;• Night"/>
@@ -772,34 +810,34 @@
     <POI xpos="736.55"  ypos="610.393" zpos="689.165" GUID="HNcv4RsCUEi15dLhUDjzAQ==" type="HMP.F_SoO_c1" fadeFar="1500" fadeNear="1250" iconFile="Assets/General/WMPD-2.png"         iconSize="0.5" profession="engineer"     rotate="188,30,160"/>
     <!-- ========== Jade Colossus Spawns ========== -->
     <POI xpos="770.913" ypos="586.057" zpos="823.828" GUID="DGBuVJ2JeEO5bWNUGP9Uxw==" type="HMP.F_SoO_c2.sc1"/>
-    <POI xpos="770.913" ypos="586.757" zpos="823.828" GUID="d376guzSVkinZblRsNOqpQ==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/1.png" iconSize="0.75"/>
+    <POI xpos="770.913" ypos="586.757" zpos="823.828" GUID="d376guzSVkinZblRsNOqpQ==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/1.png" iconSize="0.75"/>
     <POI xpos="770.793" ypos="586.057" zpos="823.428" GUID="nVyh1iy4o0SI+rYJOUSsfg==" type="HMP.F_SoO_c2.sc3"                                 rotate-z="-15"/>
     <POI xpos="760.923" ypos="586.041" zpos="791.083" GUID="Xkrm/POd6UW9M7AnAPeq2A==" type="HMP.F_SoO_c2.sc1"/>
-    <POI xpos="760.923" ypos="586.041" zpos="791.083" GUID="Cj5sKHaA4EKOZTFuDhv7+w==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/2.png"/>
+    <POI xpos="760.923" ypos="586.041" zpos="791.083" GUID="Cj5sKHaA4EKOZTFuDhv7+w==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/2.png"/>
     <POI xpos="760.603" ypos="586.041" zpos="791.283" GUID="VwiEx0h1w0SKFiZkaEpHTQ==" type="HMP.F_SoO_c2.sc3"                                 rotate-z="-120"/>
     <POI xpos="737.936" ypos="586.272" zpos="805.532" GUID="A6PADa16mEOjUgvAKVz7qw==" type="HMP.F_SoO_c2.sc1"/>
-    <POI xpos="737.936" ypos="586.272" zpos="805.532" GUID="akCycHlGl06HVlA8NMdBZw==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/3.png"/>
+    <POI xpos="737.936" ypos="586.272" zpos="805.532" GUID="akCycHlGl06HVlA8NMdBZw==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/3.png"/>
     <POI xpos="738.256" ypos="586.272" zpos="805.722" GUID="YeCcYBstN0qhX6aK6ALKcg==" type="HMP.F_SoO_c2.sc3"                                 rotate-z="123"/>
     <POI xpos="752.218" ypos="586.251" zpos="815.256" GUID="UChZb2svhU6veoXfv4JVsw==" type="HMP.F_SoO_c2.sc1"/>
-    <POI xpos="752.218" ypos="586.251" zpos="815.256" GUID="LBEDdPk5/0iFFyku5yBZBw==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/4.png"/>
+    <POI xpos="752.218" ypos="586.251" zpos="815.256" GUID="LBEDdPk5/0iFFyku5yBZBw==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/4.png"/>
     <POI xpos="752.508" ypos="586.251" zpos="814.946" GUID="5hBDJaJLoEWVubw1Selnsw==" type="HMP.F_SoO_c2.sc3"                                 rotate-z="45"/>
     <POI xpos="777.881" ypos="586.160" zpos="791.418" GUID="Vr9dToeJQk+MDb8BLnWHSg==" type="HMP.F_SoO_c2.sc1"/>
-    <POI xpos="777.881" ypos="586.160" zpos="791.418" GUID="V+yyzxpm1kWtFmuqkQMQIQ==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/5.png"/>
+    <POI xpos="777.881" ypos="586.160" zpos="791.418" GUID="V+yyzxpm1kWtFmuqkQMQIQ==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/5.png"/>
     <POI xpos="777.691" ypos="586.160" zpos="791.768" GUID="1oWarpQ8d0m3Yyh7c0+c1w==" type="HMP.F_SoO_c2.sc3"                                 rotate-z="210"/>
     <POI xpos="768.241" ypos="586.100" zpos="808.040" GUID="qxlyWjqo60WyAkg5dCznFg==" type="HMP.F_SoO_c2.sc1"/>
-    <POI xpos="768.241" ypos="586.100" zpos="808.040" GUID="NqZ7Jl/Emk6dcRMK8pUZEg==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/6.png"/>
+    <POI xpos="768.241" ypos="586.100" zpos="808.040" GUID="NqZ7Jl/Emk6dcRMK8pUZEg==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/6.png"/>
     <POI xpos="767.911" ypos="586.100" zpos="807.790" GUID="FwBEELJmkUuAZeTRYZ/0Ng==" type="HMP.F_SoO_c2.sc3"                                 rotate-z="-51"/>
     <POI xpos="746.085" ypos="586.202" zpos="790.579" GUID="21QTCdY9TUSXerouF7q7NA==" type="HMP.F_SoO_c2.sc1"/>
-    <POI xpos="746.085" ypos="586.202" zpos="790.579" GUID="W6olhUY+EESaYHhAl4N5jg==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/7.png"/>
+    <POI xpos="746.085" ypos="586.202" zpos="790.579" GUID="W6olhUY+EESaYHhAl4N5jg==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/7.png"/>
     <POI xpos="745.685" ypos="586.202" zpos="790.669" GUID="M9HCyeOiGkWXefzEgLHFKw==" type="HMP.F_SoO_c2.sc3"                                 rotate-z="-100"/>
     <POI xpos="727.075" ypos="586.840" zpos="794.372" GUID="SFTD0eSLZ0KgnRbFPCKxIQ==" type="HMP.F_SoO_c2.sc1"                                 rotate-y="10"/>
-    <POI xpos="727.075" ypos="586.840" zpos="794.372" GUID="cgzG9rcRakOCN73c72VsKA==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/8.png"/>
+    <POI xpos="727.075" ypos="586.840" zpos="794.372" GUID="cgzG9rcRakOCN73c72VsKA==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/8.png"/>
     <POI xpos="727.475" ypos="586.780" zpos="794.482" GUID="QPJpqfqPhkOD8sNa4uwxnA==" type="HMP.F_SoO_c2.sc3"                                 rotate="188,-2,106"/>
     <POI xpos="753.406" ypos="586.213" zpos="802.226" GUID="0O9BjIxPnEaygA7CsPRtww==" type="HMP.F_SoO_c2.sc1"/>
-    <POI xpos="753.406" ypos="586.213" zpos="802.226" GUID="DyhrH71wz0eyjzEu7nCihQ==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/9.png"/>
+    <POI xpos="753.406" ypos="586.213" zpos="802.226" GUID="DyhrH71wz0eyjzEu7nCihQ==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/9.png"/>
     <POI xpos="753.136" ypos="586.213" zpos="802.536" GUID="bBUaLPBB5UyGZl37Yn+bxg==" type="HMP.F_SoO_c2.sc3"                                 rotate-z="-138"/>
     <POI xpos="738.195" ypos="586.285" zpos="819.331" GUID="/6Uyr5sQFUK5P4onMUxtGA==" type="HMP.F_SoO_c2.sc1"/>
-    <POI xpos="738.195" ypos="586.285" zpos="819.331" GUID="vFvxr0smakKl0UiVCvtLbA==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/General/10.png"/>
+    <POI xpos="738.195" ypos="586.285" zpos="819.331" GUID="vFvxr0smakKl0UiVCvtLbA==" type="HMP.F_SoO_c2.sc2" iconFile="Assets/Numbers/10.png"/>
     
     <!-- ========== Slaying ========== -->
     <POI xpos="751.648" ypos="598.66" zpos="731.87" GUID="HddilWVgqU2YgRUITCq8+w==" type="HMP.F_SoO_sy"                     iconFile="Assets/Fracs/Slaying/SoO1.png"/>
@@ -1057,7 +1095,7 @@
   
 <!-- ======================================== THAUMANOVA REACTOR ============================================================================================================================================================ -->
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
-    <MarkerCategory name="F_TR_c1" DisplayName="Maze"             color="53806e" fadeFar="3000" fadeNear="2750" iconSize="0.75" MapID="957"/>
+    <MarkerCategory name="F_TR_c1" DisplayName="Maze"             color="6faa92" fadeFar="3000" fadeNear="2750" iconSize="1" MapID="957"/>
     <MarkerCategory name="F_TR_c2" DisplayName="Subject 6 Portal"                                               iconSize="0.5"  MapID="957" rotate-x="180"/>
     
     <MarkerCategory name="F_TR_sy" DisplayName="Slaying" cull="CounterClockwise" fadeFar="1000" fadeNear="750" iconSize="2" MapID="957" rotate="90,0,180" tip-description="• Sharp Stone&#xA;• Force&#xA;• Impact"/>
@@ -1065,9 +1103,9 @@
   
   <POIs>
     <!-- ========== Maze ========== -->
-    <POI xpos="-2.204"  ypos="37.664" zpos="-214.180" GUID="RM53JibWak6Mu3tmiFVNhw==" type="HMP.F_TR_c1" iconFile="Assets/General/1.png"/>
-    <POI xpos="-52.010" ypos="37.164" zpos="-192.614" GUID="LQWpc2Usy0C7jWzGYx/8IQ==" type="HMP.F_TR_c1" iconFile="Assets/General/2.png"/>
-    <POI xpos="-18.967" ypos="40.647" zpos="-231.344" GUID="8jv47sgfbkmfME22/3LvqQ==" type="HMP.F_TR_c1" iconFile="Assets/General/3.png"/>
+    <POI xpos="-2.204"  ypos="37.664" zpos="-214.180" GUID="RM53JibWak6Mu3tmiFVNhw==" type="HMP.F_TR_c1" iconFile="Assets/Numbers/1.png"/>
+    <POI xpos="-52.010" ypos="37.164" zpos="-192.614" GUID="LQWpc2Usy0C7jWzGYx/8IQ==" type="HMP.F_TR_c1" iconFile="Assets/Numbers/2.png"/>
+    <POI xpos="-18.967" ypos="40.647" zpos="-231.344" GUID="8jv47sgfbkmfME22/3LvqQ==" type="HMP.F_TR_c1" iconFile="Assets/Numbers/3.png"/>
     <!-- ========== Portal ========== -->
     <POI xpos="133.990" ypos="20.133" zpos="116.249"  GUID="lGx15a7kx0WpH83FFFdq3A==" type="HMP.F_TR_c2" fadeFar="1750" fadeNear="1250" iconFile="Assets/General/WMPD-1.png" rotate-z="45"/>
     <POI xpos="133.990" ypos="19.889" zpos="26.760"   GUID="C/ZpThM9pk6dKXjvwqD+ag==" type="HMP.F_TR_c2" fadeFar="1500" fadeNear="1000" iconFile="Assets/General/WMPD-2.png" rotate-z="180"/>
