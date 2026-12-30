@@ -5,13 +5,13 @@ jobs:
   zip-files:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: vimtor/action-zip@v1.2
+      - uses: actions/checkout@v7.0.1
+      - uses: vimtor/action-zip@v1.3
         with:
           files: /markers
           recursive: true
           dest: Hero.Blish.Pack.zip
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: Heros-Marker-Pack-Artifact
           path: ${{ github.workspace }}/Hero.Blish.Pack.zip
