@@ -683,7 +683,7 @@
   <MarkerCategory name="HMP" DisplayName="Hero's Pack">
     <MarkerCategory name="F_SS_opti" DisplayName="Optimizations" defaultToggle="0" MapID="1500">
       
-      <MarkerCategory name="sc1" DisplayName="Boss Hitbox"/>
+      <MarkerCategory name="sc1" DisplayName="Boss Hitbox" alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png"/>
       
       <MarkerCategory name="sc2" DisplayName="Max Ranges" alpha="1" animSpeed="0" texture="Assets/Boundary/RedLine.png" tip-description="If placed before Kanaxai is active, they will not proc. Take care at start of fight.">
         <MarkerCategory name="asc1" DisplayName="Mines" fadeFar="350" fadeNear="300"/>
