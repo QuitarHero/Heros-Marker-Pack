@@ -98,105 +98,79 @@ HMP_FractalDailies = {
     ["Aetherblade"] = {
       --Scale #, Achievement ID
       Daily = {92, 2948},
-      --Start (beginning of fractal), Boss (Further in, generally for the Boss)
-      Slaying = { Start = {"Scarlet_Armies", "Force", "Impact"}, Boss = {"Inquest", "Force", "Mad_Scientists"} },
     },
     ["Aquatic_Ruins"] = {
       Daily = {76, 2956},
-      Slaying = { Start = {"Scarlet_Armies", "Force", "Serpent_Slaying"}, Boss = {"Scarlet_Armies", "Force", "Serpent_Slaying"} }
     },
     ["Captain_Mai_Trin"] = {
       Daily = {90, 2932},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Sharp_Stone", "Force", "Impact"} }
     },
     ["Chaos"] = {
       Daily = {88, 3038},
-      Slaying = { Start = {"Scarlet_Armies", "Force", "Impact"}, Boss = {"Scarlet_Armies", "Force", "Impact"} }
     },
     ["Cliffside"] = {
       Daily = {93, 2930},
-      Slaying = { Start = {"Outlaw", "Force", "Justice"}, Boss = {"Outlaw", "Force", "Justice"} }
     },
     ["Deepstone"] = {
       Daily = {84, 4224},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Sharp_Stone", "Force", "Impact"} }
     },
     ["Kinfall"] = {
       Daily = {95, 8739},
-      Slaying = { Start = {"Ice_Brood", "Force", "Icebrood_Slaying"}, Boss = {"Ice_Brood", "Force", "Icebrood_Slaying"} }
     },
     ["Lonely_Tower"] = {
       Daily = {100, 7950},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Demon", "Force", "Demon_Slaying"} }
     },
     ["Molten_Boss"] = {
       Daily = {89, 2966},
-      Slaying = { Start = {"Scarlet_Armies", "Force", "Impact"}, Boss = {"Scarlet_Armies", "Force", "Impact"} }
     },
     ["Molten_Furnace"] = {
       Daily = {83, 2903},
-      Slaying = { Start = {"Scarlet_Armies", "Force", "Impact"}, Boss = {"Dredge", "Force", "Sorrow"} }
     },
     ["Nightmare"] = {
       Daily = {96, 3177},
-      Slaying = { Start = {"Scarlet_Armies", "Force", "Impact"}, Boss = {"Scarlet_Armies", "Force", "Serpent_Slaying"} }
     },
     ["Shattered_Observatory"] = {
       Daily = {97, 3458},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Scarlet_Armies", "Force", "Impact"} }
     },
     ["Silent_Surf"] = {
       Daily = {99, 6935},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Sharp_Stone", "Force", "Impact"} }
     },
     ["Sirens_Reef"] = {
       Daily = {78, 4494},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Sharp_Stone", "Force", "Impact"} }
     },
     ["Snowblind"] = {
       Daily = {86, 2952},
-      Slaying = { Start = {"Sons_of_Svanir", "Night", "Wrath"}, Boss = {"Sons_of_Svanir", "Night", "Wrath"} }
     },
     ["Solid_Ocean"] = {
       Daily = {80, 2923},
-      Slaying = { Start = {"Elemental", "Elemental_Slaying", "Night"}, Boss = {"Elemental", "Elemental_Slaying", "Night"} }
     },
     ["Solitary_Throne"] = {
       Daily = {94, 9388},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Sharp_Stone", "Force", "Impact"} }
     },
     ["Sunqua_Peak"] = {
       Daily = {98, 5446},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Sharp_Stone", "Force", "Night"} }
     },
     ["Swampland"] = {
       Daily = {77, 2892},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Night"}, Boss = {"Sharp_Stone", "Force", "Night"} }
     },
     ["Thaumanova_Reactor"] = {
       Daily = {82, 2967},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Sharp_Stone", "Force", "Impact"} }
     },
     ["Twilight_Oasis"] = {
       Daily = {87, 3973},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Night"}, Boss = {"Sharp_Stone", "Force", "Night"} }
     },
     ["Uncategorized"] = {
       Daily = {79, 2939},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Inquest", "Force", "Mad_Scientists"} }
     },
     ["Underground_Facility"] = {
       Daily = {81, 2947},
-      Slaying = { Start = {"Dredge", "Sorrow", "Night"}, Boss = {"Elemental", "Elemental_Slaying", "Night"} }
     },
     ["Urban_Battleground"] = {
       Daily = {85, 2941},
-      Slaying = { Start = {"Sharp_Stone", "Force", "Impact"}, Boss = {"Sharp_Stone", "Force", "Impact"} }
     },
     ["Volcanic"] = {
       Daily = {91, 2989},
-      Slaying = { Start = {"Grawl", "Grawl_Slaying", "Night"}, Boss = {"Elemental", "Elemental_Slaying", "Night"} }
-    },
+    }
   },
   
   Fractal_ChallengeModes = {"Lonely_Tower", "Silent_Surf", "Sunqua_Peak", "Shattered_Observatory", "Nightmare", "Kinfall", "Solitary_Throne"},
@@ -290,7 +264,6 @@ end
 local function GetFractalSets()
   --We get the current arbitrary day based on epoch time, dividing by 15
   Fotm.FractalSets[1] = HMPtime.GetUtcTime(15)
-  
   --The Time function and generally accepted fractal "set" order have offset when referencing epoch. These arbitrary condition checks account for this.
   for i = 0, 14 do
     if(Fotm.FractalSets[1] == i) then
@@ -326,8 +299,9 @@ local function Create_TriggerMarkers(Marker)
       attributes.show = Marker.Category.Namespace .. ".sc1"
       attributes.hide = Marker.Category.Namespace .. ".sc2"
     end
-    table.insert(Fotm.UI.Markers[3], Pack:CreateMarker(attributes))
-    Fotm.UI.Markers[3][#Fotm.UI.Markers[3]]:SetTexture("Assets/General/empty.png")
+    local NewMarker = Pack:CreateMarker(attributes)
+    table.insert(Fotm.UI.Markers[3], NewMarker.Guid)
+    NewMarker:SetTexture("Assets/General/empty.png")
   end
 end
 
@@ -346,9 +320,10 @@ local function Create_Holograms(Marker)
       heightOffset = -19.5,
       alpha = 0.75,
     }
-    table.insert(Fotm.UI.Markers[3], Pack:CreateMarker(attributes))
-    Fotm.UI.Markers[3][#Fotm.UI.Markers[3]].RotationXyz = Marker.RotationXyz
-    Fotm.UI.Markers[3][#Fotm.UI.Markers[3]]:SetTexture("Assets/Fracs/Dailies/Display.png")
+    local NewMarker = Pack:CreateMarker(attributes)
+    table.insert(Fotm.UI.Markers[3], NewMarker.Guid)
+    NewMarker.RotationXyz = Marker.RotationXyz
+    NewMarker:SetTexture("Assets/Fracs/Dailies/Display.png")
   end
 end
 
@@ -396,11 +371,12 @@ local function Display_FractalSets(Marker)
         fadeFar = Marker.FadeFar * 0.87,
         fadeNear = Marker.FadeNear * 0.87,
       }
-      table.insert(Fotm.UI.Markers[3], Pack:CreateMarker(attributes))
-      Fotm.UI.Markers[3][#Fotm.UI.Markers[3]].RotationXyz = Marker.RotationXyz
-      Fotm.UI.Markers[3][#Fotm.UI.Markers[3]]:SetTexture(Textures[i])
+      local NewMarker = Pack:CreateMarker(attributes)
+      table.insert(Fotm.UI.Markers[3], NewMarker.Guid)
+      NewMarker.RotationXyz = Marker.RotationXyz
+      NewMarker:SetTexture(Textures[i])
       --If the number is a double digit number, we do not add the 0
-      if( Fotm.FractalSets[Day] > 9 and i == 2 ) then Fotm.UI.Markers[3][#Fotm.UI.Markers[3]]:Remove() end
+      if( Fotm.FractalSets[Day] > 9 and i == 2 ) then NewMarker:Remove() end
     end
   end
 end
@@ -420,9 +396,10 @@ local function Display_HologramPages(Marker)
       fadeFar = Marker.FadeFar * 0.87,
       fadeNear = Marker.FadeNear * 0.87,
     }
-    table.insert(Fotm.UI.Markers[3], Pack:CreateMarker(attributes))
-    Fotm.UI.Markers[3][#Fotm.UI.Markers[3]].RotationXyz = Marker.RotationXyz
-    Fotm.UI.Markers[3][#Fotm.UI.Markers[3]]:SetTexture("Assets/Numbers/Regular/" .. Day .. ".png")
+    local NewMarker = Pack:CreateMarker(attributes)
+    table.insert(Fotm.UI.Markers[3], NewMarker.Guid)
+    NewMarker.RotationXyz = Marker.RotationXyz
+    NewMarker:SetTexture("Assets/Numbers/Regular/" .. Day .. ".png")
   end
 end
 
@@ -442,9 +419,10 @@ local function Display_Day(Marker)
       fadeFar = Marker.FadeFar * 0.87,
       fadeNear = Marker.FadeNear * 0.87,
     }
-    table.insert(Fotm.UI.Markers[3], Pack:CreateMarker(attributes))
-    Fotm.UI.Markers[3][#Fotm.UI.Markers[3]].RotationXyz = Marker.RotationXyz
-    Fotm.UI.Markers[3][#Fotm.UI.Markers[3]]:SetTexture("Assets/Fracs/Dailies/Title Text/" .. DayText[Day] .. "-title.png")
+    local NewMarker = Pack:CreateMarker(attributes)
+    table.insert(Fotm.UI.Markers[3], NewMarker.Guid)
+    NewMarker.RotationXyz = Marker.RotationXyz
+    NewMarker:SetTexture("Assets/Fracs/Dailies/Title Text/" .. DayText[Day] .. "-title.png")
   end
 end
 
@@ -465,9 +443,10 @@ local function Display_Dividers(Marker)
       fadeFar = Marker.FadeFar * 0.87,
       fadeNear = Marker.FadeNear * 0.87,
     }
-    table.insert(Fotm.UI.Markers[3], Pack:CreateMarker(attributes))
-    Fotm.UI.Markers[3][#Fotm.UI.Markers[3]].RotationXyz = Marker.RotationXyz
-    Fotm.UI.Markers[3][#Fotm.UI.Markers[3]]:SetTexture("Assets/Fracs/Dailies/Divider-" .. DividerText[i] .. ".png")
+    local NewMarker = Pack:CreateMarker(attributes)
+    table.insert(Fotm.UI.Markers[3], NewMarker.Guid)
+    NewMarker.RotationXyz = Marker.RotationXyz
+    NewMarker:SetTexture("Assets/Fracs/Dailies/Divider-" .. DividerText[i] .. ".png")
   end
 end
 
@@ -480,11 +459,12 @@ local function Fill_TextureInfo()
       for c, Texture_Table in ipairs(Texture_Type) do
         --This loops through all the possible markers that are part of an UI group.
         for d = 2, #Fotm.UI.Elements[b][c] do
-          
           --This statement deals with adding T4 / CM / Rec Names to the Texture_Table
           if( d == 2 ) then
             --This adds the T4 Fractal Name
             if( c <= 3 ) then
+              --Debug:Print("scripts/Fractals/Instabs/" .. Fotm.Fractals[Fotm.Fractal_Sets[Fotm.FractalSets[a]].Daily[c]].Daily[1] .. "/" .. Fotm.CurrentTime.Month[a])
+              
               Pack:Require("scripts/Fractals/Instabs/" .. Fotm.Fractals[Fotm.Fractal_Sets[Fotm.FractalSets[a]].Daily[c]].Daily[1] .. "/" .. Fotm.CurrentTime.Month[a])
               table.insert(Texture_Table, Fotm.Fractal_Sets[Fotm.FractalSets[a]].Daily[c] .. "-title")
             end
@@ -520,7 +500,6 @@ local function Fill_TextureInfo()
             end
             table.insert(Texture_Table, Fotm.Instabilities.Names[instab] .. icon)
           end
-          
         end
       end
     end
@@ -547,9 +526,10 @@ local function CreateHologramMarkers(Marker, Table, HeightOffset, Category, Mark
     heightOffset = HeightOffset,
   }
   
-  table.insert(MarkerTable, Pack:CreateMarker(attributes))
-  MarkerTable[#MarkerTable].RotationXyz = Marker.RotationXyz
-  MarkerTable[#MarkerTable]:SetTexture(Dir .. Texture .. ".png")
+  local NewMarker = Pack:CreateMarker(attributes)
+  table.insert(MarkerTable, NewMarker.Guid)
+  NewMarker.RotationXyz = Marker.RotationXyz
+  NewMarker:SetTexture(Dir .. Texture .. ".png")
 end
 
 --Deletes all markers created by this script. Exists as a catch-all old marker weirdness as well as
@@ -557,11 +537,22 @@ end
 --user is around at daily reset.
 local function Delete_DailyMarkers()
   for a, Day in ipairs(Fotm.UI.Markers) do
-    for b, Type in ipairs(Day) do
-      for c, Fractal in ipairs(Type) do
-        for d, Marker in ipairs(Fractal) do
-          Marker:Remove()
+    if( a < #Fotm.UI.Markers ) then
+      for b, Type in ipairs(Day) do
+        for c, Fractal in ipairs(Type) do
+          for d = #Fractal, 1, -1 do
+            World:MarkerByGuid(Fractal[d]:ToBase64()):Remove()
+            table.remove(Fractal, d)
+            if( d ~= 1 ) then
+              table.remove(Fotm.UI.Textures[a][b][c], d)
+            end
+          end
         end
+      end
+    else
+      for b = #Day, 1, -1 do
+        World:MarkerByGuid(Day[b]:ToBase64()):Remove()
+        table.remove(Day, b)
       end
     end
   end
@@ -665,14 +656,15 @@ function Check_PlayerDistance(TriggerMarker)
       Marker.InGameVisibility = true
     end
   end
+  --Debug:Watch("My Distance", distance)
 end
-
 
 local function tick_CategoryChecks(gameTime)
   --Checks if the day has changed while the end-user is in the current map. If it has, we re-create the markers with the new information.
   if( os.date("!%d") ~= Fotm.CurrentTime.Day[1] ) then
     for a, Day in ipairs(Fotm.CurrentTime.Day) do
-      Fotm.CurrentTime.Day[a] = os.date("!%d", os.time() + (86400 * (a-1)))
+      Fotm.CurrentTime.Month[a] = os.date("!%m", os.time() + (86400 * a))
+      Fotm.CurrentTime.Day[a] = os.date("!%d", os.time() + (86400 * a))
     end
     SetFractalDailies2(Fotm.Marker[1])
   end
