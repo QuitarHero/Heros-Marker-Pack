@@ -260,24 +260,14 @@ local function GetPosZ(Marker, Offset)
   return Marker.Position.Y + (Offset * Marker.Size) * math.sin(Marker.RotationXyz.Z)
 end
 
---Gets all 3 Numerical Fractal Sets (Today, Tomorrow, Following Day)
+--Gets all 2 Numerical Fractal Sets (Today, Tomorrow)
 local function GetFractalSets()
-  --We get the current arbitrary day based on epoch time, dividing by 15
-  Fotm.FractalSets[1] = HMPtime.GetUtcTime(15)
-  --The Time function and generally accepted fractal "set" order have offset when referencing epoch. These arbitrary condition checks account for this.
-  for i = 0, 14 do
-    if(Fotm.FractalSets[1] == i) then
-      if(i > 7) then
-        for index = 1, 2 do Fotm.FractalSets[index] = i - 8 + index end
-      else
-        for index = 1, 2 do Fotm.FractalSets[index] = i + 7 + index end
-      end
-      break
-    end
+  --We get the current day of the year, then get the remainder of it
+  local DayOfYear = tonumber(os.date("!%m")) * tonumber(os.date("!%d"))
+  for a = 1, 2 do
+    Fotm.FractalSets[a] = (DayOfYear % 15) + (a - 1)
+    if( Fotm.FractalSets[a] == 0 ) then Fotm.FractalSets[a] = 15 end
   end
-  
-  --Since we're getting both fractal sets simultaneously, we check the 2nd set to see if it's above 15 and reset it back to 1 accordingly.
-  if( Fotm.FractalSets[2] > 15 ) then Fotm.FractalSets[2] = 1 end
 end
 
 --Creates End-User In-World Trigger Markers
